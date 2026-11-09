@@ -1,0 +1,283 @@
+{
+ "ngay": "2026-11-09",
+ "ban_goc": "cach_1_luot",
+ "kiem_tra": [
+  "Bản Gemini ĐẠT: 3.035 chữ, đủ 10 phần, loi rỗng; model dự phòng gemini-3.8-flash (pro bị 429).",
+  "Lời thoại có nhiều số/tin KHÔNG có trong FACT, đã bỏ: HCM 23,25/22,9; KDH, DXG; HSG 10,9; IDC, VGC; GAS 73,0; PVS 29,1; HAH 47,75; TNG 17,8; HDG +0,62%; VCB; 'POW lãi 9 tháng vượt kế hoạch'; 'CTD trúng thầu'; 'STB bị quỹ cơ cấu'.",
+  "Thế giới: 'USD/VND chạm đáy 20 phiên/3 tháng', 'VIX tăng 32% trong 5 phiên', 'Brent giảm 7% trong 5 phiên', 'Brent đáy 20 phiên 94,62' không có trong FACT (FACT chỉ có đỉnh). VIX là số phiên Mỹ 06/11, không phải 'đêm qua'.",
+  "Mốc không có căn cứ đã thay bằng mốc trong FACT: 1.700 → vùng 1.692–1.696; 1.720 → MA20 ~1.730; gap VIX 12,6 → MA50 ~12,58; gap FPT 51,8–52,8 → MA10 52,4; PNJ sl 13,5 → null (FACT không có hỗ trợ dưới).",
+  "Đã bỏ nhân quả: VIX→khối ngoại bán, Brent→nhóm dầu khí, POW tăng 'nhờ' KQKD; xoay vòng không kết luận từ 1 phiên. Regime giữ 'Rotation/Divergence' nhưng thêm phản bác: chỉ 1/16 ngành tăng, index dưới cả 4 MA. Bỏ '7 phiên dưới MA10' (không có trong FACT).",
+  "Lời thoại: bỏ 'điểm dừng', đổi mọi 'mục tiêu' thành 'kháng cự kế tiếp'; bỏ '5 sao' trong phan_tich. CTD chỉ trên MA200 0,24% — bỏ chữ 'dứt khoát'.",
+  "Breadth hai nguồn lệch: 125/181 và đếm đối chiếu 129/187 — lời thoại dùng 125/181.",
+  "Sổ dự báo: 3 dòng trùng nội dung (giữ 1.715,21, id 1ac1b5037f/dd632a3b5a/39609c966b) cùng chốt SAI — nên gộp/dọn trùng ở pipeline.",
+  "PNJ: −83% từ đỉnh 250 phiên, MA200 54 vs giá 14,2 — anh nên kiểm lại dữ liệu giá có bị lệch do chia tách/thưởng cổ phiếu chưa điều chỉnh không.",
+  "Tự doanh chỉ có tới phiên 06/11; chưa có giá urê/cao su/thép trong nước."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "ky_thuat_chi_so.nguon_goc",
+   "gia_tri": "5 lần chạm, hình thành từ chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ và đỉnh cũ."
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.xac_nhan",
+   "gia_tri": "Đóng cửa vượt lại MA20 (~1.730) với thanh khoản khớp lệnh trên TB20 (~12.600 tỷ)."
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.vo_hieu",
+   "gia_tri": "Đóng cửa thủng vùng 1.692–1.696 kèm thanh khoản bán dội lên."
+  },
+  {
+   "duong_dan": "the_gioi[1].nguong",
+   "gia_tri": "25.934 đồng (đỉnh 20 phiên)"
+  },
+  {
+   "duong_dan": "the_gioi[1].he_qua_neu_vuot",
+   "gia_tri": "Tỷ giá đang hạ nhiệt; nếu quay lại vượt đỉnh 20 phiên thì áp lực lãi suất và dòng vốn ngoại tăng trở lại."
+  },
+  {
+   "duong_dan": "the_gioi[2].nguong",
+   "gia_tri": "117,64 USD/thùng (đỉnh 20 phiên)"
+  },
+  {
+   "duong_dan": "the_gioi[2].he_qua_neu_vuot",
+   "gia_tri": "Nếu bật lại vượt đỉnh 20 phiên, áp lực chi phí đầu vào và lạm phát quay lại."
+  },
+  {
+   "duong_dan": "the_gioi[3].muc",
+   "gia_tri": "25,64 điểm (phiên Mỹ 06/11)"
+  },
+  {
+   "duong_dan": "the_gioi[3].he_qua_neu_vuot",
+   "gia_tri": "Vượt đỉnh 20 phiên là dấu hiệu khẩu vị rủi ro xấu đi — một áp lực cần theo dõi với dòng vốn ngoại, chưa phải nguyên nhân đã chứng minh."
+  },
+  {
+   "duong_dan": "regime.phan_bac[0]",
+   "gia_tri": "VN-Index nằm dưới cả MA10, MA20, MA50, MA200; chỉ 1/16 ngành tăng (CNTT +0,31%) — giống suy yếu diện rộng hơn là xoay vòng."
+  },
+  {
+   "duong_dan": "nganh[0].nhan_dinh",
+   "gia_tri": "Phân hóa: VPB, MBB xanh nhẹ cùng khối ngoại mua ròng giúp kìm đà rơi chỉ số, trong khi STB giảm 2,14% và góp âm 0,58 điểm."
+  },
+  {
+   "duong_dan": "nganh[1].nhan_dinh",
+   "gia_tri": "Nhóm nhạy cảm nhất bị bán đồng loạt: SSI −2,45%, VIX −2,62%, VND −3,34%; ngành Dịch vụ tài chính −1,92%, yếu nhất trong 16 ngành."
+  },
+  {
+   "duong_dan": "nganh[1].ma[2].thung_thi",
+   "gia_tri": "Thủng 12,85 sẽ về vùng MA50 quanh 12,58–12,6."
+  },
+  {
+   "duong_dan": "nganh[3].nhan_dinh",
+   "gia_tri": "HPG bị khối ngoại bán ròng 130 tỷ gây sức ép, NKG giữ giá tốt hơn mặt bằng chung."
+  },
+  {
+   "duong_dan": "nganh[6].nhan_dinh",
+   "gia_tri": "Ngành dầu khí −0,92% cùng phiên Brent −1,44%; một phiên chưa đủ kết luận nhân quả. BSR nằm dưới cả bốn đường MA."
+  },
+  {
+   "duong_dan": "nganh[7].ma[1].sl",
+   "gia_tri": null
+  },
+  {
+   "duong_dan": "nganh[8].nhan_dinh",
+   "gia_tri": "Giằng co, thanh khoản cạn (GMD chỉ 0,46 lần TB20), GMD giữ quanh MA50."
+  },
+  {
+   "duong_dan": "nganh[11].nhan_dinh",
+   "gia_tri": "Điểm sáng hiếm hoi: POW tăng 1,62%, khối lượng 1,85 lần TB20, khối ngoại mua ròng 23 tỷ."
+  },
+  {
+   "duong_dan": "nganh[13].ma[0].xac_nhan",
+   "gia_tri": "Lấy lại MA10 tại 52,4"
+  },
+  {
+   "duong_dan": "xoay_vong",
+   "gia_tri": "Dòng tiền không lan tỏa, chỉ co cụm ở vài mã đơn lẻ như POW, CTD, HDC; chỉ 1/16 ngành tăng. Nhóm tài chính không xác nhận chỉ số (chứng khoán giảm sâu hơn thị trường, ngân hàng phân hóa). Một phiên chưa đủ kết luận xoay vòng."
+  },
+  {
+   "duong_dan": "luan_diem_chinh[0]",
+   "gia_tri": "VN-Index giảm 11,04 điểm (−0,64%) về 1.714,32, chớm thủng mép dưới vùng hỗ trợ 1.715–1.741."
+  },
+  {
+   "duong_dan": "luan_diem_chinh[3]",
+   "gia_tri": "Độ rộng tiêu cực với 181 mã giảm so với 125 mã tăng; nhóm chứng khoán giảm từ hơn 2% đến hơn 3%."
+  },
+  {
+   "duong_dan": "luan_diem_chinh[4]",
+   "gia_tri": "Điểm sáng cục bộ ở vài mã riêng lẻ có khối lượng đột biến như POW (1,85 lần TB20) và CTD (2,28 lần TB20)."
+  },
+  {
+   "duong_dan": "phien_toi.xac_nhan[0]",
+   "gia_tri": "Chỉ số vượt lại MA20 (~1.730) kèm thanh khoản khớp lệnh trên 12.600 tỷ."
+  },
+  {
+   "duong_dan": "phien_toi.vo_hieu[0]",
+   "gia_tri": "Đóng cửa thủng vùng 1.692–1.696 kèm áp lực bán tăng vọt."
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "Trưa nay số liệu ghi nhận tỷ giá quanh 25.580 đồng, giảm gần 0,4% và chính thức chạm đáy thấp nhất trong 20 phiên cũng như 3 tháng qua. Đây là một tín hiệu hạ nhiệt rất rõ cho áp lực tiền tệ trong nước.",
+   "thay": "Trưa nay tỷ giá ghi nhận quanh 25.580 đồng, giảm gần 0,4%, thấp hơn khá xa mức cao 20 phiên quanh 25.930. Đây là một tín hiệu hạ nhiệt cho áp lực tiền tệ trong nước."
+  },
+  {
+   "tim": "chỉ số đo lường rủi ro VIX đêm qua lại đang ở mức cao là 25,64 điểm. Tính trong 5 phiên gần nhất thì VIX đã tăng hơn 32%.",
+   "thay": "chỉ số đo lường rủi ro VIX phiên Mỹ cuối tuần trước vẫn ở mức cao 25,64 điểm, dù đã giảm 9% và còn dưới đỉnh 20 phiên quanh 28,2."
+  },
+  {
+   "tim": "Đó chính là kênh truyền dẫn khiến dòng tiền ngoại liên tục rút ròng khỏi các thị trường mới nổi, và Việt Nam cũng không ngoại lệ.",
+   "thay": "Đây là một áp lực lên dòng vốn ngoại cần theo dõi, nhưng số liệu hôm nay chưa đủ để nói VIX là nguyên nhân khối ngoại bán ròng."
+  },
+  {
+   "tim": "giảm hơn 7% trong 5 phiên.",
+   "thay": "giảm gần 1,5% trong phiên, thấp hơn nhiều so với đỉnh 20 phiên quanh 117,6."
+  },
+  {
+   "tim": "nhưng nó lại lập tức tác động phân hóa ngay lên nhóm cổ phiếu dầu khí trên sàn phiên hôm nay.",
+   "thay": "còn ngành dầu khí trên sàn hôm nay giảm khoảng 0,9%, nhưng một phiên chưa đủ để nói giá dầu là nguyên nhân."
+  },
+  {
+   "tim": "vượt lại mốc 1.730 kèm theo",
+   "thay": "vượt lại MA20 quanh 1.730 kèm theo"
+  },
+  {
+   "tim": "Ngược lại, kịch bản hồi phục sẽ bị vô hiệu hoàn toàn nếu chỉ số đánh mất mốc tâm lý tròn 1.700 điểm với thanh khoản bán tháo dội lên.",
+   "thay": "Ngược lại, kịch bản hồi phục sẽ bị vô hiệu nếu chỉ số đóng cửa thủng luôn vùng 1.692 đến 1.696 với thanh khoản bán dội lên."
+  },
+  {
+   "tim": "thủng mốc này thì hỗ trợ cứng nằm ở 21,0, còn mục tiêu hướng đến là vùng cản 23,0.",
+   "thay": "thủng mốc này thì hỗ trợ kế tiếp là vùng 21,0 đến 21,6, còn kháng cự kế tiếp là vùng 23,0."
+  },
+  {
+   "tim": "mục tiêu ngắn hạn là vùng 19,6.",
+   "thay": "kháng cự kế tiếp là vùng 19,6."
+  },
+  {
+   "tim": "STB bị khối ngoại bán ra và quỹ cơ cấu nên giảm 2,14% về 68,5.",
+   "thay": "STB bị khối ngoại bán ròng hơn 23 tỷ, giảm 2,14% về 68,5."
+  },
+  {
+   "tim": "VCB và ACB thì giữ giá tham chiếu và xanh nhẹ, đóng vai trò giữ nhịp.",
+   "thay": "ACB góp dương gần 0,2 điểm, đóng vai trò giữ nhịp."
+  },
+  {
+   "tim": "điểm dừng kỹ thuật theo chuẩn là quanh 18,5 nhưng mốc này cách 7% nên anh chị cần quản trị chặt.",
+   "thay": "hỗ trợ kế tiếp quanh 18,5 cách giá hiện tại khoảng 7%, nên biên rủi ro khá rộng."
+  },
+  {
+   "tim": "mục tiêu là cản 15,3.",
+   "thay": "kháng cự kế tiếp là vùng 15,3."
+  },
+  {
+   "tim": "thì khả năng cao sẽ lấp cái gap mở ra ngày mùng 5 tháng 11 quanh 12,6.",
+   "thay": "thì hỗ trợ kế tiếp là vùng MA50 quanh 12,6."
+  },
+  {
+   "tim": "HCM giảm 1,27% về 23,25, vẫn đang cố giữ vùng hỗ trợ 22,9 quanh MA200. ",
+   "thay": ""
+  },
+  {
+   "tim": "KDH và DXG thì điều chỉnh nhẹ dưới 0,5%, cấu trúc vẫn giữ được trên MA10 và MA20. ",
+   "thay": ""
+  },
+  {
+   "tim": "mục tiêu ngắn hạn hướng về vùng 14,0.",
+   "thay": "kháng cự kế tiếp là vùng 14,0."
+  },
+  {
+   "tim": "mục tiêu là lấy lại cản 21,6.",
+   "thay": "kháng cự kế tiếp là vùng 21,0 đến 21,6."
+  },
+  {
+   "tim": "HSG đứng giá tham chiếu 10,9, còn NKG xanh nhẹ",
+   "thay": "NKG xanh nhẹ"
+  },
+  {
+   "tim": "KBC đứng tham chiếu 26,95, IDC đi ngang quanh 34,9, VGC giảm hơn 1% về 39,35.",
+   "thay": "KBC đứng tham chiếu 26,95, thanh khoản chỉ bằng 60% trung bình 20 phiên."
+  },
+  {
+   "tim": "mục tiêu hướng tới vùng cản 74,7.",
+   "thay": "kháng cự kế tiếp là vùng 72,7 đến 74,8."
+  },
+  {
+   "tim": "Nhóm dầu khí đồng loạt chịu áp lực từ giá dầu thế giới, BSR",
+   "thay": "Nhóm dầu khí cũng giảm, ngành mất khoảng 0,9%. BSR"
+  },
+  {
+   "tim": "GAS giảm gần 1,5% về 73,0, PVS lùi về 29,1.",
+   "thay": "GAS góp âm hơn nửa điểm vào chỉ số."
+  },
+  {
+   "tim": "GMD giữ giá tốt khi chỉ giảm nhẹ 0,19% về 52,7, HAH đóng 47,75, thanh khoản cả hai mã đều rất cạn.",
+   "thay": "GMD giữ giá khi chỉ giảm nhẹ 0,19% về 52,7, thanh khoản chỉ bằng chưa tới một nửa trung bình 20 phiên."
+  },
+  {
+   "tim": "VHC đóng 48,8, TNG giảm hơn 2% về 17,8.",
+   "thay": "VHC đóng 48,8, vẫn nằm dưới toàn bộ các đường trung bình."
+  },
+  {
+   "tim": "thanh khoản gấp 1,85 lần trung bình nhờ thông tin kết quả kinh doanh 9 tháng vượt kế hoạch.",
+   "thay": "thanh khoản gấp 1,85 lần trung bình, khối ngoại mua ròng hơn 23 tỷ."
+  },
+  {
+   "tim": "HDG cũng tăng 0,62% lên 16,2 với khối lượng gấp hơn 2,6 lần trung bình. ",
+   "thay": ""
+  },
+  {
+   "tim": "vượt dứt khoát lên trên đường MA200 ngày tại 70,33.",
+   "thay": "vượt lên trên đường MA200 tại 70,33, dù mới chỉ nhỉnh hơn một chút, cần thêm phiên giữ để xác nhận."
+  },
+  {
+   "tim": "mục tiêu ngắn hạn tiếp theo của CTD sẽ là vùng đỉnh cũ 74,7.",
+   "thay": "kháng cự kế tiếp của CTD là vùng 72,7 đến 74,8."
+  },
+  {
+   "tim": "định giá dưới giá trị sổ sách kết hợp với câu chuyện trúng thầu đang hút được dòng tiền riêng.",
+   "thay": "tức là giá dưới giá trị sổ sách, nhưng đó mới là vùng quan sát, chưa phải tín hiệu."
+  },
+  {
+   "tim": "POW có tin hỗ trợ là lợi nhuận 9 tháng vượt mạnh kế hoạch, giúp giá cổ phiếu vượt lên trên MA10 và MA20.",
+   "thay": "Giá đã vượt lên trên MA10 và MA20, nhưng vẫn nằm sát dưới MA50 quanh 12,58."
+  },
+  {
+   "tim": "mục tiêu là vùng cản 13,0 đến 13,4.",
+   "thay": "kháng cự kế tiếp là vùng 12,7 đến 13,1, rồi 13,2 đến 13,4."
+  },
+  {
+   "tim": "tiền chỉ chọn những nơi có câu chuyện kết quả kinh doanh đột biến,",
+   "thay": "tiền chỉ chọn vài mã riêng lẻ có dòng tiền đột biến,"
+  },
+  {
+   "tim": "Dòng tiền không có sự lan tỏa mà co cụm phòng thủ vào một vài cổ phiếu riêng lẻ.",
+   "thay": "Dòng tiền không lan tỏa, chỉ co cụm vào vài cổ phiếu riêng lẻ. Nhưng em nói rõ: một phiên thì chưa đủ để kết luận đây là xoay vòng, và việc chỉ 1 trên 16 ngành tăng điểm cho thấy đây có thể chỉ là suy yếu diện rộng."
+  },
+  {
+   "tim": "VN-Index phải nhanh chóng lấy lại mốc 1.720 điểm kèm theo",
+   "thay": "VN-Index phải vượt lại MA20 quanh 1.730 kèm theo"
+  },
+  {
+   "tim": "nếu chỉ số đánh mất vùng hỗ trợ tâm lý 1.700 điểm.",
+   "thay": "nếu chỉ số đóng cửa thủng vùng 1.692 đến 1.696."
+  }
+ ],
+ "slide": {
+  "cau_hoi": "Thị trường giảm vì bán tháo, hay vì bên mua đứng ngoài do thiếu tiền?",
+  "regime": "Phân hóa, thiếu tiền — chưa đủ bằng chứng xoay vòng",
+  "ma_dang_noi": [
+   "CTD",
+   "POW",
+   "PNJ"
+  ],
+  "ly_do": {
+   "CTD": "Tăng 3,2% ngược thị trường, khối lượng 2,3 lần TB20, vừa nhích lên trên MA200.",
+   "POW": "Tăng 1,6% với khối lượng 1,85 lần TB20 và khối ngoại mua ròng 23 tỷ giữa phiên thiếu tiền.",
+   "PNJ": "Giảm 5,7% về đáy 20 phiên, 13 phiên dưới MA10, khối ngoại bán ròng 84 tỷ."
+  },
+  "tieu_de_ma": {
+   "CTD": "vừa lên trên MA200, cần giữ",
+   "POW": "vượt MA10/MA20, sát dưới MA50",
+   "PNJ": "đáy mới, chưa có hỗ trợ rõ"
+  }
+ }
+}

@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-11-08T08:15+07:00",
+ "cap_nhat": "2026-11-09T07:05+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 495,
-   "ty_le_dung": 48.1
+   "n": 517,
+   "ty_le_dung": 48.4
   },
   "phe_than_trong": {
-   "n": 337,
-   "ty_le_dung": 56.7
+   "n": 351,
+   "ty_le_dung": 56.1
   },
   "phe_vi_mo": {
-   "n": 402,
-   "ty_le_dung": 52.7
+   "n": 421,
+   "ty_le_dung": 52.5
   },
   "tab_web": {
-   "n": 570,
-   "ty_le_dung": 51.8
+   "n": 598,
+   "ty_le_dung": 51.3
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 645,
-   "ty_le_dung": 51.6
+   "n": 673,
+   "ty_le_dung": 51.3
   },
   "xac_minh_da_xac_minh": {
-   "n": 608,
-   "ty_le_dung": 51.8
+   "n": 636,
+   "ty_le_dung": 51.4
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,481 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "VN-Index lấy lại mốc 1.700 điểm nhưng thanh khoản sụt giảm mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HDB",
-   "du_bao": -1,
-   "vuot_t0": 0.72,
-   "vuot_t4": -5.1,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Dragon Capital và VCBF nhận định định giá VN-Index đã về mức đáy",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": -0.95,
-   "vuot_t4": -6.06,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Dragon Capital và VCBF nhận định định giá VN-Index đã về mức đáy",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "IDC",
-   "du_bao": 1,
-   "vuot_t0": 0.94,
-   "vuot_t4": 2.19,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "MSCI cảnh báo hạ bậc thị trường chứng khoán Indonesia xuống độc lập",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "VIC",
-   "du_bao": -1,
-   "vuot_t0": -2.78,
-   "vuot_t4": 6.0,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "MSCI cảnh báo hạ bậc thị trường chứng khoán Indonesia xuống độc lập",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "VNM",
-   "du_bao": -1,
-   "vuot_t0": 0.42,
-   "vuot_t4": -4.35,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Chủ tịch Fed không phát tín hiệu lãi suất, USD giảm giá",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PVD",
-   "du_bao": 1,
-   "vuot_t0": 1.23,
-   "vuot_t4": 1.95,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Chủ tịch Fed không phát tín hiệu lãi suất, USD giảm giá",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PVS",
-   "du_bao": 1,
-   "vuot_t0": 2.22,
-   "vuot_t4": -1.13,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Mùa báo cáo tài chính quý 3 ghi nhận kết quả phân hóa",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "SJS",
-   "du_bao": 1,
-   "vuot_t0": -3.44,
-   "vuot_t4": -8.9,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Mùa báo cáo tài chính quý 3 ghi nhận kết quả phân hóa",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VDS",
-   "du_bao": -1,
-   "vuot_t0": -0.07,
-   "vuot_t4": 2.07,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Mùa báo cáo tài chính quý 3 ghi nhận kết quả phân hóa",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TIS",
-   "du_bao": 1,
-   "vuot_t0": 7.61,
-   "vuot_t4": 0.44,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Vingroup tung gói ưu đãi lớn hỗ trợ phát triển nhà cung ứng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": -2.78,
-   "vuot_t4": 6.0,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Vingroup tung gói ưu đãi lớn hỗ trợ phát triển nhà cung ứng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": -0.21,
-   "vuot_t4": 1.41,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Khởi tố một số cựu lãnh đạo doanh nghiệp niêm yết",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "DRC",
-   "du_bao": -1,
-   "vuot_t0": -4.52,
-   "vuot_t4": -7.54,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Khởi tố một số cựu lãnh đạo doanh nghiệp niêm yết",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TBD",
-   "du_bao": -1,
-   "vuot_t0": 0.94,
-   "vuot_t4": -4.0,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Khởi tố một số cựu lãnh đạo doanh nghiệp niêm yết",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HVA",
-   "du_bao": -1,
-   "vuot_t0": 9.77,
-   "vuot_t4": -4.0,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Cổ phiếu KOS tiếp tục giảm sàn phiên thứ 20 liên tiếp",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "KOS",
-   "du_bao": -1,
-   "vuot_t0": -5.98,
-   "vuot_t4": -34.06,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Chiến lược quản lý nợ công hằng năm không vượt 60% GDP",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VCG",
-   "du_bao": 1,
-   "vuot_t0": 0.28,
-   "vuot_t4": -2.02,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "web",
-   "chu_de": "Chiến lược quản lý nợ công hằng năm không vượt 60% GDP",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": -0.85,
-   "vuot_t4": -2.32,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "zalo",
-   "chu_de": "Phạm Nhật Vượng sở hữu gần 10% LPBank",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "LPB",
-   "du_bao": 1,
-   "vuot_t0": 2.13,
-   "vuot_t4": 2.32,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "zalo",
-   "chu_de": "Phạm Nhật Vượng sở hữu gần 10% LPBank",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": -2.78,
-   "vuot_t4": 6.0,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-17",
-   "tab": "zalo",
-   "chu_de": "Nhận định thị trường thiếu cổ phiếu dẫn dắt",
-   "xac_minh": "tin_don",
-   "loai": "thi_truong",
-   "doi_tuong": "VNINDEX",
-   "du_bao": -1,
-   "vuot_t4": 4.0,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-18",
-   "tab": "web",
-   "chu_de": "Chính phủ yêu cầu giảm 1.5-2% lãi suất, VCB và BIDV tiên phong",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.73,
-   "vuot_t4": -3.76,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-18",
-   "tab": "web",
-   "chu_de": "Chính phủ yêu cầu giảm 1.5-2% lãi suất, VCB và BIDV tiên phong",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "BID",
-   "du_bao": -1,
-   "vuot_t0": 0.06,
-   "vuot_t4": -3.12,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-18",
-   "tab": "web",
-   "chu_de": "Chính phủ yêu cầu giảm 1.5-2% lãi suất, VCB và BIDV tiên phong",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCB",
-   "du_bao": -1,
-   "vuot_t0": -0.29,
-   "vuot_t4": -4.18,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-18",
-   "tab": "web",
-   "chu_de": "Trình Quốc hội mục tiêu tăng trưởng GDP 2027 từ 10% trở lên",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VCG",
-   "du_bao": 1,
-   "vuot_t0": 0.28,
-   "vuot_t4": -2.02,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-18",
-   "tab": "web",
-   "chu_de": "Trình Quốc hội mục tiêu tăng trưởng GDP 2027 từ 10% trở lên",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "KBC",
-   "du_bao": 1,
-   "vuot_t0": 1.33,
-   "vuot_t4": 0.25,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-18",
-   "tab": "web",
-   "chu_de": "Đề xuất nới điều kiện IPO và bổ sung quy định giao dịch điện tử",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "SSI",
-   "du_bao": 1,
-   "vuot_t0": 2.74,
-   "vuot_t4": -1.43,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-18",
-   "tab": "web",
-   "chu_de": "Đề xuất nới điều kiện IPO và bổ sung quy định giao dịch điện tử",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCI",
-   "du_bao": 1,
-   "vuot_t0": 1.47,
-   "vuot_t4": -0.57,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-10-18",
    "tab": "web",
@@ -5122,6 +4647,482 @@
    "dung": false,
    "phe": {
     "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Chính phủ giảm thuế xăng 0% và giảm giá điện kiềm chế lạm phát",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -1.08,
+   "vuot_t4": 1.89,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Chính phủ giảm thuế xăng 0% và giảm giá điện kiềm chế lạm phát",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "NKG",
+   "du_bao": 1,
+   "vuot_t0": 0.09,
+   "vuot_t4": 3.03,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng kỷ lục 23.700 tỷ đồng trong tháng 10",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -0.56,
+   "vuot_t4": 6.63,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng kỷ lục 23.700 tỷ đồng trong tháng 10",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "LPB",
+   "du_bao": -1,
+   "vuot_t0": -2.66,
+   "vuot_t4": -0.73,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Ngân hàng hạ lãi suất tiết kiệm, tín dụng tăng 11,94%",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -1.08,
+   "vuot_t4": 0.67,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Ngân hàng hạ lãi suất tiết kiệm, tín dụng tăng 11,94%",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "VPB",
+   "du_bao": 1,
+   "vuot_t0": -4.33,
+   "vuot_t4": -2.99,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Vietcombank trích lập dự phòng đột biến 5.000 tỷ đồng quý 3",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VCB",
+   "du_bao": 1,
+   "vuot_t0": -3.02,
+   "vuot_t4": -3.86,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Vietcombank trích lập dự phòng đột biến 5.000 tỷ đồng quý 3",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.04,
+   "vuot_t4": 6.05,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Vinhomes lập kỷ lục lãi hơn 103.000 tỷ đồng trong 4 quý",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 0.19,
+   "vuot_t4": -0.49,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Vinhomes lập kỷ lục lãi hơn 103.000 tỷ đồng trong 4 quý",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VIC",
+   "du_bao": 1,
+   "vuot_t0": 2.19,
+   "vuot_t4": -1.76,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "VN-Index tìm điểm cân bằng vùng 1.715-1.735 điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIC",
+   "du_bao": -1,
+   "vuot_t0": 2.19,
+   "vuot_t4": -1.76,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "VN-Index tìm điểm cân bằng vùng 1.715-1.735 điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": 0.19,
+   "vuot_t4": -0.49,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "BSR gửi ngân hàng hơn 58.000 tỷ đồng lấy lãi",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BSR",
+   "du_bao": 1,
+   "vuot_t0": -0.04,
+   "vuot_t4": -3.96,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "BSR gửi ngân hàng hơn 58.000 tỷ đồng lấy lãi",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -2.42,
+   "vuot_t4": -3.41,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "BSR gửi ngân hàng hơn 58.000 tỷ đồng lấy lãi",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.04,
+   "vuot_t4": 6.05,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "VEAM chốt chi gần 7.000 tỷ đồng cổ tức tiền mặt",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VEA",
+   "du_bao": 1,
+   "vuot_t0": 2.58,
+   "vuot_t4": 2.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Viconship phát hành 2.500 tỷ đồng trái phiếu riêng lẻ",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VSC",
+   "du_bao": -1,
+   "vuot_t0": 0.26,
+   "vuot_t4": 2.07,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Bán giải chấp cổ phiếu KOS và xử phạt thao túng giá Kido",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "KOS",
+   "du_bao": -1,
+   "vuot_t0": 8.67,
+   "vuot_t4": -8.43,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Bán giải chấp cổ phiếu KOS và xử phạt thao túng giá Kido",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "KDC",
+   "du_bao": -1,
+   "vuot_t0": 1.77,
+   "vuot_t4": 0.93,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Sự cố hack Binance 6,3 tỷ USD gây rút ròng mạnh tại quỹ Crypto",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -0.56,
+   "vuot_t4": 6.63,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "Giá vàng thế giới và trong nước chịu áp lực giảm tiếp",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "PNJ",
+   "du_bao": 1,
+   "vuot_t0": 2.42,
+   "vuot_t4": -1.97,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "VNSteel báo lãi quý 3 tăng 646%, Hoa Sen duy trì lãi ổn định",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "TVN",
+   "du_bao": 1,
+   "vuot_t0": -2.31,
+   "vuot_t4": -6.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "VNSteel báo lãi quý 3 tăng 646%, Hoa Sen duy trì lãi ổn định",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -1.08,
+   "vuot_t4": 1.89,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "VNSteel báo lãi quý 3 tăng 646%, Hoa Sen duy trì lãi ổn định",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "HSG",
+   "du_bao": -1,
+   "vuot_t0": -3.29,
+   "vuot_t4": 1.39,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "VNG đạt kỷ lục lợi nhuận hơn 1.000 tỷ đồng sau 9 tháng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VNZ",
+   "du_bao": 1,
+   "vuot_t0": 5.15,
+   "vuot_t4": 11.63,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "VNG đạt kỷ lục lợi nhuận hơn 1.000 tỷ đồng sau 9 tháng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": -2.97,
+   "vuot_t4": -2.67,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "ACV và Vietnam Airlines cắt giảm hàng nghìn nhân sự",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "ACV",
+   "du_bao": -1,
+   "vuot_t0": -0.74,
+   "vuot_t4": 0.18,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-02",
+   "tab": "web",
+   "chu_de": "ACV và Vietnam Airlines cắt giảm hàng nghìn nhân sự",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HVN",
+   "du_bao": -1,
+   "vuot_t0": -0.64,
+   "vuot_t4": 6.23,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
     "than_trong": false,
     "vi_mo": null
    }

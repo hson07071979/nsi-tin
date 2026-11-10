@@ -1,0 +1,237 @@
+{
+ "ngay": "2026-11-10",
+ "ban_goc": "cach_1_luot",
+ "che_do": "viet_lai",
+ "kiem_tra": [
+  "KHÔNG ĐẠT: bản Gemini (gemini-3.6-flash, model dự phòng) có 2.403 chữ < 2.500 → chế độ viết lại. Đủ 10 phần khung.",
+  "Lời thoại mới ~3.685 chữ, vượt khoảng 2.800–3.300 vì Quét ngành giữ đủ 9 mã có FACT kèm mốc giữ/vỡ; anh có thể bỏ bớt đoạn VHM/HPG nếu cần rút thời lượng.",
+  "Bỏ khỏi lời thoại: hàng loạt giá mã (MBB, ACB, STB, VCI, HVN, NTL, MWG...) không có trong FACT của brief; tin NHNN mua ngoại tệ 25.500 từ 11/11 (không có trong FACT); Brent −12,36%/5 phiên, 'đáy 20 phiên Brent', 'USD/VND thấp nhất 3 tháng' (không có căn cứ).",
+  "Đối chiếu dự báo: bản Gemini nói các mốc 'giữ vững chuẩn xác' sau 1/5 phiên → sửa: mới qua 1 phiên, chưa đóng sổ.",
+  "Index distortion: VIC góp ~42% mức tăng; 'chứng minh rất lành mạnh' là quá tay → tăng thật nhưng một nửa nhờ Vin.",
+  "Bỏ quan hệ nhân quả 'dầu khí giảm do giá dầu' và kết luận 'dòng tiền xoay từ phòng thủ sang' từ một phiên.",
+  "Mốc không căn cứ: VCB moc_theo_doi 53,8 (=giá đóng) → 53,1; BSR 25,45 → 25,3; VIX 'gap 12,6–13,05' bỏ; index 'xác nhận vượt 1.750' bỏ; regime phan_bac 'MA20/MA50 cắm xuống' không có trong FACT → thay.",
+  "Breadth hai nguồn lệch nhẹ: 217/92 và 221/94 — đã nói rõ trên sóng. Tự doanh hôm nay chưa có dữ liệu.",
+  "Bỏ cụm cấm 'giải ngân', 'mục tiêu', 'cắt lỗ', 'vùng 5 sao/2 sao', 'CAN' trong lời thoại và trường hiển thị."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "signature.index_noi_gi",
+   "gia_tri": "VN-Index tăng 28,75 điểm (+1,68%) lên 1.743,07, đóng cửa ở đỉnh phiên và chớm vượt mép trên vùng 1.715–1.741; vẫn dưới MA50 (1.765) và MA200 (1.789)."
+  },
+  {
+   "duong_dan": "signature.co_phieu_noi_gi",
+   "gia_tri": "217 tăng / 92 giảm; Vin góp 15,17 điểm (VIC 11,99) nhưng phần còn lại vẫn +13,58 điểm. VCB và nhóm dầu khí còn yếu."
+  },
+  {
+   "duong_dan": "signature.dong_tien_noi_gi",
+   "gia_tri": "Khớp lệnh 13.074 tỷ, chỉ cao hơn TB20 khoảng 4%; khối ngoại mua ròng 477,6 tỷ trong phiên nhưng lũy kế tháng vẫn bán ròng 1.224 tỷ."
+  },
+  {
+   "duong_dan": "the_gioi[0].muc",
+   "gia_tri": "Dow 52.389,8 (+2,15%), S&P 500 7.549,94 (+2,35%), Nasdaq +2,74% — phiên Mỹ đêm 9/11 (số chụp 4h–5h15 sáng 10/11 giờ VN)"
+  },
+  {
+   "duong_dan": "the_gioi[0].nguong",
+   "gia_tri": "Đỉnh 20 phiên S&P 500 7.805,45"
+  },
+  {
+   "duong_dan": "the_gioi[0].nhan",
+   "gia_tri": "FACT (kênh truyền dẫn là INTERPRETATION)"
+  },
+  {
+   "duong_dan": "the_gioi[1].muc",
+   "gia_tri": "Brent 90,8 USD/thùng (−1,91%) lúc 15h11 10/11"
+  },
+  {
+   "duong_dan": "the_gioi[1].nguong",
+   "gia_tri": "Đỉnh 20 phiên 117,64 USD/thùng"
+  },
+  {
+   "duong_dan": "the_gioi[1].kenh_truyen_dan",
+   "gia_tri": "Chi phí đầu vào và lạm phát; nhóm dầu khí VN giảm cùng phiên (tương quan, chưa đủ dữ liệu kết luận nhân quả)."
+  },
+  {
+   "duong_dan": "the_gioi[1].he_qua_neu_vuot",
+   "gia_tri": "Chưa đủ dữ liệu về ngưỡng đáy của Brent trong FACT để nêu hệ quả khi thủng."
+  },
+  {
+   "duong_dan": "the_gioi[1].nhan",
+   "gia_tri": "FACT (kênh truyền dẫn là INTERPRETATION)"
+  },
+  {
+   "duong_dan": "the_gioi[2].muc",
+   "gia_tri": "USD/VND 25.509 (−0,28%) lúc 10h55; DXY 101,579 (−0,07%) lúc 15h11 10/11"
+  },
+  {
+   "duong_dan": "the_gioi[2].nguong",
+   "gia_tri": "Đỉnh 20 phiên USD/VND 25.913; đỉnh 3 tháng 26.203"
+  },
+  {
+   "duong_dan": "the_gioi[2].kenh_truyen_dan",
+   "gia_tri": "Tỷ giá và lãi suất: tỷ giá hạ nhiệt giảm áp lực lên chính sách tiền tệ trong nước."
+  },
+  {
+   "duong_dan": "the_gioi[2].he_qua_neu_vuot",
+   "gia_tri": "Nếu tỷ giá quay lại vùng đỉnh 20 phiên 25.913, áp lực tỷ giá và dòng vốn ngoại tăng trở lại."
+  },
+  {
+   "duong_dan": "the_gioi[2].nhan",
+   "gia_tri": "FACT (kênh truyền dẫn là INTERPRETATION)"
+  },
+  {
+   "duong_dan": "dong_tien",
+   "gia_tri": "Khối ngoại mua ròng 477,6 tỷ (KDH +86,6, POW +77,0, SSI +68,0, VHM +59,3), bán ròng FPT −88,3, VIX −62,3; lũy kế tháng −1.224 tỷ, năm −123.146 tỷ. Tự doanh phiên hôm nay chưa có (9/11 bán ròng 447,9 tỷ; 5 phiên +325,9 tỷ). Một phiên nghiêng risk-on, chưa phải xu hướng."
+  },
+  {
+   "duong_dan": "index_distortion",
+   "gia_tri": "Vin góp +15,17 điểm (VIC +11,99 ≈ 42% mức tăng), phần còn lại +13,58 điểm (≈ +0,8%), rải đều (HVN 0,92, TCB 0,87, LPB 0,73, GVR 0,7). Tăng thật nhưng không đẹp như con số 28,75."
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.loai_moc",
+   "gia_tri": "Điều kiện cần"
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.nguon_goc",
+   "gia_tri": "5 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ"
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.ho_tro_ke_tiep",
+   "gia_tri": "Vùng 1.692,36–1.695,95, sâu hơn 1.665,36–1.689,32 (đáy 20 phiên 1.677,19)"
+  },
+  {
+   "duong_dan": "regime.ten",
+   "gia_tri": "Technical rebound (hồi kỹ thuật, chưa xác nhận xu hướng mới)"
+  },
+  {
+   "duong_dan": "regime.ung_ho",
+   "gia_tri": [
+    "VN-Index lấy lại MA10, MA20 và chớm vượt vùng 1.715–1.741, khớp lệnh 1,04× TB20.",
+    "Breadth 217 tăng / 92 giảm.",
+    "Khối ngoại mua ròng 477,6 tỷ trong phiên; chứng khoán, BĐS dẫn dắt."
+   ]
+  },
+  {
+   "duong_dan": "regime.phan_bac",
+   "gia_tri": [
+    "VN-Index vẫn dưới MA50 (1.765) và MA200 (1.789); kháng cự 1.772–1.799 phía trên.",
+    "VIC góp ~42% mức tăng; khớp lệnh chỉ cao hơn TB20 ~4%.",
+    "Khối ngoại lũy kế tháng vẫn bán ròng 1.224 tỷ; SSI, VIX còn dưới MA200 nên nhóm chứng khoán chưa xác nhận đáy."
+   ]
+  },
+  {
+   "duong_dan": "xoay_vong",
+   "gia_tri": "Phiên này nhóm dẫn là BĐS (+2,99%), du lịch (+2,20%), dịch vụ tài chính (+2,08%) — mang tính tấn công; dầu khí (−1,81%) và CNTT (−0,14%) đứng ngoài. Một phiên chưa đủ kết luận xoay vòng."
+  },
+  {
+   "duong_dan": "luan_diem_chinh",
+   "gia_tri": [
+    "VN-Index +28,75 điểm lên 1.743,07, chớm vượt mép trên vùng 1.715–1.741 nhưng còn dưới MA50/MA200.",
+    "Vin góp 15,17 điểm (VIC 11,99); phần còn lại +13,58 điểm và breadth 217/92 — tăng thật nhưng một nửa nhờ Vin.",
+    "Khớp lệnh 13.074 tỷ, cao hơn TB20 ~4%: có tiền nhưng còn mỏng; thỏa thuận chiếm 22,6%.",
+    "Khối ngoại mua ròng 477,6 tỷ trong phiên, lũy kế tháng vẫn bán ròng 1.224 tỷ.",
+    "Mốc chính 1.715–1.741: giữ thì hướng lên 1.772–1.799, thủng 1.715 thì về 1.692–1.696."
+   ]
+  },
+  {
+   "duong_dan": "phien_toi.xac_nhan",
+   "gia_tri": "Đóng cửa giữ trên 1.741 kèm khớp lệnh ≥ TB20 (~12.590 tỷ); nhóm chứng khoán (SSI) tiến lên vùng MA200."
+  },
+  {
+   "duong_dan": "nganh[0].ma[2].moc_theo_doi",
+   "gia_tri": 53.1
+  },
+  {
+   "duong_dan": "nganh[0].ma[2].thung_thi",
+   "gia_tri": "Thủng 52,6 (đáy 250 phiên) là mất đáy 1 năm; chưa đủ dữ liệu về hỗ trợ kế tiếp."
+  },
+  {
+   "duong_dan": "nganh[0].ma[2].diem_dung_cach_pct",
+   "gia_tri": 2.23
+  },
+  {
+   "duong_dan": "nganh[1].ma[1].thung_thi",
+   "gia_tri": "Thủng 12,85 thì lùi về quanh MA50 ~12,57."
+  },
+  {
+   "duong_dan": "nganh[4].ma[0].moc_theo_doi",
+   "gia_tri": 25.3
+  },
+  {
+   "duong_dan": "nganh[4].ma[0].thung_thi",
+   "gia_tri": "Thủng 24,71 (vùng có đáy 20 phiên) thì lùi về vùng 23,83–24,37."
+  },
+  {
+   "duong_dan": "nganh[4].nhan_dinh",
+   "gia_tri": "Đi ngược thị trường (−1,81%), cùng phiên Brent giảm 1,91% — tương quan, chưa đủ dữ liệu kết luận nhân quả."
+  },
+  {
+   "duong_dan": "nganh[0].nhan_dinh",
+   "gia_tri": "Tăng 1,05%, kém chỉ số; CTG, TCB ổn nhưng VCB vẫn dưới cả 4 MA — xác nhận một phần."
+  },
+  {
+   "duong_dan": "nganh[1].nhan_dinh",
+   "gia_tri": "Thước đo độ nhạy: SSI, VIX lấy lại MA10/20/50 kèm khối lượng ~1,6–1,7× TB20, nhưng còn dưới MA200 — tín hiệu hồi, chưa xác nhận đáy."
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "Chào anh chị. Phiên hôm nay VN-Index bật tăng tới gần 29 điểm, đóng cửa tại mốc 1.743 điểm. Nhưng điều mà nhiều người thắc mắc nhất lúc này là: đà tăng này đến hoàn toàn từ nhóm cổ phiếu Vin kéo điểm, hay là dòng tiền thực sự đã quay trở lại rộng khắp các nhóm ngành? Câu trả lời nằm ngay ở độ rộng thị trường với 217 mã tăng và thanh khoản khớp lệnh đã chính thức vượt qua mức trung bình 20 phiên. Ngay bây giờ, em và anh chị sẽ cùng bóc tách chi tiết các mốc kỹ thuật và dòng tiền nhé.",
+   "thay": "Chào anh chị. Hôm nay VN-Index tăng gần 29 điểm, đóng cửa quanh 1.743, cũng là mức cao nhất trong phiên. Nghe thì rất đẹp. Nhưng có một chi tiết em muốn anh chị để ý ngay từ đầu. Riêng nhóm Vin đã góp khoảng 15 điểm, mà một mình VIC là gần 12 điểm. Tức là hơn một nửa số điểm tăng đến từ một nhóm cổ phiếu. Ở chiều ngược lại, số mã tăng gấp hơn hai lần số mã giảm, và tiền khớp lệnh đã nhích lên trên trung bình 20 phiên. Vậy câu hỏi trung tâm hôm nay là: phiên tăng gần 29 điểm này là tiền thật đang quay lại thị trường, hay chủ yếu là VIC kéo chỉ số? Em sẽ đi qua từng lớp. Index nói gì, cổ phiếu nói gì, và dòng tiền nói gì. Cuối video em sẽ trả lời lại câu hỏi này, kèm cả những bằng chứng đi ngược với câu trả lời của em."
+  },
+  {
+   "tim": "Trước tiên, em điểm lại các mốc đã chia sẻ cùng anh chị ở các phiên trước. Mốc em đã nói về hỗ trợ VN-Index tại vùng 1.692 điểm vẫn đang giữ vững chuẩn xác. Với SSI, mốc hỗ trợ em đưa ra ở 19,2 điểm hôm nay đã phát huy tác dụng khi cổ phiếu bật tăng mạnh lên 20,65. Cổ phiếu HPG cũng duy trì rất tốt trên vùng đáy cũ 20,35 điểm như kịch bản em đã lường trước. Việc tuân thủ các mốc kỹ thuật giúp chúng ta luôn giữ được sự chủ động trước mọi nhịp đập của thị trường.",
+   "thay": "Trước khi vào phiên hôm nay, em điểm lại sổ dự báo. Hiện có ba mốc đang mở, đều có hạn năm phiên, và mới qua được một phiên. Thứ nhất, VN-Index giữ trên vùng khoảng 1.692. Hôm nay chỉ số đóng cửa quanh 1.743, cách mốc này hơn 50 điểm. Mốc vẫn giữ. Thứ hai, SSI giữ vùng 19,2. SSI đóng cửa 20,65, vẫn ở trên khá xa. Thứ ba, HPG không đóng cửa thủng đáy cũ 20,35. HPG đóng cửa 21,25, cũng còn giữ. Nhưng em muốn nói rõ một điều. Ba mốc này mới đi được một phần năm chặng đường. Giữ được một phiên chưa có nghĩa là nhận định đã đúng. Còn bốn phiên nữa thì sổ mới đóng. Phiên nào mốc bị phá, em sẽ nói thẳng trên kênh là nhận định đó sai, rồi mới đưa mốc mới. Đó là luật chơi em tự đặt ra cho mình."
+  },
+  {
+   "tim": "Nhìn sang bức tranh liên thị trường, đêm qua chứng khoán Mỹ ghi nhận một phiên bùng nổ mạnh mẽ. Chỉ số Dow Jones tăng 2,15%, S&P 500 tăng 2,35% và Nasdaq bứt phá 2,74%. Chỉ số đo lường rủi ro VIX hạ nhiệt mạnh tới 22,31%, lùi về mức 19,92 điểm, phản ánh tâm lý e ngại rủi ro của giới đầu tư toàn cầu đã giảm bớt đáng kể. Ở thị trường hàng hóa, giá dầu Brent tiếp tục đà giảm 1,91% trong phiên hôm nay, xuống còn 90,8 USD mỗi thùng. Tính chung 5 phiên vừa qua, giá dầu Brent đã lùi tới 12,36%. Sự hạ nhiệt của giá dầu giúp giảm bớt áp lực chi phí đầu vào và lạm phát, nhưng đồng thời cũng tạo ra thử thách trực tiếp cho nhóm cổ phiếu Dầu khí trong nước. Về mặt tỷ giá, chỉ số DXY giao dịch quanh mốc 101,57 điểm. Tỷ giá USD/VND tại các ngân hàng hạ nhiệt về quanh 25.509 đồng, giảm 0,28% trong phiên. Đây là biến số vĩ mô rất đáng chú ý. Nhờ tỷ giá hạ nhiệt, Ngân hàng Nhà nước đã chính thức thông báo sẽ thực hiện mua ngoại tệ giao ngay ở mức tỷ giá 25.500 VND/USD từ ngày 11/11. Động thái này giúp bổ sung nguồn thanh khoản tiền Đồng dài hạn cho hệ thống ngân hàng, giảm bớt áp lực chi phí vốn và tạo điều kiện ổn định mặt bằng lãi suất cho vay.",
+   "thay": "Giờ nhìn ra bên ngoài. Em chỉ nói những biến có đường truyền sang Việt Nam. Đầu tiên là chứng khoán Mỹ, phiên đêm qua theo giờ Việt Nam. Dow Jones tăng khoảng 2,2%, S&P 500 tăng khoảng 2,4%, Nasdaq tăng khoảng 2,7%. Chỉ số biến động VIX của Mỹ giảm hơn 22%, về quanh 20. Đây là một phiên bớt sợ hãi khá rõ. Nhưng anh chị lưu ý, S&P 500 ở khoảng 7.550, vẫn thấp hơn đỉnh 20 phiên quanh 7.805. Tức là Mỹ hồi mạnh, nhưng chưa lấy lại đỉnh gần. Kênh truyền sang Việt Nam ở đây là khẩu vị rủi ro. Khi thị trường lớn bớt sợ, tâm lý ở các thị trường nhỏ thường dễ chịu hơn. Em nói là thường, không phải luôn luôn. Châu Á hôm nay phân hóa. Nikkei tăng gần 2,9%. Thượng Hải gần như đi ngang. Hang Seng tăng nhẹ khoảng 0,3%. Hợp đồng tương lai S&P 500 lúc chiều nay tăng nhẹ khoảng 0,2%. Phiên Mỹ đêm nay thì em chưa có, nên chỉ dùng cho kịch bản ngày mai. Thứ hai là dầu Brent. Lúc khoảng 3 giờ chiều, Brent quanh 91 đô một thùng, giảm gần 2%. Đỉnh 20 phiên của Brent là gần 118. Tức là giá dầu đã hạ nhiệt rất xa so với đỉnh gần. Kênh truyền ở đây là chi phí đầu vào và lạm phát. Dầu hạ thì áp lực chi phí nhẹ đi. Nhưng với nhóm dầu khí trong nước, đây là biến cần theo dõi. Hôm nay nhóm dầu khí giảm gần 1,8%, là nhóm yếu nhất sàn. Hai chuyện xảy ra cùng lúc. Nhưng em chưa đủ dữ liệu để nói dầu giảm là nguyên nhân. Thứ ba là đồng đô la. DXY quanh 101,6, gần như đứng yên. Lợi suất trái phiếu Mỹ 10 năm quanh 4,86%, thấp hơn mức cao 20 phiên quanh 5,2%. USD/VND lúc gần 11 giờ trưa quanh 25.509, giảm gần 0,3%, thấp hơn khá nhiều so với đỉnh 20 phiên quanh 25.913. Kênh truyền ở đây là tỷ giá và lãi suất. Tỷ giá hạ nhiệt thì áp lực lên chính sách tiền tệ trong nước nhẹ đi. Đó là một điểm cộng cho bối cảnh. Còn nó có biến thành dòng vốn ngoại quay lại bền vững hay không thì phải xem thêm nhiều phiên."
+  },
+  {
+   "tim": "Trở lại với thị trường trong nước, VN-Index kết phiên tăng 28,75 điểm, tương ứng 1,68%, đạt 1.743 điểm. Độ rộng trên sàn HOSE ghi nhận 217 mã tăng, 92 mã giảm và 50 mã đứng giá. Sự đồng thuận giữa độ rộng và điểm số hôm nay là rất rõ ràng, cho thấy lực cầu lan tỏa tốt chứ không hề có hiện tượng xanh vỏ đỏ lòng. Về thanh khoản, tổng giá trị giao dịch trên HOSE đạt khoảng 16.901 tỷ đồng. Tuy nhiên, anh chị cần lưu ý là giao dịch thỏa thuận hôm nay chiếm tới 3.827 tỷ đồng, tương đương 22,6% tổng giá trị. Con số thực sự phản ánh lực cầu giao dịch trên bảng điện là thanh khoản khớp lệnh, đạt 13.074 tỷ đồng. So với mức 10.152 tỷ đồng của phiên trước, thanh khoản khớp lệnh hôm nay đã tăng đáng kể, đồng thời vượt qua mức trung bình 5 phiên là 12.991 tỷ đồng và vượt mức trung bình 20 phiên là 12.590 tỷ đồng. Như vậy, thị trường đã chuyển sang trạng thái có tiền khớp lệnh. Về dòng tiền lớn, khối ngoại sau chuỗi phiên bán ròng dồn dập đã quay lại mua ròng 477,6 tỷ đồng trên sàn HOSE. Họ tập trung giải ngân mạnh vào các cổ phiếu Bất động sản và Chứng khoán như KDH với 86,59 tỷ, POW 76,95 tỷ, SSI 68,01 tỷ, VHM 59,25 tỷ và NVL 57,27 tỷ. Ngược lại, phía bán ròng mạnh nhất là FPT với 88,31 tỷ và VIX 62,25 tỷ. Phía tự doanh công ty chứng khoán, dữ liệu phiên hôm nay chưa có; phiên trước đó ngày 9/11 họ đã bán ròng 447,9 tỷ đồng.",
+   "thay": "Bối cảnh bên ngoài dễ chịu. Vậy trong nước phản ứng ra sao? VN-Index đóng cửa khoảng 1.743, tăng gần 29 điểm, tương đương gần 1,7%. Mở cửa quanh 1.726, thấp nhất quanh 1.724, và đóng cửa đúng ở mức cao nhất phiên. Đóng cửa ở đỉnh phiên nghĩa là bên mua giữ thế chủ động tới cuối giờ. Về độ rộng, có 217 mã tăng, 92 mã giảm, 50 mã đứng giá. Có 4 mã trần và 2 mã sàn. Một nguồn đối chiếu khác cho số hơi khác, 221 mã tăng và 94 mã giảm. Hai nguồn lệch nhẹ, nhưng cùng một kết luận. Số mã tăng gấp hơn hai lần số mã giảm. Độ rộng đồng thuận với chỉ số. Giờ đến thanh khoản. Tổng giá trị giao dịch khoảng 16.900 tỷ. Nhưng trong đó gần 3.830 tỷ là thỏa thuận, chiếm gần 23%. Con số tổng vì vậy phóng đại mức tham gia thật. Tiền khớp lệnh, tức là tiền thật đặt lệnh trên bảng điện, khoảng 13.070 tỷ. So với phiên trước khoảng 10.150 tỷ, tăng gần 29%. So với trung bình 5 phiên khoảng 12.990 tỷ, gần như ngang. So với trung bình 20 phiên khoảng 12.590 tỷ, cao hơn khoảng 4%. Em đọc con số này như sau. Thị trường đang có tiền, nhưng chỉ nhỉnh hơn mức bình thường một chút. Đây chưa phải một phiên bùng nổ thanh khoản. Về khối ngoại, hôm nay họ mua ròng khoảng 480 tỷ. Phía mua tập trung ở KDH gần 87 tỷ, POW gần 77 tỷ, SSI khoảng 68 tỷ, VHM gần 60 tỷ, rồi NVL và DXG. Phía bán ròng mạnh nhất là FPT khoảng 88 tỷ, VIX khoảng 62 tỷ, MSB gần 55 tỷ. Nhưng anh chị đặt con số này vào bức tranh lớn hơn. Từ đầu tháng, khối ngoại vẫn bán ròng khoảng 1.220 tỷ. Từ đầu năm, họ đã bán ròng khoảng 123 nghìn tỷ. Một phiên mua ròng chưa đổi được xu hướng đó. Còn tự doanh, em chưa có số của phiên hôm nay. Phiên ngày 9/11, tự doanh bán ròng khoảng 450 tỷ. Cộng dồn 5 phiên gần nhất thì họ vẫn mua ròng khoảng 330 tỷ. Nên em không kết luận gì về tự doanh hôm nay. Tóm lại về dòng tiền: phiên này nghiêng về chấp nhận rủi ro. Nhưng đó là kết luận của một phiên, chưa phải xu hướng."
+  },
+  {
+   "tim": "Để hiểu đúng bản chất của phiên tăng điểm hôm nay, chúng ta phải bóc tách sự đóng góp của các nhóm cổ phiếu trụ. Riêng nhóm cổ phiếu Vin đã đóng góp tới 15,17 điểm vào đà tăng của chỉ số chung. Trong đó, VIC đóng góp tới 11,99 điểm và VHM đóng góp 2,69 điểm. Nếu tách riêng ảnh hưởng của nhóm Vin ra, phần còn lại của thị trường vẫn đóng góp tới 13,58 điểm tăng. Điều này chứng minh rằng đà tăng hôm nay rất lành mạnh. Nhóm Vin giữ vai trò là bệ đỡ kéo tâm lý, tạo tiền đề để dòng tiền lan tỏa sang các nhóm ngành khác như Bất động sản (+2,99%), Chứng khoán (+2,08%) và Ngân hàng (+1,05%).",
+   "thay": "Giờ là câu hỏi quan trọng nhất của ngày. Index tăng gần 29 điểm, nhưng thị trường thật sự tăng bao nhiêu? Nhóm Vin góp khoảng 15 điểm. Trong đó VIC gần 12 điểm, VHM khoảng 2,7 điểm, VPL và VRE góp thêm một chút. Bỏ nhóm Vin ra, phần còn lại góp khoảng 13,6 điểm. Như vậy hơn một nửa số điểm tăng đến từ một nhóm. Riêng VIC đã chiếm hơn 40% số điểm của cả chỉ số. Đây là phần em không thể bỏ qua. Nhưng phần còn lại cũng không nhỏ. Gần 14 điểm, cộng với độ rộng 217 mã tăng. Sau Vin, các mã góp điểm nhiều nhất là HVN gần 1 điểm, TCB gần 0,9 điểm, LPB và GVR mỗi mã khoảng 0,7 điểm. Mỗi mã chỉ góp dưới 1 điểm. Tức là phần tăng ngoài Vin là tăng rải đều, không dồn vào một mã nào. Phía kéo lùi chỉ số thì rất nhẹ. BSR lấy đi khoảng nửa điểm. PVD, DCM, PLX mỗi mã chưa tới 0,1 điểm. Về ngành, bất động sản tăng mạnh nhất, gần 3%, nhưng con số này có phần VIC và VHM bên trong. Du lịch giải trí tăng khoảng 2,2%. Dịch vụ tài chính, tức là có nhóm chứng khoán, tăng khoảng 2,1%. Ngân hàng tăng khoảng 1%. Phía giảm có dầu khí giảm gần 1,8%, y tế giảm khoảng 0,5%, công nghệ giảm nhẹ khoảng 0,1%. Vậy em kết luận phần này thế nào? Phiên tăng có VIC kéo rất mạnh. Nhưng nếu bỏ Vin ra, chỉ số vẫn tăng khoảng 14 điểm, tức là gần 0,8%. Đó là một phiên tăng thật, chỉ là không đẹp như con số 29 điểm."
+  },
+  {
+   "tim": "Về mặt kỹ thuật, mốc em theo dõi quan trọng nhất hiện nay chính là vùng 1.715–1.741 điểm. Đây là vùng cản rất mạnh rất mạnh, được hình thành từ 5 lần chạm trước đó, kết hợp với vùng khối lượng lớn và đỉnh cũ ngắn hạn. Trong phiên hôm nay, VN-Index đã đóng cửa tại 1.743 điểm, tức là chớm vượt qua mép trên của vùng cản này. Điều kiện quan trọng nhất cho các phiên tới là chỉ số cần duy trì mức đóng cửa nằm hoàn toàn trên mốc 1.741 điểm. Nếu giữ vững được vùng 1.715–1.741 điểm, xu hướng hồi phục kỹ thuật sẽ được xác nhận củng cố, mở ra mục tiêu tiến lên vùng kháng cự tiếp theo ở 1.772–1.798 điểm. Đây là vùng kháng cự cực mạnh rất mạnh, nơi hội tụ của cả đường MA50 và MA200. Ngược lại, nếu chỉ số bị bán ngược và đóng cửa thủng lại vùng 1.715 điểm, đà tăng hôm nay sẽ bị vô hiệu hóa và VN-Index sẽ phải quay về kiểm tra lại hỗ trợ cũ quanh 1.692–1.695 điểm.",
+   "thay": "Index thì vậy. Vậy trên biểu đồ, chỉ số đang đứng ở đâu? Mốc chính em chọn hôm nay là vùng khoảng 1.715 đến 1.741. Vùng này đến từ đâu? Nó đã được chạm khoảng 5 lần. Ở đây có cả đáy cũ, đỉnh cũ, chân của một nến tăng mạnh, và là vùng giao dịch khối lượng lớn. Nghĩa là rất nhiều người đã mua bán quanh vùng này, nên thị trường nhận ra nó. Hôm nay chỉ số đóng cửa quanh 1.743, tức là chỉ vừa nhích qua mép trên của vùng khoảng 2 điểm. Em gọi đây là chớm vượt, chưa phải vượt dứt khoát. Thêm một chi tiết. VN-Index hiện đã nằm trên MA10 quanh 1.733 và MA20 quanh 1.731. Nhưng vẫn nằm dưới MA50 quanh 1.765 và MA200 quanh 1.789. Nhánh thứ nhất, nếu giữ. Nếu các phiên tới chỉ số đóng cửa giữ trên khoảng 1.741, kèm tiền khớp lệnh từ mức trung bình 20 phiên trở lên, thì vùng cản cũ có thể chuyển thành vùng đỡ. Khi đó kháng cự kế tiếp là vùng khoảng 1.772 đến 1.799. Đây là vùng dày nhất phía trên. Nó đã được chạm khoảng 8 lần, có cả MA50, MA200 và đỉnh 20 phiên. Ở nhánh giữ, em kỳ vọng độ rộng duy trì được, và các nhóm nhạy như chứng khoán giữ được nhịp. Nhánh thứ hai, nếu vỡ. Nếu chỉ số quay lại đóng cửa dưới khoảng 1.715, thì phiên tăng hôm nay coi như thất bại trong việc vượt cản. Hỗ trợ kế tiếp là vùng khoảng 1.692 đến 1.696. Sâu hơn là vùng khoảng 1.665 đến 1.689, nơi có đáy 20 phiên quanh 1.677. Ở nhánh vỡ, em sẽ để ý độ rộng có quay lại cảnh mã giảm nhiều hơn mã tăng hay không, và nhóm chứng khoán có mất lại các đường trung bình ngắn hay không. Tín hiệu xác nhận là đóng cửa giữ trên 1.741 kèm khớp lệnh trên trung bình 20 phiên. Tín hiệu vô hiệu là một phiên đóng cửa dưới 1.715 kèm số mã giảm áp đảo. Nằm giữa hai mốc này thì em coi là đang kiểm tra lại, chưa kết luận."
+  },
+  {
+   "tim": "Bây giờ em và anh chị sẽ cùng lướt qua các nhóm ngành chính trên thị trường nhé. Đầu tiên là nhóm Ngân hàng. Nhóm này hôm nay tăng nhẹ 1,05%, đóng vai trò giữ nhịp. CTG đóng cửa tại 31,9, tăng 0,79%, đã lấy lại đường MA10 và MA20. Mốc em theo dõi với CTG là vùng 31,51; hỗ trợ mạnh là 30,29. Thủng 30,29 thì cấu trúc hồi phục gãy, còn nếu vượt cản 32,62 sẽ mở ra nhịp tăng mới; P/B hiện ở mức 1,19. TCB tăng 1,85% lên 22,0, nằm trên MA200 tại 21,42; vùng theo dõi là 21,91; cản phía trên ở 22,72. VCB tăng nhẹ 0,37% lên 53,8, vẫn nằm dưới đường MA10 tại 54,81; hỗ trợ gần là vùng 52,6. MBB đóng 19,4, lấy lại MA10; cản trên quanh 19,6. ACB tăng 0,98% lên 20,7. STB tăng 1,75% lên 69,7, đang test vùng kháng cự 68,3–70,2. VPB tăng 1,35% lên 22,55. HDB tăng 1,35% lên 22,5. SHB tăng 1,87% lên 10,9. LPB bứt phá 3,44% lên 36,1. MSB tăng nhẹ 0,31% lên 16,35. TPB tăng 1,2% lên 12,7. Tiếp theo là nhóm Chứng khoán — thước đo độ nhạy của thị trường. Nhóm này hôm nay bùng nổ tăng 2,08%. SSI tăng mạnh 3,77% lên 20,65, thanh khoản gấp 1,66 lần trung bình 20 phiên, vượt qua cả MA10 và MA50. Mốc em theo dõi cho SSI là vùng 20,38; mốc hỗ trợ kỹ thuật gần nhất ở 19,65; nếu thủng 19,65 thì cấu trúc gãy; kháng cự trước mắt ở vùng 21,0; P/B hiện ở mức 1,53. VCI tăng 1,52% lên 20,0, vượt MA10 và MA50; cản gần ở 20,6. HCM tăng 0,86% lên 23,45, nằm ngay trên MA200 tại 23,15. VND bứt phá 3,11% lên 14,9. VIX tăng 3,08% lên 13,4, thanh khoản gấp 1,58 lần trung bình. SHS tăng 3,79% lên 13,7. MBS tăng 4,4% lên 16,6. CTS đứng giá 23,05. FTS tăng 4,17% lên 20,0. BSI tăng 0,52% lên 28,8. TCX tăng 1,23% lên 28,85. Nhóm Bất động sản dẫn đầu đà tăng toàn thị trường (+2,99%). VHM tăng 2,65% lên 62,0, đóng góp 2,69 điểm cho index; mốc theo dõi là 61,39; hỗ trợ tại 60,1; kháng cự quanh 63,22. VIC tăng 3,24% lên 242,0, gánh chỉ số với 11,99 điểm tăng. VRE tăng 1,26% lên 24,1. VPL tăng 0,97% lên 93,8. KDH bứt phá 5,65% lên 15,9, khối lượng khớp lệnh gấp 3,15 lần trung bình 20 phiên, được khối ngoại mua ròng 86,59 tỷ; mốc theo dõi là 15,82; hỗ trợ ở 15,25; kháng cự ở 16,55. NLG tăng 4,21% lên 23,5. DXG tăng 4,11% lên 11,4. PDR tăng 2,59% lên 11,9. DIG tăng 2,4% lên 10,65. NVL tăng 3,33% lên 10,85. HDC giảm 1,13% xuống 13,15. TCH tăng 2,64% lên 13,6. Nhóm Thép phục hồi nhẹ 1,38%. HPG tăng 1,67% lên 21,25, giữ vững trên các đường MA10, MA20, MA50; mốc theo dõi là 21,01; mốc cắt lỗ theo kỹ thuật là 20,35; kháng cự gần ở 21,74; P/B ở 1,19. HSG đứng giá 10,9. NKG giảm 1,22% xuống 12,1. Nhóm Khu công nghiệp ghi nhận KBC tăng 0,93% lên 27,2. IDC tăng 3,15% lên 36,0, đóng trên MA10 và MA20. BCM tăng 1,99% lên 38,35. SZC tăng 0,49% lên 20,35. VGC tăng 3,18% lên 40,6. GVR tăng 2,95% lên 29,65. Nhóm Đầu tư công sôi động với VCG tăng 2,67% lên 15,4. HHV tăng 4,0% lên 9,88. CII tăng 2,55% lên 14,1. PLC tăng 3,05% lên 20,3. CTD tăng 1,28% lên 71,4, đang test MA200. C4G tăng 6,67% lên 4,8. Trái ngược lại, nhóm Dầu khí giảm mạnh nhất thị trường (-1,81%) do chịu ảnh hưởng từ giá dầu Brent thế giới giảm. GAS tăng nhẹ 0,14% lên 73,1. BSR giảm 1,93% xuống 25,45, nằm dưới tất cả các đường MA ngắn hạn; mốc theo dõi là 25,45; hỗ trợ ở 24,71; cản tại 25,91. PVS giảm 2,41% xuống 28,4. PVD giảm 2,91% xuống 16,7. PVT giảm 0,49% xuống 20,5. PLX giảm 0,76% xuống 32,8. OIL giảm 0,79% xuống 12,5. Nhóm Bán lẻ - Tiêu dùng phục hồi tích cực (+1,48%). MWG tăng 2,35% lên 74,0, lấy lại MA10 và MA50; mốc theo dõi là 72,5–74,6; hỗ trợ 70,26. DGW tăng 2,2% lên 39,55. MSN tăng 1,54% lên 72,6. VNM tăng 1,76% lên 57,9. FRT tăng 2,52% lên 146,4. PNJ bứt phá 3,52% lên 14,7. SAB tăng nhẹ 0,23% lên 42,9. Nhóm Vận tải - Cảng biển có GMD tăng 1,52% lên 53,5. HAH tăng 0,94% lên 48,2. VSC tăng 1,88% lên 13,55. VOS tăng 0,94% lên 10,75. VTP tăng 0,77% lên 46,1. Nhóm Phân bón - Hóa chất diễn hóa trái chiều: DPM tăng 0,78% lên 19,45. DCM giảm 2,59% xuống 30,1 do ngoại bán ròng. DGC tăng nhẹ 0,15% lên 32,85. BFC tăng 1,75% lên 58,3. CSV đứng giá 22,6. Nhóm Thủy sản - Dệt may ghi nhận VHC tăng 2,25% lên 49,9. ANV tăng 0,86% lên 17,6. IDI tăng 1,23% lên 4,93. TNG tăng 1,16% lên 17,5. MSH giảm 0,29% xuống 34,8. VGT tăng 1,79% lên 11,4. Nhóm Điện - Năng lượng có NT2 tăng 2,24% lên 22,8. POW giảm nhẹ 0,4% xuống 12,5 nhưng được ngoại mua ròng gần 77 tỷ. PC1 tăng 0,3% lên 16,55. HDG tăng 3,09% lên 16,7. REE tăng 1,06% lên 47,7. GEX tăng 1,37% lên 22,25. Nhóm Cao su giao dịch trầm lắng: DRC tăng 0,11% lên 8,92. DRI đứng giá 13,3. PHR đứng giá 29,65. DPR giảm 1,05% xuống 37,7. Cuối cùng là nhóm Công nghệ — tiếp tục suy yếu nhẹ (-0,14%). FPT giảm 0,2% xuống 50,9, bị khối ngoại bán ròng 88,31 tỷ, nằm dưới MA10 tại 51,95; hỗ trợ gần ở mốc 50,4. CMG tăng 0,28% lên 17,6. CTR đứng giá 63,9. VGI tăng 0,68% lên 73,8.",
+   "thay": "Giờ đi qua ngành. Em đi theo thứ tự quen thuộc, và chỉ nói khi có điều đáng nói. Đầu tiên là ngân hàng. Cả nhóm tăng khoảng 1%. Tăng, nhưng kém chỉ số, và kém xa bất động sản hay chứng khoán. Trong nhóm có phân hóa rõ. CTG đóng cửa 31,9, tăng gần 0,8%. CTG đã nằm trên MA10, MA20 và MA50. Hiện đang kiểm tra vùng khoảng 31,5 đến 32,4, cũng là đỉnh 20 phiên. Kháng cự kế tiếp là vùng khoảng 32,6 đến 33,4, nơi có MA200. Vượt được 32,6 thì CTG thoát khỏi vùng cản gần. Hỗ trợ kế tiếp là khoảng 30,3, mép dưới của vùng có MA50. Mất 30,3 thì cấu trúc hồi gãy, và có thể lùi về vùng khoảng 28,9 đến 29,7. P/B khoảng 1,2, đây là vùng quan sát, chưa phải điều kiện. TCB đóng cửa 22, tăng gần 1,9%, góp gần 0,9 điểm, là mã ngoài Vin góp nhiều thứ hai. Nhưng khối lượng chỉ bằng khoảng 0,6 lần trung bình 20 phiên. Giá tăng mà khối lượng thấp, em chưa coi là tín hiệu mạnh. TCB nằm trên MA200 quanh 21,4, nhưng vẫn dưới MA20 quanh 22,1. Mốc theo dõi là vùng khoảng 21,9 đến 22,5. Đóng cửa trên 22,5 là xác nhận. Kháng cự kế tiếp khoảng 22,7. Hỗ trợ kế tiếp khoảng 21,1. Mất 21,1 thì TCB nằm dưới MA200, và có thể lùi về vùng khoảng 20,4. P/B khoảng 1,2. VCB là mã yếu nhất trong ba mã ngân hàng em xem. Đóng cửa 53,8, chỉ tăng gần 0,4%. VCB vẫn nằm dưới cả bốn đường MA10, MA20, MA50 và MA200, và đã 8 phiên liền dưới MA10. Hỗ trợ gần là vùng khoảng 52,6 đến 53,1. 52,6 cũng là đáy thấp nhất một năm. Nếu mất vùng này, em chưa có hỗ trợ kế tiếp trong dữ liệu, nên chưa đủ dữ liệu để nói VCB lùi về đâu. Chiều lên, VCB cần vượt lại khoảng 55,5, nơi có MA20 và vùng cản có MA50. Khối ngoại bán ròng VCB khoảng 16 tỷ. P/B khoảng 1,8, cao nhất trong ba mã ngân hàng em xem. Vậy ngân hàng nói gì? Nhóm có tham gia. CTG và TCB khá ổn, LPB góp khoảng 0,7 điểm. Nhưng VCB, mã vốn hóa lớn nhất nhóm, thì vẫn yếu. Ngân hàng hôm nay xác nhận một phần cho chỉ số, chưa xác nhận hoàn toàn. Tiếp theo là chứng khoán, nhóm em dùng làm thước đo độ nhạy. Ngành dịch vụ tài chính tăng khoảng 2,1%. SSI đóng cửa 20,65, tăng gần 3,8%, khối lượng khoảng 1,7 lần trung bình 20 phiên. SSI đã nằm trên MA10, MA20 và MA50, nhưng vẫn dưới MA200 quanh 21,6. Em sẽ nói kỹ SSI ở phần mã đáng nói. VIX đóng cửa 13,4, tăng khoảng 3,1%, khối lượng khoảng 1,6 lần trung bình. VIX cũng đã lấy lại MA10, MA20, MA50, nhưng còn cách MA200 khá xa, quanh 15,1. Mốc theo dõi là vùng khoảng 13,3 đến 13,7, cũng là đỉnh 20 phiên. Đóng cửa trên 13,7 là xác nhận. Kháng cự kế tiếp khoảng 13,8. Hỗ trợ kế tiếp khoảng 12,9. Mất 12,9 thì có thể lùi về quanh MA50, khoảng 12,6. Một điểm trái chiều: khối ngoại bán ròng VIX khoảng 62 tỷ. Giá tăng, khối lượng tốt, nhưng ngoại lại bán. P/E của VIX khoảng 20, cao hơn hẳn SSI. Vậy chứng khoán nói gì? Có lấy lại các đường trung bình ngắn, có khối lượng. Đó là tín hiệu nhạy tốt. Nhưng cả hai mã còn dưới MA200. Nên em coi đây là tín hiệu hồi, chưa phải tín hiệu xác nhận đáy. Sang bất động sản, nhóm tăng mạnh nhất, gần 3%. VHM đóng cửa 62, tăng khoảng 2,7%, nhưng khối lượng chỉ khoảng 0,6 lần trung bình. VHM đang nằm đúng trên MA20 quanh 62, nhưng vẫn dưới MA10, MA50 và MA200. Kháng cự kế tiếp khoảng 63,2. Hỗ trợ kế tiếp khoảng 60,1. Mất vùng này thì có thể về đáy 20 phiên quanh 57,6. Khối ngoại mua ròng VHM gần 60 tỷ. P/B khoảng 1,7. KDH em để sang phần mã đáng nói. Ngoài ra khối ngoại cũng mua ròng NVL và DXG, mỗi mã trên 50 tỷ. Tiền ngoại hôm nay khá rõ ở bất động sản, nhưng đó mới là một phiên. Thép, HPG là mốc neo. HPG đóng cửa 21,25, tăng gần 1,7%, khối lượng khoảng 0,85 lần trung bình. Nằm trên MA10, MA20 và MA50, dưới MA200 quanh 22,9. Đang kiểm tra vùng khoảng 21 đến 21,6. Đóng cửa trên 21,6 là xác nhận. Kháng cự kế tiếp khoảng 21,7 đến 22,4. Hỗ trợ kế tiếp là vùng khoảng 20,35 đến 20,9. 20,35 cũng chính là mốc trong sổ dự báo. Mất 20,35 thì có thể về vùng khoảng 19,6. Khối ngoại mua ròng HPG gần 37 tỷ. P/B khoảng 1,2. Giá thép trong nước em chưa có nguồn, nên em không bàn câu chuyện ngành thép hôm nay. Dầu khí là nhóm đi ngược, giảm gần 1,8%. BSR đóng cửa 25,45, giảm gần 1,9%, lấy đi khoảng nửa điểm của chỉ số. Em nói BSR ở phần sau. Vài nhóm khác em lướt nhanh. Du lịch giải trí tăng khoảng 2,2%, với HVN góp gần 1 điểm cho chỉ số. GVR góp khoảng 0,7 điểm. POW được khối ngoại mua ròng gần 77 tỷ. DCM bị khối ngoại bán khoảng 30 tỷ, và lấy đi một chút điểm. Giá urê và giá cao su em chưa có nguồn, nên không kết luận cho phân bón và cao su. Cuối cùng là công nghệ. Ngành giảm nhẹ khoảng 0,1%, và FPT là mã bị khối ngoại bán ròng mạnh nhất sàn, khoảng 88 tỷ. Trong một phiên gần như cả thị trường xanh, đây là chi tiết đáng ghi lại. Nhưng em chưa kết luận tiền đang rời công nghệ chỉ từ một phiên. Vậy xoay vòng thì sao? Hôm nay nhóm dẫn là bất động sản, chứng khoán, du lịch. Đó là các nhóm nhạy, mang tính tấn công. Dầu khí và công nghệ thì đứng ngoài. Nhưng một phiên chưa đủ để em gọi là dòng tiền xoay ngành. Em cần thêm vài phiên nữa."
+  },
+  {
+   "tim": "Trong phiên hôm nay, có 3 mã cổ phiếu đặc biệt nổi bật mà anh chị nên lưu ý. Thứ nhất là HVN thuộc nhóm Du lịch và Giải trí. HVN hôm nay tăng kịch trần 6,78%, đóng cửa ở mức 22,85, khối lượng giao dịch gấp 3,26 lần trung bình 20 phiên. Cổ phiếu này đã vượt qua vùng MA200 tại 22,78 và đang kiểm tra vùng cản đỉnh cũ 22,68–23,35. Nếu tích lũy thành công trên 22,8, HVN sẽ củng cố xu hướng tăng trung hạn. Thứ hai là NTL của nhóm Bất động sản, cũng tăng kịch trần 6,85% lên mốc 13,25 với thanh khoản nổ đột biến gấp 7,71 lần trung bình 20 phiên. NTL đã vượt MA10, MA20 và MA50, mốc theo dõi tiếp theo là vùng cản 13,8 điểm. Thứ ba là KDH, một mã địa ốc thu hút dòng tiền ngoại rất mạnh với 86,59 tỷ đồng mua ròng. KDH tăng 5,65% lên 15,9, khối lượng khớp lệnh gấp 3,15 lần trung bình. Việc xuất hiện các phiên tăng kịch trần kèm khối lượng nổ lớn ở nhóm cổ phiếu riêng lẻ cho thấy khẩu vị rủi ro của dòng tiền thị trường đang hồi phục rõ rệt.",
+   "thay": "Ba mã em chọn hôm nay, mỗi mã làm rõ một phần câu chuyện. Thứ nhất là KDH. Đây là mã được khối ngoại mua ròng nhiều nhất sàn, gần 87 tỷ. KDH tăng khoảng 5,7%, lên 15,9. Khối lượng gấp hơn 3 lần trung bình 20 phiên. Chỉ trong một phiên, KDH vượt cả MA10, MA20 và MA50. Tính từ đáy ngày 3/11 quanh 12,75, KDH đã tăng gần 25%. Nhưng KDH vẫn nằm dưới MA200 khá xa, khoảng 18%. Hiện KDH đang kiểm tra vùng khoảng 15,8 đến 16, cũng là đỉnh 20 phiên. Đóng cửa vượt hẳn 16 là xác nhận. Kháng cự kế tiếp khoảng 16,6, rồi khoảng 17. Hỗ trợ kế tiếp là vùng khoảng 15,25 đến 15,5. Mất 15,25 thì có thể lùi về khoảng 14,7. Khoảng cách tới 15,25 là khoảng 4%, nằm trong mức rủi ro 7% em vẫn dùng. P/B khoảng 1, P/E khoảng 11. Vì sao KDH quan trọng? Vì nó cho thấy tiền ngoại và tiền nội cùng vào một mã đang ở vùng đáy. Nhưng tăng gần 25% từ đáy trong thời gian ngắn thì rủi ro đuổi giá cũng cao. Thứ hai là SSI, mã đầu ngành chứng khoán. SSI tăng gần 3,8% lên 20,65, khối lượng khoảng 1,7 lần trung bình. Khối ngoại mua ròng khoảng 68 tỷ. Một chi tiết trái chiều: tự doanh phiên 9/11 lại bán ròng SSI khoảng 89 tỷ, là mã bị tự doanh bán nhiều nhất. Hai khối đang nhìn SSI khác nhau. SSI đang kiểm tra vùng khoảng 20,4 đến 21, có MA50 bên trong. Kháng cự kế tiếp là vùng khoảng 21 đến 21,4, có MA200. Hỗ trợ kế tiếp là vùng khoảng 19,65 đến 20,1. Mất 19,65 thì SSI rơi xuống dưới MA50 và có thể lùi về mốc 19,2 trong sổ dự báo. P/B khoảng 1,5. Vì sao quan trọng? SSI là nhiệt kế của nhóm chứng khoán. SSI vượt được MA200 thì em mới coi là nhóm này bắt đầu xác nhận. Thứ ba là BSR, mã đi ngược thị trường. BSR giảm gần 1,9% xuống 25,45, khối lượng khoảng 1,4 lần trung bình. Đã 9 phiên liền nằm dưới MA10, và nằm dưới cả MA20, MA50, MA200. So với đỉnh 60 phiên ngày 29/9 quanh 33,45, BSR đã mất gần 24%. Hỗ trợ gần là vùng khoảng 24,7 đến 25,3, có đáy 20 phiên. Mất 24,7 thì có thể về vùng khoảng 23,8 đến 24,4. Chiều lên, BSR phải vượt lại khoảng 25,9 mới bớt yếu. Khối ngoại bán ròng khoảng 22 tỷ. P/E khoảng 4,6, thấp. Nhưng định giá thấp chưa đủ để nói là đáy. Vì sao quan trọng? BSR cho thấy phiên hôm nay không phải mã nào cũng xanh. Và nó trùng thời điểm với giá dầu hạ nhiệt mạnh. Em nói là trùng thời điểm, chưa nói là nguyên nhân."
+  },
+  {
+   "tim": "Tổng hợp lại, thị trường hiện tại đang chuyển dịch sang trạng thái Phục hồi kỹ thuật (Technical rebound) có sự xác nhận của thanh khoản khớp lệnh. Yếu tố củng cố cho đà tăng trong phiên tới là VN-Index phải giữ vững được giá đóng cửa trên mốc 1.741 điểm và khối ngoại duy trì đà mua ròng. Ngược lại, kịch bản đà tăng bị làm yếu sẽ xảy ra nếu chỉ số quay đầu bị bán ngược đóng cửa thủng mốc 1.715 điểm. Anh chị lưu ý, dù thị trường bứt phá tốt nhưng kháng cự mạnh phía trên quanh 1.772–1.798 điểm vẫn là vùng thử thách lớn, nên chúng ta ưu tiên quản trị rủi ro ở các mã chạm cản.",
+   "thay": "Tổng hợp lại. Em xếp thị trường hiện tại vào trạng thái hồi kỹ thuật, chưa xác nhận xu hướng mới. Bằng chứng ủng hộ: chỉ số lấy lại MA10, MA20 và chớm vượt vùng cản 1.715 đến 1.741. Cứ hơn hai mã tăng mới có một mã giảm. Khớp lệnh trên trung bình 20 phiên. Khối ngoại mua ròng. Chứng khoán và bất động sản dẫn dắt. Còn bằng chứng có thể làm em sai: nếu các phiên tới thanh khoản tiếp tục tăng, độ rộng duy trì, và chỉ số vượt được vùng MA50, MA200 quanh 1.772 đến 1.799, thì đây có thể là đầu một xu hướng mới, không chỉ là nhịp hồi. Chiều ngược lại cũng phải nói. Chỉ số vẫn dưới MA50 và MA200. Hơn 40% số điểm đến từ VIC. Thanh khoản chỉ nhỉnh hơn bình thường khoảng 4%. Khối ngoại vẫn bán ròng từ đầu tháng. Thị trường đang có tiền, nhưng mức có tiền còn mỏng. Quay lại câu hỏi đầu video. Phiên tăng gần 29 điểm này là tiền thật quay lại, hay VIC kéo? Câu trả lời của em là cả hai. VIC kéo hơn 40% số điểm. Nhưng phần còn lại vẫn tăng khoảng 14 điểm, độ rộng tốt, và tiền khớp lệnh thật cao hơn mức bình thường. Đây là tiền thật, nhưng chưa phải tiền lớn. Phiên tới, em theo dõi bốn điều. Một, củng cố: chỉ số giữ trên 1.741 và khớp lệnh từ khoảng 12.600 tỷ trở lên. Hai, làm yếu: chỉ số đóng cửa lại dưới 1.741, hoặc lại tăng nhờ vài mã trụ trong khi độ rộng hẹp lại. Ba, xác nhận: nhóm chứng khoán, nhất là SSI, tiến lên vùng MA200. Bốn, vô hiệu: một phiên đóng cửa dưới 1.715 kèm số mã giảm áp đảo. Còn phiên Mỹ đêm nay và số tự doanh hôm nay, em sẽ cập nhật khi có."
+  },
+  {
+   "tim": "Cảm ơn anh chị đã theo dõi bản tin hôm nay. Anh chị đừng quên nhấn Đăng ký kênh để cập nhật sớm nhất các phân tích kỷ luật từ em nhé. Xin chào và hẹn gặp lại anh chị trong bản tin ngày mai!",
+   "thay": "Đó là toàn bộ phần rà soát hôm nay. Nếu anh chị thấy cách đi từng lớp như thế này có ích, anh chị đăng ký kênh để theo dõi các phiên tiếp theo. Mốc nào đúng, mốc nào sai, em sẽ ghi lại và nói thẳng trên kênh. Chào anh chị, hẹn gặp lại ở phiên sau."
+  }
+ ],
+ "slide": {
+  "cau_hoi": "Tăng gần 29 điểm: tiền thật quay lại hay VIC kéo?",
+  "regime": "Hồi kỹ thuật, chưa xác nhận xu hướng mới",
+  "ma_dang_noi": [
+   "KDH",
+   "SSI",
+   "BSR"
+  ],
+  "ly_do": {
+   "KDH": "Khối ngoại mua ròng nhiều nhất sàn, khối lượng 3× TB20, vượt MA10/20/50 trong một phiên.",
+   "SSI": "Nhiệt kế nhóm chứng khoán: lấy lại MA50 với khối lượng 1,7×, nhưng còn dưới MA200 và tự doanh bán ròng.",
+   "BSR": "Đi ngược thị trường, 9 phiên dưới MA10, lấy đi nhiều điểm nhất của chỉ số."
+  },
+  "tieu_de_ma": {
+   "KDH": "ngoại mua mạnh, test đỉnh 20 phiên",
+   "SSI": "lấy lại MA50, cản MA200",
+   "BSR": "dưới mọi MA, test đáy 20 phiên"
+  }
+ }
+}

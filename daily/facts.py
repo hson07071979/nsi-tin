@@ -205,7 +205,9 @@ def collect(today: date, cfg: dict, log: list[str]) -> dict:
     # ---- liên thị trường + nsi-tin + đèn NSI
     the_gioi = sources.world(cfg["the_gioi"])
     tin_sang = _nsi_tin(t)
-    nsi = nsi_context.load()
+    # Bản Daily là kịch bản CÔNG KHAI (YouTube): chỉ mang ĐÈN thị trường sang, không mang mã đang cầm /
+    # watchlist / bảng theo dõi cửa V của hệ thống (11/11/2026).
+    nsi = {k: v for k, v in (nsi_context.load() or {}).items() if k.startswith("den_") or k == "asof"}
 
     return {
         "ngay": t, "luc_lay": s0.get("time"),

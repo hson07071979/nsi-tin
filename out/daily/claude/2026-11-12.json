@@ -1,0 +1,191 @@
+{
+  "ngay": "2026-11-12",
+  "ban_goc": "cach_1_luot",
+  "kiem_tra": [
+    "Bản Gemini (gemini-3.8-flash) ĐẠT: 3.419 chữ, đủ 10 phần, loi rỗng → chỉ kiểm, không viết lại.",
+    "Breadth hai nguồn lệch: 94/199/65 (chính) và 103/203/65 (đếm đối chiếu) — lời thoại dùng 94/199.",
+    "Brent: 93,32 so với đỉnh 20 phiên 117,64 là giảm ~20,7%, không phải 'gần 12%' — đã sửa.",
+    "Bỏ CPI Mỹ và giá WTI 87,09: không có trong FACT. Bỏ 'sau phiên mua nhẹ hôm qua' / 'quay lại bán ròng': không có số khối ngoại phiên trước.",
+    "Bỏ mốc của BID, MBB, TCB, NVB, VHM (không có FACT của mã) và 'gap 234,5' (VIC), 'gap 20,4' (VPB): không truy được; PNJ moc 14,5 không có căn cứ → null.",
+    "Ngưỡng thanh khoản 13.000 tỷ / 10.000 tỷ và 'trên 250 mã đỏ' không có căn cứ → đổi về TB20 (12.672 tỷ) và số hôm nay.",
+    "DPG 6,46% không phải tăng trần (giá tham chiếu ~32,5 → trần ~34,75) — đã sửa.",
+    "Bỏ 'đèn NSI CAM 5 phiên' (cấm trên sóng, brief không có số), 'dừng lỗ', 'mục tiêu' → 'hỗ trợ/kháng cự kế tiếp'; bỏ 'sức mạnh giá vượt Index 14,5%' (không có FACT), tin NVL (không có nguồn), 'MA dốc lên' (không có độ dốc).",
+    "Chưa kiểm được: giá các mã ngoài bảng FACT (BID, MBB, TCB, NVB, VHM, PDR, DIG, NVL, HSG, BCM, SZC, VCG, HHV, PVS, GAS, MSN, HAH, VSC, DPM, DGC, VHC, ANV, TNG) và khớp lệnh theo ngành (2.572/1.632/2.170 tỷ). Tự doanh mới tới phiên 11/11 — lời thoại đã nói rõ.",
+    "Regime Rotation/Divergence giữ nguyên: thiếu tiền (0,82×TB20), phân hóa CTD/DPG/REE ngược dòng; phản bác: breadth 94/199 rộng có thể chuyển thành phân phối nếu ngoại bán tiếp."
+  ],
+  "sua_phan_tich": [
+    {
+      "duong_dan": "signature.dong_tien_noi_gi",
+      "gia_tri": "Thanh khoản khớp lệnh chỉ đạt hơn 10.300 tỷ, thấp hơn trung bình 20 phiên gần 20%, khối ngoại bán ròng hơn 876 tỷ."
+    },
+    {
+      "duong_dan": "the_gioi[0].he_qua_neu_vuot",
+      "gia_tri": "Nếu DXY tiếp tục lập đỉnh mới trên 102,92, áp lực tỷ giá USD/VND và dòng vốn ngoại tăng lên; chưa đủ bằng chứng là nguyên nhân của phiên giảm hôm nay."
+    },
+    {
+      "duong_dan": "ky_thuat_chi_so.xac_nhan",
+      "gia_tri": "Cần một phiên nến xanh đóng vượt 1.742 điểm kèm khớp lệnh vượt trung bình 20 phiên (~12.672 tỷ)."
+    },
+    {
+      "duong_dan": "regime.so_voi_den_nsi",
+      "gia_tri": null
+    },
+    {
+      "duong_dan": "phien_toi.lam_yeu[0]",
+      "gia_tri": "Thanh khoản khớp lệnh tiếp tục thấp hơn phiên hôm nay (10.347 tỷ)."
+    },
+    {
+      "duong_dan": "phien_toi.vo_hieu[0]",
+      "gia_tri": "Đóng cửa thủng biên dưới 1.715 điểm kèm độ rộng xấu hơn hôm nay (199 mã giảm)."
+    },
+    {
+      "duong_dan": "nganh[0].ma[1].cau_truc",
+      "gia_tri": "Nằm trên MA10, MA20, MA50, dưới MA200. Đang test vùng cản 31,51–32,35."
+    },
+    {
+      "duong_dan": "nganh[0].ma[3].thung_thi",
+      "gia_tri": "Thủng 21,07 thì hỗ trợ kế tiếp là vùng 20,31–20,86."
+    },
+    {
+      "duong_dan": "nganh[2].ma[0].thung_thi",
+      "gia_tri": "Thủng 235,6 thì hỗ trợ kế tiếp là vùng 227–232."
+    },
+    {
+      "duong_dan": "nganh[5].ma[1].cau_truc",
+      "gia_tri": "Tăng mạnh 6,46% lên 34,6, khối lượng gấp 2,39 lần trung bình. Chạm đỉnh 20 phiên."
+    },
+    {
+      "duong_dan": "nganh[7].ma[1].moc_theo_doi",
+      "gia_tri": null
+    }
+  ],
+  "sua_loi_thoai": [
+    {
+      "tim": "Số liệu từ bản tin sáng lúc 7 giờ cũng ghi nhận CPI của Mỹ tăng vượt dự báo. ",
+      "thay": ""
+    },
+    {
+      "tim": ", dầu WTI quanh 87,09 USD",
+      "thay": ""
+    },
+    {
+      "tim": "thì Brent đã giảm gần 12%",
+      "thay": "thì Brent đã giảm hơn 20%"
+    },
+    {
+      "tim": "Đây là phiên bán ròng khá rát sau phiên mua nhẹ hôm qua.",
+      "thay": "Đây là một phiên bán ròng khá mạnh."
+    },
+    {
+      "tim": "Khác với những phiên trước khi điểm số giảm chỉ do một mình họ Vin đè, thì hôm nay phần còn lại",
+      "thay": "Hôm nay phần còn lại"
+    },
+    {
+      "tim": "Đây là vùng hỗ trợ có độ mạnh tối đa rất mạnh trong hệ thống dữ liệu, với 5 lần chạm",
+      "thay": "Đây là vùng hỗ trợ rất mạnh, với 5 lần chạm"
+    },
+    {
+      "tim": "vùng 1.692–1.695 điểm vừa, và sâu hơn là vùng đáy 20 phiên quanh 1.665–1.689 điểm mạnh.",
+      "thay": "vùng 1.692–1.695 điểm, và sâu hơn là vùng đáy 20 phiên quanh 1.665–1.689 điểm."
+    },
+    {
+      "tim": "với thanh khoản khớp lệnh vượt mức 13.000 tỷ. Còn nếu thanh khoản cứ lẹt đẹt dưới 10.000 tỷ thì",
+      "thay": "với thanh khoản khớp lệnh vượt trung bình 20 phiên, khoảng 12.700 tỷ. Còn nếu thanh khoản cứ lẹt đẹt dưới mức trung bình đó thì"
+    },
+    {
+      "tim": "BID giảm 1,08% về 32,1, khối lượng chỉ bằng 0,43 lần trung bình, mốc theo dõi là 31,6; thủng 31,6 thì rủi ro dò đáy mới, cản trên quanh 33,05.",
+      "thay": "BID giảm 1,08% về 32,1, khối lượng chỉ bằng 0,43 lần trung bình, lấy đi hơn nửa điểm của chỉ số."
+    },
+    {
+      "tim": "CTG khỏe hơn khi cả MA20 và MA50 đều đang dốc lên.",
+      "thay": "CTG khỏe hơn khi vẫn nằm trên MA10, MA20 và MA50."
+    },
+    {
+      "tim": "mục tiêu hướng tới MA200 quanh 32,6 đến 33,4",
+      "thay": "kháng cự kế tiếp là vùng MA200 quanh 32,6 đến 33,4"
+    },
+    {
+      "tim": "MBB lùi về 19,2, giảm 1,03%, đang test vùng 18,8–19,38; mốc hỗ trợ cứng là 18,65, cản trên tại 19,6.",
+      "thay": "MBB lùi về 19,2, giảm 1,03%."
+    },
+    {
+      "tim": "TCB giảm 1,37% về 21,55, nằm ngay vùng test 21,07–21,65; mốc hỗ trợ là 20,9, thủng mốc này hỗ trợ kế tiếp ở 20,4, cản trên là 21,8.",
+      "thay": "TCB giảm 1,37% về 21,55, lấy đi 0,66 điểm của chỉ số."
+    },
+    {
+      "tim": "nhưng đây là mã biến động riêng lẻ, cản trên quanh 16,4.",
+      "thay": "nhưng đây là mã biến động riêng lẻ."
+    },
+    {
+      "tim": "còn nếu vượt 20,4 thì mục tiêu là cản 20,98.",
+      "thay": "còn nếu vượt 20,4 thì kháng cự kế tiếp là 20,98."
+    },
+    {
+      "tim": "thủng mốc này sẽ về lấp gap 234,5.",
+      "thay": "thủng mốc này thì hỗ trợ kế tiếp là vùng 227 đến 232."
+    },
+    {
+      "tim": "VHM giảm nhẹ 0,48% về 62,2, mốc hỗ trợ là 60,4.",
+      "thay": "VHM giảm nhẹ 0,48% về 62,2."
+    },
+    {
+      "tim": "NVL giảm 1,42% về 10,4 trong bối cảnh tin tức Tổng giám đốc đã thoái xong cổ phiếu.",
+      "thay": "NVL giảm 1,42% về 10,4."
+    },
+    {
+      "tim": "mốc hỗ trợ là 71,62, mục tiêu cản gần nhất là 74,95.",
+      "thay": "mốc hỗ trợ là 71,62, kháng cự kế tiếp là 74,95."
+    },
+    {
+      "tim": "DPG nổi bật với phiên tăng kịch trần 6,46%",
+      "thay": "DPG nổi bật với phiên tăng mạnh 6,46%"
+    },
+    {
+      "tim": "điểm dừng lỗ kỹ thuật bắt buộc phải kích hoạt ngay tại đây.",
+      "thay": "hỗ trợ kế tiếp không còn rõ ràng vì đây đã là đáy một năm."
+    },
+    {
+      "tim": "Sức mạnh giá 20 phiên vượt trội hơn Index 14,5%. ",
+      "thay": ""
+    },
+    {
+      "tim": "mốc dừng lỗ kỹ thuật đặt tại 70,33, tương đương mức rủi ro khoảng 4,3% từ giá hôm nay — hoàn toàn nằm trong chuẩn quản trị 7%. Nếu duy trì trên mốc này, mục tiêu ngắn hạn của CTD là vùng cản 74,95 đến 76,3.",
+      "thay": "sâu hơn là MA200 tại 70,33, cách giá hôm nay khoảng 4,3%. Thủng 70,33 thì CTD mất vị thế trên MA200. Nếu duy trì trên mốc này, kháng cự kế tiếp của CTD là vùng 74,95 đến 76,3."
+    },
+    {
+      "tim": "điểm dừng lỗ kỹ thuật đặt quanh 19,2.",
+      "thay": "hỗ trợ kế tiếp quanh 19,2."
+    },
+    {
+      "tim": "thì mục tiêu tiếp theo là vùng 20,98.",
+      "thay": "thì kháng cự kế tiếp là vùng 20,98."
+    },
+    {
+      "tim": "Thanh khoản khớp lệnh chỉ hơn 10.300 tỷ, đèn hệ thống NSI tiếp tục báo màu CAM phiên thứ 5 liên tiếp.",
+      "thay": "Thanh khoản khớp lệnh chỉ hơn 10.300 tỷ, bằng khoảng 0,8 lần trung bình 20 phiên."
+    },
+    {
+      "tim": "thanh khoản khớp lệnh tiếp tục sụt giảm dưới 10.000 tỷ hoặc",
+      "thay": "thanh khoản khớp lệnh tiếp tục thấp hơn hôm nay hoặc"
+    }
+  ],
+  "slide": {
+    "cau_hoi": "Thiếu tiền, ngoại bán gần 880 tỷ — vùng 1.715–1.741 có giữ nổi?",
+    "regime": "Rotation/Divergence · thiếu tiền",
+    "ma_dang_noi": [
+      "FPT",
+      "CTD",
+      "SSI"
+    ],
+    "ly_do": {
+      "FPT": "Khối ngoại bán ròng gần 450 tỷ, giá về sát đáy một năm 49,45.",
+      "CTD": "Ngược dòng +3,5% với khối lượng gấp 2,3 lần, đã lấy lại MA200 70,33.",
+      "SSI": "Thước đo nhóm chứng khoán: còn giữ MA10/MA20, mốc 19,65 đang trong sổ dự báo."
+    },
+    "tieu_de_ma": {
+      "FPT": "sát đáy năm 49,45",
+      "CTD": "ngược dòng trên MA200",
+      "SSI": "giữ MA20, mốc 19,65"
+    }
+  }
+}

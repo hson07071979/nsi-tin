@@ -1,6 +1,5566 @@
 {
  "ngay": "2026-11-13",
- "trang_thai_chay": "khong_phien",
- "xong_luc": "2026-11-13T00:44+07:00",
- "ghi_chu": "Không có phiên hôm nay (phiên gần nhất 2026-11-12) — nghỉ lễ hoặc VNDirect chưa có số."
+ "bat_dau_luc": "2026-11-13T15:20+07:00",
+ "fc": {
+  "ngay": "2026-11-13",
+  "vnindex": {
+   "dong_cua": 1734.93,
+   "diem": 0.18,
+   "pct": 0.01,
+   "mo": 1727.31,
+   "cao": 1737.36,
+   "thap": 1698.21,
+   "phien_truoc": 1734.75,
+   "kl_trieu_cp": 656.7,
+   "ky_thuat": {
+    "dong": 1734.93,
+    "pct": 0.01,
+    "kl_x_tb20": 1.12,
+    "pct_5p_20p_60p": [
+     0.55,
+     1.7,
+     0.17
+    ],
+    "duong_ma": "MA10=1728.34(+0.38%) MA20=1736.4(-0.08%) MA50=1759.23(-1.38%) MA200=1787.25(-2.93%)",
+    "doc_ma20_ma50": "lên/xuống",
+    "phien_duoi_ma10": 0,
+    "day_20_60_250p": [
+     "1677.19·20/10·+3.44%",
+     "1677.19·20/10·+3.44%",
+     "1582.26·23/03·+9.65%"
+    ],
+    "dinh_60_250p": [
+     "1874.48·07/09·-7.44%",
+     "1933.11·19/05·-10.25%"
+    ],
+    "vung_dang_test": "1715.21–1741.37 ★★★★★ (5 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.38%)",
+    "ho_tro": [
+     "1692.36–1695.95 ★★ (2 lần chạm, chân nến tăng mạnh, cách +2.41%)",
+     "1665.36–1689.32 ★★★★ (4 lần chạm, đáy 20 phiên, đáy cũ, cách +3.43%)",
+     "1650.74–1651.2 ★★★ (2 lần chạm, đáy cũ, cách +5.09%)"
+    ],
+    "khang_cu": [
+     "1742.87–1769.93 ★★★★★ (4 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -1.22%)",
+     "1772.03–1800.37 ★★★★★ (8 lần chạm, MA200, MA50, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -2.87%)",
+     "1838.56–1865.12 ★★★★ (6 lần chạm, đáy cũ, đỉnh cũ, cách -6.31%)"
+    ],
+    "gap": [],
+    "rs_5p_20p": [
+     null,
+     null
+    ],
+    "dinh_20p": "1781.45·26/10·-2.61%"
+   }
+  },
+  "breadth_hose": {
+   "tang": 100,
+   "giam": 189,
+   "dung": 69,
+   "tran": 8,
+   "san": 3,
+   "dem_doi_chieu": {
+    "tang": 108,
+    "giam": 192,
+    "dung": 69
+   }
+  },
+  "thanh_khoan_hose_ty": {
+   "gt_tong": 15137.8,
+   "gt_thoa_thuan": 5365.3,
+   "gt_khop": 9772.5,
+   "ty_trong_thoa_thuan_pct": 35.4,
+   "khop_phien_truoc": 10347.3,
+   "khop_tb5": 11735.0,
+   "khop_tb20": 12489.0,
+   "khop_so_tb20": 0.78,
+   "nam_phien_truoc": [
+    {
+     "ngay": "2026-11-12",
+     "khop": 10347.3,
+     "thoa_thuan": 4791.0
+    },
+    {
+     "ngay": "2026-11-11",
+     "khop": 9946.4,
+     "thoa_thuan": 3897.8
+    },
+    {
+     "ngay": "2026-11-10",
+     "khop": 13074.1,
+     "thoa_thuan": 3830.4
+    },
+    {
+     "ngay": "2026-11-09",
+     "khop": 10152.8,
+     "thoa_thuan": 3673.6
+    },
+    {
+     "ngay": "2026-11-06",
+     "khop": 15152.3,
+     "thoa_thuan": 3701.2
+    }
+   ]
+  },
+  "khoi_ngoai_ty": {
+   "phien": {
+    "date": "2026-11-13",
+    "mua": 1758.3,
+    "ban": 1437.7,
+    "rong": 320.6
+   },
+   "luy_ke_thang": -1706.2,
+   "so_phien_thang": 10,
+   "luy_ke_nam": -123628.3,
+   "nam_phien_truoc": [
+    {
+     "ngay": "2026-11-12",
+     "rong": -876.5
+    },
+    {
+     "ngay": "2026-11-11",
+     "rong": 74.2
+    },
+    {
+     "ngay": "2026-11-10",
+     "rong": 477.3
+    },
+    {
+     "ngay": "2026-11-09",
+     "rong": -806.4
+    },
+    {
+     "ngay": "2026-11-06",
+     "rong": 367.3
+    }
+   ],
+   "mua_rong_nhieu": [
+    {
+     "ma": "VIX",
+     "rong": 308.05
+    },
+    {
+     "ma": "POW",
+     "rong": 86.41
+    },
+    {
+     "ma": "VJC",
+     "rong": 57.75
+    },
+    {
+     "ma": "HDB",
+     "rong": 57.61
+    },
+    {
+     "ma": "MSN",
+     "rong": 56.08
+    },
+    {
+     "ma": "TCB",
+     "rong": 53.0
+    }
+   ],
+   "ban_rong_nhieu": [
+    {
+     "ma": "FPT",
+     "rong": -221.52
+    },
+    {
+     "ma": "GMD",
+     "rong": -56.36
+    },
+    {
+     "ma": "BID",
+     "rong": -37.41
+    },
+    {
+     "ma": "SHB",
+     "rong": -33.26
+    },
+    {
+     "ma": "NVL",
+     "rong": -31.65
+    },
+    {
+     "ma": "GEX",
+     "rong": -25.37
+    }
+   ]
+  },
+  "tu_doanh_ty": {
+   "phien": {
+    "date": "2026-11-12",
+    "mua": 544.5,
+    "ban": 238.8,
+    "rong": 305.8
+   },
+   "la_phien_hom_nay": false,
+   "luy_ke_5_phien": 78.7,
+   "mua_rong_nhieu": [
+    {
+     "ma": "GMD",
+     "rong": 78.96
+    },
+    {
+     "ma": "REE",
+     "rong": 49.65
+    },
+    {
+     "ma": "NLG",
+     "rong": 32.63
+    },
+    {
+     "ma": "FPT",
+     "rong": 28.95
+    },
+    {
+     "ma": "TCB",
+     "rong": 25.96
+    }
+   ],
+   "ban_rong_nhieu": [
+    {
+     "ma": "VRE",
+     "rong": -5.74
+    },
+    {
+     "ma": "MBB",
+     "rong": -3.39
+    },
+    {
+     "ma": "PLX",
+     "rong": -2.05
+    },
+    {
+     "ma": "ACB",
+     "rong": -2.02
+    },
+    {
+     "ma": "CII",
+     "rong": -1.46
+    }
+   ]
+  },
+  "dong_gop_diem": {
+   "duong": [
+    {
+     "ma": "STB",
+     "diem": 0.59
+    },
+    {
+     "ma": "TCB",
+     "diem": 0.43
+    },
+    {
+     "ma": "VJC",
+     "diem": 0.3
+    },
+    {
+     "ma": "VPB",
+     "diem": 0.27
+    },
+    {
+     "ma": "POW",
+     "diem": 0.19
+    },
+    {
+     "ma": "FPT",
+     "diem": 0.14
+    }
+   ],
+   "am": [
+    {
+     "ma": "BID",
+     "diem": -0.26
+    },
+    {
+     "ma": "VNM",
+     "diem": -0.17
+    },
+    {
+     "ma": "GAS",
+     "diem": -0.16
+    },
+    {
+     "ma": "DMX",
+     "diem": -0.16
+    },
+    {
+     "ma": "VCB",
+     "diem": -0.11
+    },
+    {
+     "ma": "GVR",
+     "diem": -0.11
+    }
+   ],
+   "nhom_vin": 0.0,
+   "nhom_vin_chi_tiet": {
+    "VIC": 0.0,
+    "VHM": 0.0,
+    "VRE": 0.0,
+    "VPL": 0.0
+   },
+   "phan_con_lai": 0.18,
+   "ghi_chu": "ước tính theo vốn hóa đầy đủ, đã chuẩn hóa về số điểm thật; lệch nhẹ so với số HOSE công bố"
+  },
+  "nganh_hose": [
+   {
+    "nganh": "Bảo hiểm",
+    "pct": 0.99,
+    "gt_khop": 33,
+    "tang": 5,
+    "giam": 3,
+    "nn_rong": 8.8
+   },
+   {
+    "nganh": "Công nghệ Thông tin",
+    "pct": 0.94,
+    "gt_khop": 733,
+    "tang": 4,
+    "giam": 5,
+    "nn_rong": -223.1
+   },
+   {
+    "nganh": "Du lịch và Giải trí",
+    "pct": 0.79,
+    "gt_khop": 319,
+    "tang": 4,
+    "giam": 3,
+    "nn_rong": 39.8
+   },
+   {
+    "nganh": "Ngân hàng",
+    "pct": 0.26,
+    "gt_khop": 2593,
+    "tang": 8,
+    "giam": 10,
+    "nn_rong": 157.4
+   },
+   {
+    "nganh": "Hàng & Dịch vụ Công nghiệp",
+    "pct": 0.23,
+    "gt_khop": 850,
+    "tang": 19,
+    "giam": 30,
+    "nn_rong": -104.5
+   },
+   {
+    "nganh": "Bất động sản",
+    "pct": -0.04,
+    "gt_khop": 1875,
+    "tang": 13,
+    "giam": 44,
+    "nn_rong": 17.6
+   },
+   {
+    "nganh": "Điện, nước & xăng dầu khí đốt",
+    "pct": -0.05,
+    "gt_khop": 439,
+    "tang": 13,
+    "giam": 16,
+    "nn_rong": 85.4
+   },
+   {
+    "nganh": "Hàng cá nhân & Gia dụng",
+    "pct": -0.07,
+    "gt_khop": 114,
+    "tang": 4,
+    "giam": 12,
+    "nn_rong": -5.1
+   },
+   {
+    "nganh": "Tài nguyên Cơ bản",
+    "pct": -0.09,
+    "gt_khop": 345,
+    "tang": 12,
+    "giam": 23,
+    "nn_rong": 22.6
+   },
+   {
+    "nganh": "Thực phẩm và đồ uống",
+    "pct": -0.28,
+    "gt_khop": 527,
+    "tang": 20,
+    "giam": 14,
+    "nn_rong": 21.7
+   },
+   {
+    "nganh": "Ô tô và phụ tùng",
+    "pct": -0.31,
+    "gt_khop": 59,
+    "tang": 3,
+    "giam": 5,
+    "nn_rong": -1.2
+   },
+   {
+    "nganh": "Dịch vụ tài chính",
+    "pct": -0.38,
+    "gt_khop": 1371,
+    "tang": 4,
+    "giam": 22,
+    "nn_rong": 302.6
+   },
+   {
+    "nganh": "Dầu khí",
+    "pct": -0.41,
+    "gt_khop": 194,
+    "tang": 2,
+    "giam": 4,
+    "nn_rong": -13.3
+   },
+   {
+    "nganh": "Bán lẻ",
+    "pct": -0.54,
+    "gt_khop": 198,
+    "tang": 5,
+    "giam": 4,
+    "nn_rong": 7.8
+   },
+   {
+    "nganh": "Hóa chất",
+    "pct": -0.66,
+    "gt_khop": 164,
+    "tang": 8,
+    "giam": 18,
+    "nn_rong": 4.1
+   },
+   {
+    "nganh": "Xây dựng và Vật liệu",
+    "pct": -1.04,
+    "gt_khop": 564,
+    "tang": 17,
+    "giam": 49,
+    "nn_rong": 8.8
+   }
+  ],
+  "the_gioi_luc_chay": {
+   "brent": {
+    "ten": "Dầu Brent",
+    "don_vi": "USD/thùng",
+    "gia": 96.11,
+    "luc_vn": "2026-11-13T15:11+07:00",
+    "pct_1p": 0.3,
+    "pct_5p": -2.25,
+    "pct_20p": -12.52,
+    "cao_20p": 117.64,
+    "thap_20p": 91.49,
+    "cao_3t": 117.64,
+    "thap_3t": 87.07
+   },
+   "wti": {
+    "ten": "Dầu WTI",
+    "don_vi": "USD/thùng",
+    "gia": 88.87,
+    "luc_vn": "2026-11-13T15:11+07:00",
+    "pct_1p": 0.15,
+    "pct_5p": -2.16,
+    "pct_20p": -12.37,
+    "cao_20p": 104.12,
+    "thap_20p": 86.04,
+    "cao_3t": 105.83,
+    "thap_3t": 81.25
+   },
+   "dxy": {
+    "ten": "DXY",
+    "don_vi": "điểm",
+    "gia": 103.138,
+    "luc_vn": "2026-11-13T15:11+07:00",
+    "pct_1p": -0.03,
+    "pct_5p": 0.82,
+    "pct_20p": 1.27,
+    "cao_20p": 103.17,
+    "thap_20p": 101.51,
+    "cao_3t": 103.17,
+    "thap_3t": 98.77
+   },
+   "us10y": {
+    "ten": "Lợi suất TPCP Mỹ 10 năm",
+    "don_vi": "%",
+    "gia": 5.103,
+    "luc_vn": "2026-11-13T02:59+07:00",
+    "pct_1p": 2.1,
+    "pct_5p": 5.5,
+    "pct_20p": 0.28,
+    "cao_20p": 5.146,
+    "thap_20p": 4.837,
+    "cao_3t": 5.311,
+    "thap_3t": 4.639,
+    "doi_bp_1p": 10.5,
+    "doi_bp_20p": 1.4
+   },
+   "usdvnd": {
+    "ten": "USD/VND",
+    "don_vi": "đồng",
+    "gia": 25674.0,
+    "luc_vn": "2026-11-13T11:16+07:00",
+    "pct_1p": 0.09,
+    "pct_5p": -0.02,
+    "pct_20p": -0.77,
+    "cao_20p": 25892.0,
+    "thap_20p": 25509.0,
+    "cao_3t": 26200.0,
+    "thap_3t": 25509.0
+   },
+   "gold": {
+    "ten": "Vàng thế giới",
+    "don_vi": "USD/oz",
+    "gia": 3898.7,
+    "luc_vn": "2026-11-13T15:11+07:00",
+    "pct_1p": 0.34,
+    "pct_5p": -4.32,
+    "pct_20p": -6.75,
+    "cao_20p": 4160.1001,
+    "thap_20p": 3885.3,
+    "cao_3t": 4697.7998,
+    "thap_3t": 3885.3
+   },
+   "dow": {
+    "ten": "Dow Jones (phiên đêm qua)",
+    "don_vi": "điểm",
+    "gia": 52297.1,
+    "luc_vn": "2026-11-13T04:00+07:00",
+    "pct_1p": -0.36,
+    "pct_5p": 1.5,
+    "pct_20p": 0.23,
+    "cao_20p": 53356.1211,
+    "thap_20p": 51285.7305,
+    "cao_3t": 53839.9883,
+    "thap_3t": 50906.0508
+   },
+   "spx": {
+    "ten": "S&P 500 (phiên đêm qua)",
+    "don_vi": "điểm",
+    "gia": 7592.4,
+    "luc_vn": "2026-11-13T04:00+07:00",
+    "pct_1p": -0.35,
+    "pct_5p": 3.25,
+    "pct_20p": -1.96,
+    "cao_20p": 7757.1699,
+    "thap_20p": 7353.73,
+    "cao_3t": 7818.9302,
+    "thap_3t": 7353.73
+   },
+   "nasdaq": {
+    "ten": "Nasdaq (phiên đêm qua)",
+    "don_vi": "điểm",
+    "gia": 25366.094,
+    "luc_vn": "2026-11-13T05:15+07:00",
+    "pct_1p": -0.39,
+    "pct_5p": 4.32,
+    "pct_20p": -5.04,
+    "cao_20p": 26702.8594,
+    "thap_20p": 24315.0,
+    "cao_3t": 27599.7891,
+    "thap_3t": 24315.0
+   },
+   "es_fut": {
+    "ten": "Hợp đồng tương lai S&P 500 (đang chạy)",
+    "don_vi": "điểm",
+    "gia": 7612.75,
+    "luc_vn": "2026-11-13T15:11+07:00",
+    "pct_1p": -0.03,
+    "pct_5p": 2.85,
+    "pct_20p": -1.19,
+    "cao_20p": 7800.25,
+    "thap_20p": 7383.0,
+    "cao_3t": 7874.0,
+    "thap_3t": 7383.0
+   },
+   "vix": {
+    "ten": "VIX",
+    "don_vi": "điểm",
+    "gia": 18.7,
+    "luc_vn": "2026-11-13T04:15+07:00",
+    "pct_1p": 6.92,
+    "pct_5p": -33.64,
+    "pct_20p": 13.61,
+    "cao_20p": 28.18,
+    "thap_20p": 16.61,
+    "cao_3t": 28.18,
+    "thap_3t": 14.21
+   },
+   "nikkei": {
+    "ten": "Nikkei 225",
+    "don_vi": "điểm",
+    "gia": 61142.35,
+    "luc_vn": "2026-11-13T13:45+07:00",
+    "pct_1p": 0.53,
+    "pct_5p": 6.46,
+    "pct_20p": -5.1,
+    "cao_20p": 65324.2891,
+    "thap_20p": 57434.7695,
+    "cao_3t": 70683.9766,
+    "thap_3t": 57434.7695
+   },
+   "shanghai": {
+    "ten": "Shanghai Composite",
+    "don_vi": "điểm",
+    "gia": 3634.353,
+    "luc_vn": "2026-11-13T14:00+07:00",
+    "pct_1p": -0.59,
+    "pct_5p": -0.41,
+    "pct_20p": -2.2,
+    "cao_20p": 3735.3701,
+    "thap_20p": 3599.0171,
+    "cao_3t": 3990.304,
+    "thap_3t": 3599.0171
+   },
+   "hangseng": {
+    "ten": "Hang Seng",
+    "don_vi": "điểm",
+    "gia": 23625.14,
+    "luc_vn": "2026-11-13T15:06+07:00",
+    "pct_1p": -1.6,
+    "pct_5p": -3.5,
+    "pct_20p": -1.82,
+    "cao_20p": 24796.9805,
+    "thap_20p": 22934.6797,
+    "cao_3t": 26009.4609,
+    "thap_3t": 22934.6797
+   },
+   "kospi": {
+    "ten": "KOSPI",
+    "don_vi": "điểm",
+    "gia": 5290.53,
+    "luc_vn": "2026-11-13T13:32+07:00",
+    "pct_1p": -0.98,
+    "pct_5p": 4.56,
+    "pct_20p": -6.66,
+    "cao_20p": 6012.4399,
+    "thap_20p": 5018.8501,
+    "cao_3t": 7080.9199,
+    "thap_3t": 5018.8501
+   },
+   "iron_ore": {
+    "ten": "Quặng sắt 62% (CFR Trung Quốc)",
+    "don_vi": "USD/tấn",
+    "gia": 161.91,
+    "luc_vn": "2021-08-11T09:05+07:00",
+    "pct_1p": 75.7,
+    "pct_5p": 73.87,
+    "pct_20p": 78.77,
+    "cao_20p": 93.12,
+    "thap_20p": 90.7,
+    "cao_3t": 100.02,
+    "thap_3t": 90.57
+   },
+   "hrc": {
+    "ten": "Thép cuộn cán nóng HRC (Mỹ)",
+    "don_vi": "USD/tấn",
+    "gia": 1401.0,
+    "luc_vn": "2026-11-13T01:54+07:00",
+    "pct_1p": 3.7,
+    "pct_5p": 3.24,
+    "pct_20p": 9.03,
+    "cao_20p": 1360.0,
+    "thap_20p": 1285.0,
+    "cao_3t": 1360.0,
+    "thap_3t": 1194.0
+   },
+   "copper": {
+    "ten": "Đồng",
+    "don_vi": "USD/lb",
+    "gia": 6.138,
+    "luc_vn": "2026-11-13T15:11+07:00",
+    "pct_1p": -0.72,
+    "pct_5p": -1.29,
+    "pct_20p": -6.02,
+    "cao_20p": 6.6415,
+    "thap_20p": 6.138,
+    "cao_3t": 6.8035,
+    "thap_3t": 6.138
+   },
+   "btc": {
+    "ten": "Bitcoin",
+    "don_vi": "USD",
+    "gia": 68468.63,
+    "luc_vn": "2026-11-13T15:21+07:00",
+    "pct_1p": -4.03,
+    "pct_5p": -8.2,
+    "pct_20p": -15.25,
+    "cao_20p": 81267.5859,
+    "thap_20p": 68468.6328,
+    "cao_3t": 86602.9141,
+    "thap_3t": 62818.6523
+   }
+  },
+  "khong_co_nguon": [
+   "Giá urê",
+   "Giá cao su",
+   "Giá thép xây dựng trong nước"
+  ],
+  "ban_tin_sang_7h": {
+   "co": true,
+   "chup_luc": "2026-11-13T07:00+07:00",
+   "ban_tho_khong_ai": false,
+   "so_lieu_7h": {
+    "dxy": 103.17,
+    "dxy_chg20_pct": 1.147,
+    "us10y": 5.103,
+    "us10y_chg20_bp": 1.4,
+    "usdvnd": 25651.0,
+    "usdvnd_chg20_pct": -0.938,
+    "brent": 95.78,
+    "brent_chg20_pct": -9.573,
+    "vix": 18.7,
+    "lnh_on": 0.6
+   },
+   "co_vi_mo_bat": [],
+   "co_thieu_du_lieu": [
+    "LNH_SOC_NGAN",
+    "LNH_HA_NHIET"
+   ],
+   "tin_web": [
+    {
+     "tieu_de": "NHNN mua ngoại tệ giao ngay, bơm VND hỗ trợ thanh khoản hệ thống",
+     "mot_dong": "NHNN thực hiện mua ngoại tệ giao ngay giúp bổ sung nguồn vốn VND cho hệ thống ngân hàng, giảm áp lực thanh khoản.",
+     "vi_sao_quan_trong": "Thanh khoản hệ thống ngân hàng dồi dào sẽ hạ nhiệt lãi suất liên ngân hàng, giúp giảm chi phí vốn cho các công ty chứng khoán và nhà đầu tư. Đây là xung lực quan trọng giải tỏa cơn khát tiền mặt và nới rộng biên an toàn cho dòng tiền trên thị trường cổ phiếu.",
+     "vi_mo_to_vi_mo": "NHNN mua USD bơm VND trực tiếp làm dồi dào tiền mặt tại các TCTD, kéo lãi suất LNH từ 6,1% về 4,6%. Chi phí vốn ngắn hạn hạ giúp các công ty chứng khoán duy trì nguồn vốn margin giá rẻ, ngăn đà tăng chi phí tài chính cho nhà đầu tư.",
+     "nganh": [
+      "Ngân hàng"
+     ],
+     "ma_lien_quan": [
+      "VCB",
+      "BID",
+      "CTG"
+     ],
+     "danh_gia": "tot",
+     "muc_do": "cao",
+     "su_kien_hay_nhan_dinh": "su_kien",
+     "xac_minh": "da_xac_minh"
+    },
+    {
+     "tieu_de": "Đòn bẩy margin lập kỷ lục 457.500 tỷ, SGI Capital cảnh báo nguy cơ vỡ nợ",
+     "mot_dong": "Dư nợ margin toàn thị trường đạt 457.500 tỷ đồng, chi phí lãi vay ước 13.000 tỷ/quý tạo rủi ro áp lực hạ đòn bẩy.",
+     "vi_sao_quan_trong": "Mức dư nợ kỷ lục gánh chi phí lãi 13.000 tỷ/quý trong khi tiền mặt chờ mua sụt giảm tạo ra mất cân bằng thanh khoản nghiêm trọng. Nếu thị trường xuất hiện nhịp giảm mạnh, làn sóng bán giải chấp chéo sẽ kích hoạt làm sụt giảm giá trị tài sản trên diện rộng.",
+     "vi_mo_to_vi_mo": "Dư nợ margin kỷ lục 457.500 tỷ đồng tiêu tốn 13.000 tỷ tiền lãi mỗi quý, rút cạn dòng tiền mặt dự trữ tại các CTCK (chỉ còn 71.500 tỷ). Khi chi phí vay cao duy trì, khả năng xoay vòng vốn kém sẽ biến các nhịp điều chỉnh kỹ thuật thành áp lực hạ đòn bẩy bắt buộc.",
+     "nganh": [
+      "Chứng khoán"
+     ],
+     "ma_lien_quan": [
+      "SSI",
+      "VND",
+      "HCM"
+     ],
+     "danh_gia": "xau",
+     "muc_do": "cao",
+     "su_kien_hay_nhan_dinh": "ca_hai",
+     "xac_minh": "da_xac_minh"
+    },
+    {
+     "tieu_de": "Khối ngoại bán ròng 857-905 tỷ đồng, xả mạnh 450 tỷ mã FPT",
+     "mot_dong": "Khối ngoại quay lại bán ròng hơn 850 tỷ đồng trên HoSE, tập trung xả áp lực lớn lên mã FPT.",
+     "vi_sao_quan_trong": "FPT là cổ phiếu trụ cột đại diện cho nhóm tăng trưởng; việc bị xả đột biến 450 tỷ đồng làm tổn thương tâm lý dòng tiền nội. Lực bán ròng gần 900 tỷ đồng ngắt đà phục hồi kỹ thuật của chỉ số VN-Index, gây áp lực lên vùng hỗ trợ 1.720-1.730 điểm.",
+     "vi_mo_to_vi_mo": "Lợi suất trái phiếu Mỹ US10Y ở mức 5.103% tạo sức ép rút vốn đầu tư gián tiếp (FII) ra khỏi các thị trường đang phát triển. Việc bán ròng 905 tỷ rút bớt thanh khoản ngoại, buộc dòng tiền nội phải gánh đỡ thị trường.",
+     "nganh": [
+      "Công nghệ thông tin"
+     ],
+     "ma_lien_quan": [
+      "FPT"
+     ],
+     "danh_gia": "xau",
+     "muc_do": "vua",
+     "su_kien_hay_nhan_dinh": "su_kien",
+     "xac_minh": "da_xac_minh"
+    },
+    {
+     "tieu_de": "Chuyên gia nhận định dư địa giảm thêm lãi suất ngân hàng không còn nhiều",
+     "mot_dong": "Nhu cầu vốn nền kinh tế lớn và biên NIM thu hẹp khiến việc giảm thêm lãi suất huy động gặp nhiều thách thức.",
+     "vi_sao_quan_trong": "Nhận định từ các chuyên gia hàng đầu xác nhận mặt bằng lãi suất khó hạ thêm, làm vỡ kỳ vọng về một chính sách tiền tệ siêu rẻ. Điều này ảnh hưởng trực tiếp đến chi phí vay margin cũng như chi phí tài chính của các doanh nghiệp bất động sản và sản xuất.",
+     "vi_mo_to_vi_mo": "Tín dụng tăng (11%) nhanh hơn huy động (10%) làm hụt nguồn ứng vốn của các ngân hàng. Khi NIM giảm về 2.5%, các TCTD buộc phải giữ nền lãi suất huy động cao (7,8-9%), ngăn cản khả năng giảm chi phí vốn cho nền kinh tế.",
+     "nganh": [
+      "Ngân hàng"
+     ],
+     "ma_lien_quan": [
+      "BID",
+      "VCB",
+      "VPB"
+     ],
+     "danh_gia": "xau",
+     "muc_do": "vua",
+     "su_kien_hay_nhan_dinh": "nhan_dinh",
+     "xac_minh": "da_xac_minh"
+    },
+    {
+     "tieu_de": "Đồng USD lên đỉnh 19 tháng, lo ngại Fed giữ lãi suất cao gây sức ép",
+     "mot_dong": "USD Index tăng mạnh và lợi suất trái phiếu Mỹ lên cao do kỳ vọng Fed duy trì chính sách tiền tệ diều hâu.",
+     "vi_sao_quan_trong": "Việc Fed nhiều khả năng tăng tiếp lãi suất kéo DXY và US10Y lên mốc kỷ lục tạo sức ép cực lớn lên tỷ giá USD/VND (hiện ở mức 25.651 VND/USD). Điều này thu hẹp không gian điều hành chính sách tiền tệ nới lỏng của Việt Nam.",
+     "vi_mo_to_vi_mo": "CPI Mỹ tăng nóng đẩy DXY lên 103,17 và US10Y lên 5,103%, thắt chặt thanh khoản USD toàn cầu. Điều này làm tăng chi phí cơ hội của dòng vốn ngoại, thúc đẩy xu hướng rút vốn khỏi thị trường chứng khoán Việt Nam.",
+     "danh_gia": "xau",
+     "muc_do": "cao",
+     "su_kien_hay_nhan_dinh": "ca_hai",
+     "xac_minh": "da_xac_minh"
+    },
+    {
+     "tieu_de": "Giá vàng thế giới và trong nước lao dốc sụt giảm mạnh hàng triệu đồng",
+     "mot_dong": "Vàng thế giới mất mốc 3.900 USD/oz, kéo giá vàng nhẫn và vàng miếng SJC trong nước giảm sâu.",
+     "vi_sao_quan_trong": "Đà lao dốc của giá vàng làm hạ nhiệt tâm lý đầu cơ tích trữ tài sản an toàn trong nước và hỗ trợ tỷ giá USD/VND. Sự chuyển hướng của dòng tiền tài sản an toàn có thể giải tỏa một phần áp lực thanh khoản nội địa.",
+     "vi_mo_to_vi_mo": "DXY tăng cao thúc đẩy giá vàng thế giới giảm nhanh, giải tỏa tâm lý găm giữ ngoại tệ và vàng trong nước. Điều này giúp Ngân hàng Nhà nước giảm áp lực can thiệp tỷ giá, duy trì lãi suất liên ngân hàng ở mức thấp (LNH ON 0.6%).",
+     "nganh": [
+      "Bán lẻ"
+     ],
+     "ma_lien_quan": [
+      "PNJ"
+     ],
+     "danh_gia": "trung_tinh",
+     "muc_do": "vua",
+     "su_kien_hay_nhan_dinh": "su_kien",
+     "xac_minh": "da_xac_minh"
+    },
+    {
+     "tieu_de": "Thủ tướng phát biểu cần huy động 36-38% GDP cho mục tiêu tăng trưởng",
+     "mot_dong": "Chính phủ định hướng huy động 6-6,4 triệu tỷ đồng vốn đầu tư toàn xã hội và giải ngân 100% đầu tư công.",
+     "vi_sao_quan_trong": "Cam kết giải ngân 100% đầu tư công và cơ chế nới trần vốn nhà nước trong PPP (lên đến 70%) giúp tháo gỡ điểm nghẽn pháp lý lẫn tài chính cho các dự án hạ tầng lớn. Đây là động lực trực tiếp bơm thanh khoản và tạo khối lượng công việc khổng lồ cho ngành xây dựng và vật liệu.",
+     "vi_mo_to_vi_mo": "Chính phủ đẩy mạnh tài khóa mở rộng giúp bơm nguồn lực trực tiếp vào nền kinh tế, gia tăng cầu nội địa và hỗ trợ doanh nghiệp vượt qua chi phí đầu vào cao. Việc này tạo ra tăng trưởng thực cho GDP (+1.7% từ đầu tư công).",
+     "nganh": [
+      "Xây dựng",
+      "Vật liệu xây dựng"
+     ],
+     "ma_lien_quan": [
+      "HHV",
+      "VCG",
+      "C4G"
+     ],
+     "danh_gia": "tot",
+     "muc_do": "cao",
+     "su_kien_hay_nhan_dinh": "su_kien",
+     "xac_minh": "da_xac_minh"
+    },
+    {
+     "tieu_de": "Áp lực đáo hạn trái phiếu doanh nghiệp cuối năm ước gần 45.000 tỷ đồng",
+     "mot_dong": "Thị trường TPDN ghi nhận lãi suất phát hành lên 12,5% cùng áp lực đáo hạn lớn trong 2 tháng cuối năm.",
+     "vi_sao_quan_trong": "Áp lực 45.000 tỷ đồng đáo hạn tập trung vào cuối năm buộc các doanh nghiệp phải chấp nhận huy động lãi suất cao (12,5%), làm tăng rủi ro tái cơ cấu nợ và bào mòn biên lợi nhuận. Sự phân hóa lãi suất phản ánh đánh giá rủi ro nghiêm ngặt của thị trường.",
+     "vi_mo_to_vi_mo": "Áp lực đáo hạn trái phiếu 45.000 tỷ đồng làm gia tăng nhu cầu tiền mặt cuối năm, buộc các doanh nghiệp phải cạnh tranh huy động vốn, đẩy lãi suất phát hành lên cao. Điều này có thể làm tăng chi phí margin và ảnh hưởng gián tiếp tới thanh khoản dòng tiền trên thị trường chứng khoán.",
+     "nganh": [
+      "Bất động sản"
+     ],
+     "ma_lien_quan": [
+      "NVL",
+      "PDR",
+      "DXG"
+     ],
+     "danh_gia": "xau",
+     "muc_do": "vua",
+     "su_kien_hay_nhan_dinh": "su_kien",
+     "xac_minh": "da_xac_minh"
+    },
+    {
+     "tieu_de": "CEO Nvidia Jensen Huang từ chức, cổ phiếu công nghệ Mỹ chịu sức ép",
+     "mot_dong": "Jensen Huang rời ghế CEO Nvidia ngay lập tức, gây biến động lớn cho nhóm cổ phiếu công nghệ toàn cầu.",
+     "vi_sao_quan_trong": "Sự ra đi đột ngột của Jensen Huang làm gãy đổ tâm lý hưng phấn của nhóm cổ phiếu công nghệ/AI toàn cầu, vốn là động lực kéo thị trường chứng khoán Mỹ thời gian qua. Biến động này làm gia tăng chỉ số đo lường rủi ro (VIX ở mức 18.7).",
+     "vi_mo_to_vi_mo": "Cú sốc từ doanh nghiệp công nghệ lớn nhất thế giới làm suy giảm khẩu vị rủi ro của các nhà đầu tư toàn cầu, kích hoạt xu hướng chuyển dịch vốn từ cổ phiếu sang các tài sản an toàn hơn, gián tiếp ảnh hưởng đến dòng vốn ngoại trên VN-Index.",
+     "nganh": [
+      "Công nghệ thông tin"
+     ],
+     "ma_lien_quan": [
+      "FPT",
+      "VGI"
+     ],
+     "danh_gia": "xau",
+     "muc_do": "vua",
+     "su_kien_hay_nhan_dinh": "su_kien",
+     "xac_minh": "da_xac_minh"
+    },
+    {
+     "tieu_de": "Cổ phiếu PNJ và NLG được thêm vào rổ MSCI Frontier Markets Index",
+     "mot_dong": "MSCI bổ sung PNJ và NLG vào rổ chỉ số thị trường sơ khai trong kỳ cơ cấu danh mục.",
+     "vi_sao_quan_trong": "Việc được thêm vào chỉ số MSCI giúp PNJ và NLG thu hút lực mua chủ động từ các quỹ ETF chỉ số trong kỳ cơ cấu cuối tháng 11. Ngược lại, việc DIG, FTS, PC1 bị loại sẽ tạo ra áp lực bán cơ cấu nốt từ các quỹ này.",
+     "vi_mo_to_vi_mo": "Sự kiện cơ cấu chỉ số MSCI thúc đẩy dòng vốn ngoại tái cơ cấu giữa các mã cổ phiếu trong nước, nhưng không làm thay đổi vị thế tổng thể của Việt Nam (31,25% rổ), do đó tác động vĩ mô tới tỷ giá và thanh khoản chung là trung tính.",
+     "nganh": [
+      "Bán lẻ",
+      "Bất động sản"
+     ],
+     "ma_lien_quan": [
+      "PNJ",
+      "NLG"
+     ],
+     "danh_gia": "trung_tinh",
+     "muc_do": "vua",
+     "su_kien_hay_nhan_dinh": "su_kien",
+     "xac_minh": "da_xac_minh"
+    }
+   ]
+  },
+  "den_nsi": {
+   "den_thi_truong": "CAM",
+   "den_che_do": "chốt phiên",
+   "asof": "2026-11-12",
+   "den_5_phien": {
+    "2026-11-06": "CAM",
+    "2026-11-09": "CAM",
+    "2026-11-10": "CAM",
+    "2026-11-11": "CAM",
+    "2026-11-12": "CAM"
+   }
+  },
+  "thieu_du_lieu": [
+   "tự doanh phiên hôm nay (mới có tới phiên 2026-11-12)"
+  ],
+  "chu_giai": "hỗ trợ/kháng cự là VÙNG 'từ–đến ★độ mạnh (số lần chạm, nguồn, cách % so giá đóng cửa)'; vung_dang_test = vùng giá đóng cửa đang nằm trong; phía nào không có vùng thì để trống, không lấp bằng chỉ báo; MA=giá(cách%); pct_5p_20p_60p = % thay đổi 5/20/60 phiên; rs = hơn/kém VN-Index (điểm %)",
+  "ma_theo_nhom": {
+   "Ngân hàng": [
+    {
+     "ma": "VCB",
+     "gt_khop_ty": 94.7,
+     "pb": 1.78,
+     "pe": 10.8,
+     "nn_rong_ty": 10.7,
+     "diem_dong_gop": -0.11,
+     "dong": 53.8,
+     "pct": -0.19,
+     "kl_x_tb20": 0.37,
+     "pct_5p_20p_60p": [
+      0.37,
+      -5.45,
+      -7.24
+     ],
+     "duong_ma": "MA10=53.9(-0.19%) MA20=55.19(-2.52%) MA50=56.84(-5.35%) MA200=59.71(-9.9%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 11,
+     "day_20_60_250p": [
+      "53.1·03/11·+1.32%",
+      "53.1·03/11·+1.32%",
+      "52.6·23/07·+2.28%"
+     ],
+     "dinh_60_250p": [
+      "61.4·27/08·-12.38%",
+      "78.146·14/01·-31.15%"
+     ],
+     "ho_tro": [
+      "52.6–53.1 ★★★ (2 lần chạm, đáy 20 phiên, đáy cũ, cách +1.8%)"
+     ],
+     "khang_cu": [
+      "55.5–56.82 ★★★★★ (10 lần chạm, MA50, đáy cũ, cách -4.2%)",
+      "57.2–58.91 ★★★★★ (20 lần chạm, MA200, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -7.32%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 56.2–56.3 (02/11)"
+     ],
+     "rs_5p_20p": [
+      -0.18,
+      -7.15
+     ]
+    },
+    {
+     "ma": "BID",
+     "gt_khop_ty": 97.9,
+     "pb": 1.27,
+     "pe": 7.2,
+     "nn_rong_ty": -37.41,
+     "diem_dong_gop": -0.26,
+     "dong": 31.85,
+     "pct": -0.78,
+     "kl_x_tb20": 0.77,
+     "pct_5p_20p_60p": [
+      -0.31,
+      -6.19,
+      -11.53
+     ],
+     "duong_ma": "MA10=32.1(-0.78%) MA20=32.94(-3.31%) MA50=34.36(-7.31%) MA200=37.79(-15.72%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "31.6·03/11·+0.79%",
+      "31.6·03/11·+0.79%",
+      "31.6·03/11·+0.79%"
+     ],
+     "dinh_60_250p": [
+      "37.85·18/09·-15.85%",
+      "52.368·22/01·-39.18%"
+     ],
+     "ho_tro": [
+      "31.6 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +0.79%)"
+     ],
+     "khang_cu": [
+      "32.15 ★ (1 lần chạm, đáy cũ, cách -0.93%)",
+      "33.05–33.23 ★★★ (2 lần chạm, chân nến tăng mạnh, đáy cũ, cách -3.89%)"
+     ],
+     "rs_5p_20p": [
+      -0.86,
+      -7.89
+     ]
+    },
+    {
+     "ma": "CTG",
+     "gt_khop_ty": 145.4,
+     "pb": 1.19,
+     "pe": 5.8,
+     "nn_rong_ty": 8.57,
+     "diem_dong_gop": -0.05,
+     "dong": 31.5,
+     "pct": -0.16,
+     "kl_x_tb20": 0.54,
+     "pct_5p_20p_60p": [
+      -1.1,
+      2.94,
+      -0.16
+     ],
+     "duong_ma": "MA10=31.27(+0.74%) MA20=30.91(+1.91%) MA50=30.46(+3.41%) MA200=33.03(-4.63%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "29.3·02/11·+7.51%",
+      "28.85·09/10·+9.19%",
+      "28.4·23/07·+10.92%"
+     ],
+     "dinh_60_250p": [
+      "32.35·24/08·-2.63%",
+      "42.839·12/01·-26.47%"
+     ],
+     "vung_dang_test": "31.51–32.35 ★★★★★ (5 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -1.35%)",
+     "ho_tro": [
+      "30.29–31.15 ★★★★★ (4 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +2.54%)",
+      "29.3–29.7 ★★★★ (3 lần chạm, đáy 20 phiên, đáy cũ, cách +6.78%)"
+     ],
+     "khang_cu": [
+      "32.62–33.4 ★★★★★ (11 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -4.57%)",
+      "33.73–34.47 ★★★★★ (12 lần chạm, đáy cũ, đỉnh cũ, cách -7.62%)"
+     ],
+     "rs_5p_20p": [
+      -1.65,
+      1.24
+     ]
+    },
+    {
+     "ma": "MBB",
+     "gt_khop_ty": 130.7,
+     "pb": 1.23,
+     "pe": 5.9,
+     "nn_rong_ty": 30.66,
+     "diem_dong_gop": -0.07,
+     "dong": 19.15,
+     "pct": -0.26,
+     "kl_x_tb20": 0.61,
+     "pct_5p_20p_60p": [
+      -0.52,
+      -3.53,
+      -4.01
+     ],
+     "duong_ma": "MA10=19.21(-0.31%) MA20=19.45(-1.54%) MA50=19.61(-2.35%) MA200=20.38(-6.04%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "18.55·03/11·+3.23%",
+      "18.55·03/11·+3.23%",
+      "17.785·28/07·+7.68%"
+     ],
+     "dinh_60_250p": [
+      "21.2·24/08·-9.67%",
+      "23.627·11/02·-18.95%"
+     ],
+     "vung_dang_test": "18.82–19.38 ★★★★★ (7 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.26%)",
+     "ho_tro": [
+      "18.26–18.65 ★★★★★ (4 lần chạm, đáy 20 phiên, đáy cũ, cách +3.74%)"
+     ],
+     "khang_cu": [
+      "19.6–20.18 ★★★★★ (18 lần chạm, MA200, MA50, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -3.72%)",
+      "20.22–20.82 ★★★★★ (14 lần chạm, MA200, đáy cũ, đỉnh cũ, cách -6.68%)"
+     ],
+     "rs_5p_20p": [
+      -1.07,
+      -5.23
+     ]
+    },
+    {
+     "ma": "TCB",
+     "gt_khop_ty": 165.6,
+     "pb": 1.22,
+     "pe": 8.0,
+     "nn_rong_ty": 53.0,
+     "diem_dong_gop": 0.43,
+     "dong": 21.85,
+     "pct": 1.39,
+     "kl_x_tb20": 0.46,
+     "pct_5p_20p_60p": [
+      0.92,
+      -1.28,
+      6.23
+     ],
+     "duong_ma": "MA10=21.71(+0.64%) MA20=22.08(-1.04%) MA50=21.82(+0.14%) MA200=21.39(+2.15%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "20.6·02/11·+6.07%",
+      "20.434·19/08·+6.93%",
+      "18.512·07/04·+18.03%"
+     ],
+     "dinh_60_250p": [
+      "23.468·27/08·-6.89%",
+      "24.943·13/01·-12.4%"
+     ],
+     "vung_dang_test": "21.8–22.33 ★★★★★ (8 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -1.0%)",
+     "ho_tro": [
+      "21.07–21.65 ★★★★★ (11 lần chạm, MA200, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +2.29%)",
+      "20.4–20.93 ★★★★★ (10 lần chạm, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +5.71%)"
+     ],
+     "khang_cu": [
+      "22.47–23.11 ★★★★★ (11 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.12%)",
+      "23.18–23.8 ★★★★★ (7 lần chạm, đỉnh cũ, cách -6.98%)"
+     ],
+     "rs_5p_20p": [
+      0.37,
+      -2.98
+     ]
+    },
+    {
+     "ma": "ACB",
+     "gt_khop_ty": 206.0,
+     "pb": 1.14,
+     "pe": 7.4,
+     "nn_rong_ty": 2.79,
+     "diem_dong_gop": -0.04,
+     "dong": 20.35,
+     "pct": -0.25,
+     "kl_x_tb20": 1.03,
+     "pct_5p_20p_60p": [
+      0.0,
+      -1.21,
+      -6.0
+     ],
+     "duong_ma": "MA10=20.45(-0.49%) MA20=20.67(-1.55%) MA50=21.12(-3.65%) MA200=21.23(-4.15%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 3,
+     "day_20_60_250p": [
+      "20.05·02/11·+1.5%",
+      "20.05·02/11·+1.5%",
+      "18.697·09/03·+8.84%"
+     ],
+     "dinh_60_250p": [
+      "22.85·18/09·-10.94%",
+      "23.85·17/07·-14.68%"
+     ],
+     "vung_dang_test": "20.29–20.85 ★★★★★ (13 lần chạm, MA50, đáy cũ, đỉnh cũ, cách -1.07%)",
+     "ho_tro": [
+      "19.69–20.2 ★★★★★ (10 lần chạm, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +2.01%)",
+      "19.3–19.39 ★★★★ (4 lần chạm, đáy cũ, cách +5.22%)"
+     ],
+     "khang_cu": [
+      "21.0–21.55 ★★★★★ (10 lần chạm, MA200, MA50, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.33%)",
+      "21.65–22.23 ★★★★★ (14 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách -7.25%)"
+     ],
+     "rs_5p_20p": [
+      -0.55,
+      -2.91
+     ]
+    },
+    {
+     "ma": "STB",
+     "gt_khop_ty": 253.8,
+     "pb": 2.03,
+     "pe": 85.2,
+     "nn_rong_ty": -11.18,
+     "diem_dong_gop": 0.59,
+     "dong": 71.2,
+     "pct": 3.34,
+     "kl_x_tb20": 1.17,
+     "pct_5p_20p_60p": [
+      1.71,
+      13.38,
+      -5.32
+     ],
+     "duong_ma": "MA10=68.54(+3.88%) MA20=67.07(+6.16%) MA50=70.36(+1.19%) MA200=68.99(+3.2%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "61.1·20/10·+16.53%",
+      "61.1·20/10·+16.53%",
+      "45.95·15/12/25·+54.95%"
+     ],
+     "dinh_60_250p": [
+      "79.0·10/09·-9.87%",
+      "79.0·10/09·-9.87%"
+     ],
+     "vung_dang_test": "70.7–71.2 ★★★ (3 lần chạm, MA50, đáy cũ, đỉnh 20 phiên, cách +0.35%)",
+     "ho_tro": [
+      "68.3–70.2 ★★★★★ (8 lần chạm, MA200, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +2.82%)",
+      "64.8–66.4 ★★★★★ (7 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách +8.54%)"
+     ],
+     "khang_cu": [
+      "72.3–74.2 ★★★★★ (5 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -2.8%)",
+      "75.0–76.8 ★★★★★ (9 lần chạm, đáy cũ, đỉnh cũ, cách -6.19%)"
+     ],
+     "rs_5p_20p": [
+      1.16,
+      11.68
+     ]
+    },
+    {
+     "ma": "VPB",
+     "gt_khop_ty": 215.9,
+     "pb": 1.17,
+     "pe": 7.0,
+     "nn_rong_ty": 0.75,
+     "diem_dong_gop": 0.27,
+     "dong": 22.1,
+     "pct": 0.91,
+     "kl_x_tb20": 0.68,
+     "pct_5p_20p_60p": [
+      0.23,
+      -9.8,
+      11.86
+     ],
+     "duong_ma": "MA10=22.0(+0.45%) MA20=22.82(-3.16%) MA50=22.82(-3.16%) MA200=21.44(+3.08%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "21.1·04/11·+4.74%",
+      "19.518·19/08·+13.23%",
+      "18.63·23/03·+18.63%"
+     ],
+     "dinh_60_250p": [
+      "24.95·12/10·-11.42%",
+      "24.95·12/10·-11.42%"
+     ],
+     "vung_dang_test": "21.75–22.37 ★★★★★ (13 lần chạm, MA200, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.18%)",
+     "ho_tro": [
+      "21.07–21.62 ★★★★★ (13 lần chạm, MA200, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +3.56%)",
+      "20.31–20.86 ★★★★★ (11 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +7.33%)"
+     ],
+     "khang_cu": [
+      "22.41–22.65 ★★★★ (4 lần chạm, MA50, đỉnh cũ, cách -1.91%)",
+      "23.0–23.15 ★★★★ (4 lần chạm, MA50, đáy cũ, đỉnh cũ, cách -4.2%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 20.39–20.549 (24/08)"
+     ],
+     "rs_5p_20p": [
+      -0.32,
+      -11.5
+     ]
+    },
+    {
+     "ma": "HDB",
+     "gt_khop_ty": 297.6,
+     "pb": 1.63,
+     "pe": 7.6,
+     "nn_rong_ty": 57.61,
+     "diem_dong_gop": 0.09,
+     "dong": 22.6,
+     "pct": 0.44,
+     "kl_x_tb20": 0.87,
+     "pct_5p_20p_60p": [
+      0.44,
+      -0.88,
+      9.02
+     ],
+     "duong_ma": "MA10=22.32(+1.25%) MA20=22.36(+1.07%) MA50=21.87(+3.34%) MA200=20.72(+9.07%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "21.4·03/11·+5.61%",
+      "20.307·19/08·+11.29%",
+      "17.379·12/11/25·+30.04%"
+     ],
+     "dinh_60_250p": [
+      "23.45·14/10·-3.62%",
+      "23.45·14/10·-3.62%"
+     ],
+     "vung_dang_test": "22.04–22.6 ★★★★★ (3 lần chạm, MA50, vùng khối lượng lớn, đỉnh cũ, cách +1.25%)",
+     "ho_tro": [
+      "21.35–21.88 ★★★★★ (14 lần chạm, MA50, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +4.53%)",
+      "20.61–21.23 ★★★★★ (9 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +8.03%)"
+     ],
+     "khang_cu": [
+      "22.84–23.08 ★★★★ (3 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -1.57%)",
+      "23.45 ★★ (1 lần chạm, đỉnh cũ, cách -3.62%)"
+     ],
+     "rs_5p_20p": [
+      -0.11,
+      -2.58
+     ]
+    },
+    {
+     "ma": "SHB",
+     "gt_khop_ty": 265.8,
+     "pb": 0.68,
+     "pe": 3.9,
+     "nn_rong_ty": -33.26,
+     "diem_dong_gop": -0.07,
+     "dong": 10.9,
+     "pct": -0.91,
+     "kl_x_tb20": 0.68,
+     "pct_5p_20p_60p": [
+      1.4,
+      2.35,
+      -6.03
+     ],
+     "duong_ma": "MA10=10.77(+1.21%) MA20=10.74(+1.49%) MA50=11.03(-1.18%) MA200=13.17(-17.24%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "10.3·03/11·+5.83%",
+      "9.55·09/10·+14.14%",
+      "9.55·09/10·+14.14%"
+     ],
+     "dinh_60_250p": [
+      "12.25·28/08·-11.02%",
+      "17.149·04/12/25·-36.44%"
+     ],
+     "vung_dang_test": "10.9 ★★★★★ (4 lần chạm, MA50, đỉnh cũ, cách +0.0%)",
+     "ho_tro": [
+      "10.64 ★★ (0 lần chạm, vùng khối lượng lớn, cách +2.44%)",
+      "10.3 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +5.83%)"
+     ],
+     "khang_cu": [
+      "11.1–11.4 ★★★★★ (6 lần chạm, MA50, chân nến tăng mạnh, đáy cũ, đỉnh 20 phiên, cách -3.11%)",
+      "11.79–11.95 ★★★★★ (4 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -8.17%)"
+     ],
+     "rs_5p_20p": [
+      0.85,
+      0.65
+     ]
+    },
+    {
+     "ma": "LPB",
+     "gt_khop_ty": 111.8,
+     "pb": 2.33,
+     "pe": 9.0,
+     "nn_rong_ty": 42.75,
+     "diem_dong_gop": -0.06,
+     "dong": 36.25,
+     "pct": -0.41,
+     "kl_x_tb20": 1.62,
+     "pct_5p_20p_60p": [
+      2.11,
+      -4.61,
+      -27.5
+     ],
+     "duong_ma": "MA10=35.73(+1.46%) MA20=37.1(-2.29%) MA50=41.4(-12.44%) MA200=45.5(-20.33%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "33.9·02/11·+6.93%",
+      "33.9·02/11·+6.93%",
+      "33.9·02/11·+6.93%"
+     ],
+     "dinh_60_250p": [
+      "51.3·19/08·-29.34%",
+      "58.5·25/06·-38.03%"
+     ],
+     "ho_tro": [
+      "33.9 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +6.93%)"
+     ],
+     "khang_cu": [
+      "37.0–37.8 ★★★★★ (7 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách -3.07%)",
+      "38.18–39.22 ★★★★★ (10 lần chạm, đáy cũ, cách -6.33%)"
+     ],
+     "rs_5p_20p": [
+      1.56,
+      -6.31
+     ]
+    },
+    {
+     "ma": "MSB",
+     "gt_khop_ty": 249.9,
+     "pb": 1.29,
+     "pe": 9.7,
+     "nn_rong_ty": -8.96,
+     "diem_dong_gop": 0.13,
+     "dong": 16.4,
+     "pct": 1.55,
+     "kl_x_tb20": 1.67,
+     "pct_5p_20p_60p": [
+      0.31,
+      10.81,
+      24.96
+     ],
+     "duong_ma": "MA10=16.27(+0.8%) MA20=15.9(+3.14%) MA50=14.65(+11.95%) MA200=12.34(+32.9%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "14.75·19/10·+11.19%",
+      "12.125·26/08·+35.26%",
+      "9.0·09/03·+82.22%"
+     ],
+     "dinh_60_250p": [
+      "16.6·05/11·-1.2%",
+      "16.6·05/11·-1.2%"
+     ],
+     "ho_tro": [
+      "16.1 ★ (1 lần chạm, đáy cũ, cách +1.86%)",
+      "15.65 ★★ (2 lần chạm, đáy cũ, cách +4.79%)"
+     ],
+     "khang_cu": [
+      "16.6 ★ (1 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -1.2%)"
+     ],
+     "rs_5p_20p": [
+      -0.24,
+      9.11
+     ]
+    },
+    {
+     "ma": "TPB",
+     "gt_khop_ty": 153.2,
+     "pb": 0.89,
+     "pe": 4.9,
+     "nn_rong_ty": 23.36,
+     "diem_dong_gop": -0.07,
+     "dong": 12.95,
+     "pct": -1.15,
+     "kl_x_tb20": 0.63,
+     "pct_5p_20p_60p": [
+      1.97,
+      7.92,
+      7.51
+     ],
+     "duong_ma": "MA10=12.78(+1.33%) MA20=12.71(+1.89%) MA50=12.24(+5.8%) MA200=13.09(-1.07%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "11.75·20/10·+10.21%",
+      "11.25·09/10·+15.11%",
+      "11.25·09/10·+15.11%"
+     ],
+     "dinh_60_250p": [
+      "13.35·29/10·-3.0%",
+      "15.781·26/02·-17.94%"
+     ],
+     "ho_tro": [
+      "12.68–12.78 ★★★★ (2 lần chạm, vùng khối lượng lớn, đáy cũ, cách +1.73%)",
+      "12.28–12.63 ★★★★★ (8 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +3.93%)"
+     ],
+     "khang_cu": [
+      "13.01–13.39 ★★★★★ (10 lần chạm, MA200, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -1.89%)",
+      "13.51–13.89 ★★★★★ (9 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -5.47%)"
+     ],
+     "rs_5p_20p": [
+      1.42,
+      6.22
+     ]
+    }
+   ],
+   "Chứng khoán": [
+    {
+     "ma": "SSI",
+     "gt_khop_ty": 218.3,
+     "pb": 1.55,
+     "pe": 13.6,
+     "nn_rong_ty": 5.82,
+     "diem_dong_gop": -0.02,
+     "dong": 20.2,
+     "pct": -0.25,
+     "kl_x_tb20": 0.51,
+     "pct_5p_20p_60p": [
+      -0.98,
+      3.86,
+      3.59
+     ],
+     "duong_ma": "MA10=20.07(+0.65%) MA20=19.96(+1.2%) MA50=20.09(+0.55%) MA200=21.53(-6.18%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "18.5·02/11·+9.19%",
+      "18.5·02/11·+9.19%",
+      "17.345·28/07·+16.46%"
+     ],
+     "dinh_60_250p": [
+      "21.75·27/08·-7.13%",
+      "27.976·05/03·-27.8%"
+     ],
+     "ho_tro": [
+      "19.65–20.14 ★★★★★ (3 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, cách +1.51%)",
+      "19.2 ★★★ (2 lần chạm, chân nến tăng mạnh, đáy cũ, cách +5.21%)"
+     ],
+     "khang_cu": [
+      "20.38–20.98 ★★★★★ (5 lần chạm, MA50, đáy cũ, đỉnh cũ, cách -2.32%)",
+      "21.0–21.38 ★★★★★ (4 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.67%)"
+     ],
+     "rs_5p_20p": [
+      -1.53,
+      2.16
+     ]
+    },
+    {
+     "ma": "VCI",
+     "gt_khop_ty": 135.7,
+     "pb": 1.35,
+     "pe": 16.3,
+     "nn_rong_ty": -1.91,
+     "diem_dong_gop": -0.03,
+     "dong": 19.65,
+     "pct": -1.01,
+     "kl_x_tb20": 0.76,
+     "pct_5p_20p_60p": [
+      -2.72,
+      3.69,
+      -7.09
+     ],
+     "duong_ma": "MA10=19.73(-0.41%) MA20=19.45(+1.03%) MA50=19.57(+0.41%) MA200=23.57(-16.63%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "18.05·02/11·+8.86%",
+      "18.05·09/10·+8.86%",
+      "18.05·09/10·+8.86%"
+     ],
+     "dinh_60_250p": [
+      "23.15·28/08·-15.12%",
+      "31.181·05/03·-36.98%"
+     ],
+     "ho_tro": [
+      "19.0–19.33 ★★★★★ (3 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, cách +2.56%)",
+      "18.05–18.15 ★★★★★ (4 lần chạm, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, cách +8.56%)"
+     ],
+     "khang_cu": [
+      "19.72–19.8 ★★★★ (1 lần chạm, MA50, vùng khối lượng lớn, đỉnh cũ, cách -0.56%)",
+      "20.11 ★★ (0 lần chạm, vùng khối lượng lớn, cách -2.29%)"
+     ],
+     "rs_5p_20p": [
+      -3.27,
+      1.99
+     ]
+    },
+    {
+     "ma": "HCM",
+     "gt_khop_ty": 80.4,
+     "pb": 2.19,
+     "pe": 27.0,
+     "nn_rong_ty": -1.51,
+     "diem_dong_gop": -0.05,
+     "dong": 22.95,
+     "pct": -1.08,
+     "kl_x_tb20": 0.94,
+     "pct_5p_20p_60p": [
+      -2.55,
+      -3.37,
+      -8.57
+     ],
+     "duong_ma": "MA10=23.46(-2.17%) MA20=23.64(-2.92%) MA50=24.16(-5.01%) MA200=23.19(-1.03%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 6,
+     "day_20_60_250p": [
+      "22.5·30/10·+2.0%",
+      "22.5·07/10·+2.0%",
+      "16.468·23/03·+39.36%"
+     ],
+     "dinh_60_250p": [
+      "27.05·07/09·-15.16%",
+      "27.35·11/08·-16.09%"
+     ],
+     "vung_dang_test": "22.93–23.41 ★★★★★ (5 lần chạm, MA200, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -0.95%)",
+     "ho_tro": [
+      "22.2–22.85 ★★★★★ (6 lần chạm, MA200, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +1.91%)",
+      "21.03–21.3 ★★ (2 lần chạm, đỉnh cũ, cách +8.46%)"
+     ],
+     "khang_cu": [
+      "23.65–23.7 ★★★ (1 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách -3.04%)",
+      "24.1–24.75 ★★★★★ (8 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -6.06%)"
+     ],
+     "rs_5p_20p": [
+      -3.1,
+      -5.07
+     ]
+    },
+    {
+     "ma": "VND",
+     "gt_khop_ty": 108.4,
+     "pb": 1.01,
+     "pe": 10.5,
+     "nn_rong_ty": 9.89,
+     "diem_dong_gop": 0.0,
+     "dong": 14.5,
+     "pct": 0.0,
+     "kl_x_tb20": 0.59,
+     "pct_5p_20p_60p": [
+      -3.01,
+      9.43,
+      -9.38
+     ],
+     "duong_ma": "MA10=14.25(+1.75%) MA20=13.92(+4.17%) MA50=14.11(+2.76%) MA200=16.17(-10.33%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "12.8·02/11·+13.28%",
+      "12.6·09/10·+15.08%",
+      "12.6·09/10·+15.08%"
+     ],
+     "dinh_60_250p": [
+      "17.2·24/08·-15.7%",
+      "20.847·13/01·-30.45%"
+     ],
+     "ho_tro": [
+      "14.4 ★ (1 lần chạm, đáy cũ, cách +0.69%)",
+      "13.9–14.1 ★★★★★ (4 lần chạm, MA50, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách +3.57%)"
+     ],
+     "khang_cu": [
+      "14.9–15.3 ★★★★★ (6 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -3.97%)",
+      "15.45–15.85 ★★★★★ (5 lần chạm, chân nến tăng mạnh, đáy cũ, cách -7.35%)"
+     ],
+     "rs_5p_20p": [
+      -3.56,
+      7.73
+     ]
+    },
+    {
+     "ma": "VIX",
+     "gt_khop_ty": 348.8,
+     "pb": 1.02,
+     "pe": 20.0,
+     "nn_rong_ty": 308.05,
+     "diem_dong_gop": 0.0,
+     "dong": 13.05,
+     "pct": 0.0,
+     "kl_x_tb20": 0.65,
+     "pct_5p_20p_60p": [
+      -2.25,
+      10.13,
+      4.2
+     ],
+     "duong_ma": "MA10=12.85(+1.56%) MA20=12.61(+3.49%) MA50=12.53(+4.15%) MA200=15.01(-13.06%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "11.45·02/11·+13.97%",
+      "11.0·09/10·+18.64%",
+      "11.0·28/07·+18.64%"
+     ],
+     "dinh_60_250p": [
+      "14.65·27/08·-10.92%",
+      "21.475·18/11/25·-39.23%"
+     ],
+     "ho_tro": [
+      "12.85 ★★★★ (3 lần chạm, đỉnh cũ, cách +1.56%)",
+      "12.25–12.49 ★★★★★ (3 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, cách +5.5%)"
+     ],
+     "khang_cu": [
+      "13.19 ★★ (0 lần chạm, vùng khối lượng lớn, cách -1.06%)",
+      "13.45–13.81 ★★★★ (6 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -4.26%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 12.6–13.05 (05/11)"
+     ],
+     "rs_5p_20p": [
+      -2.8,
+      8.43
+     ]
+    },
+    {
+     "ma": "SHS",
+     "gt_khop_ty": 126.9,
+     "pb": 1.0,
+     "pe": 16.5,
+     "nn_rong_ty": 4.74,
+     "dong": 13.2,
+     "pct": -1.49,
+     "kl_x_tb20": 0.76,
+     "pct_5p_20p_60p": [
+      -2.22,
+      7.32,
+      -6.49
+     ],
+     "duong_ma": "MA10=13.16(+0.3%) MA20=12.86(+2.64%) MA50=12.93(+2.09%) MA200=15.73(-16.08%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "11.7·02/11·+12.82%",
+      "10.8·09/10·+22.22%",
+      "10.8·09/10·+22.22%"
+     ],
+     "dinh_60_250p": [
+      "15.557·24/08·-15.15%",
+      "22.567·18/11/25·-41.51%"
+     ],
+     "ho_tro": [
+      "12.96–13.16 ★★★★★ (4 lần chạm, MA50, đáy cũ, đỉnh cũ, cách +1.07%)",
+      "12.59 ★★ (0 lần chạm, vùng khối lượng lớn, cách +4.85%)"
+     ],
+     "khang_cu": [
+      "13.64–14.02 ★★★★★ (8 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.56%)",
+      "14.9–14.98 ★★ (1 lần chạm, vùng khối lượng lớn, đáy cũ, cách -11.65%)"
+     ],
+     "rs_5p_20p": [
+      -2.77,
+      5.62
+     ]
+    },
+    {
+     "ma": "MBS",
+     "gt_khop_ty": 57.8,
+     "pb": 1.45,
+     "pe": 13.4,
+     "nn_rong_ty": -6.23,
+     "dong": 16.1,
+     "pct": -1.23,
+     "kl_x_tb20": 1.0,
+     "pct_5p_20p_60p": [
+      -0.62,
+      6.62,
+      -5.85
+     ],
+     "duong_ma": "MA10=15.96(+0.88%) MA20=15.69(+2.61%) MA50=15.84(+1.64%) MA200=18.09(-11.0%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "14.5·02/11·+11.03%",
+      "13.4·09/10·+20.15%",
+      "13.4·09/10·+20.15%"
+     ],
+     "dinh_60_250p": [
+      "18.5·24/08·-12.97%",
+      "23.726·18/11/25·-32.14%"
+     ],
+     "vung_dang_test": "15.9–16.12 ★★★★★ (5 lần chạm, MA50, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách +0.56%)",
+     "ho_tro": [
+      "15.6 ★ (1 lần chạm, đỉnh cũ, cách +3.21%)",
+      "14.94–15.0 ★★ (2 lần chạm, chân nến tăng mạnh, đáy cũ, cách +7.55%)"
+     ],
+     "khang_cu": [
+      "16.7–17.2 ★★★★★ (9 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -5.01%)",
+      "17.5 ★★★ (3 lần chạm, đáy cũ, cách -8.0%)"
+     ],
+     "rs_5p_20p": [
+      -1.17,
+      4.92
+     ]
+    },
+    {
+     "ma": "CTS",
+     "gt_khop_ty": 55.0,
+     "pb": 2.22,
+     "pe": 56.9,
+     "nn_rong_ty": -3.91,
+     "diem_dong_gop": -0.01,
+     "dong": 23.1,
+     "pct": -0.86,
+     "kl_x_tb20": 1.05,
+     "pct_5p_20p_60p": [
+      -1.07,
+      9.48,
+      5.24
+     ],
+     "duong_ma": "MA10=22.78(+1.4%) MA20=22.21(+4.01%) MA50=21.41(+7.89%) MA200=22.53(+2.53%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "20.2·02/11·+14.36%",
+      "18.8·14/10·+22.87%",
+      "18.8·14/10·+22.87%"
+     ],
+     "dinh_60_250p": [
+      "24.0·28/08·-3.75%",
+      "29.4·08/07·-21.43%"
+     ],
+     "vung_dang_test": "23.0–23.17 ★★★★ (2 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.04%)",
+     "ho_tro": [
+      "22.27–22.85 ★★★★★ (8 lần chạm, MA200, đỉnh cũ, cách +2.39%)",
+      "21.5–21.85 ★★★★★ (3 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, cách +6.55%)"
+     ],
+     "khang_cu": [
+      "23.63–24.02 ★★★★★ (6 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -3.06%)",
+      "24.65–25.31 ★★★ (4 lần chạm, đáy cũ, đỉnh cũ, cách -7.53%)"
+     ],
+     "rs_5p_20p": [
+      -1.62,
+      7.78
+     ]
+    },
+    {
+     "ma": "FTS",
+     "gt_khop_ty": 15.0,
+     "pb": 1.65,
+     "pe": 18.4,
+     "nn_rong_ty": 0.69,
+     "diem_dong_gop": -0.01,
+     "dong": 19.3,
+     "pct": -0.52,
+     "kl_x_tb20": 0.76,
+     "pct_5p_20p_60p": [
+      -1.53,
+      3.76,
+      -11.67
+     ],
+     "duong_ma": "MA10=19.32(-0.1%) MA20=19.14(+0.84%) MA50=19.4(-0.52%) MA200=23.44(-17.66%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "17.4·02/11·+10.92%",
+      "17.25·09/10·+11.88%",
+      "17.25·09/10·+11.88%"
+     ],
+     "dinh_60_250p": [
+      "23.5·24/08·-17.87%",
+      "31.573·16/01·-38.87%"
+     ],
+     "vung_dang_test": "19.25–19.8 ★★★★★ (5 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -1.13%)",
+     "ho_tro": [
+      "18.6 ★ (1 lần chạm, chân nến tăng mạnh, cách +3.76%)",
+      "17.25–17.4 ★★★★ (2 lần chạm, đáy 20 phiên, đáy cũ, cách +11.43%)"
+     ],
+     "khang_cu": [
+      "20.0 ★★★★ (3 lần chạm, đáy cũ, cách -3.5%)",
+      "21.2–21.6 ★★★★ (4 lần chạm, đáy cũ, đỉnh cũ, cách -9.81%)"
+     ],
+     "rs_5p_20p": [
+      -2.08,
+      2.06
+     ]
+    },
+    {
+     "ma": "BSI",
+     "gt_khop_ty": 20.0,
+     "pb": 1.33,
+     "pe": 16.4,
+     "nn_rong_ty": 0.77,
+     "diem_dong_gop": -0.01,
+     "dong": 28.6,
+     "pct": -0.52,
+     "kl_x_tb20": 0.99,
+     "pct_5p_20p_60p": [
+      -1.72,
+      9.16,
+      3.25
+     ],
+     "duong_ma": "MA10=28.68(-0.28%) MA20=27.87(+2.62%) MA50=26.79(+6.76%) MA200=30.82(-7.2%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "25.75·19/10·+11.07%",
+      "23.3·14/10·+22.75%",
+      "23.3·14/10·+22.75%"
+     ],
+     "dinh_60_250p": [
+      "30.0·24/08·-4.67%",
+      "39.637·13/01·-27.85%"
+     ],
+     "vung_dang_test": "28.6–28.95 ★★★★ (2 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -0.63%)",
+     "ho_tro": [
+      "27.5–27.9 ★★★★ (4 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách +3.25%)",
+      "27.0 ★★★ (0 lần chạm, MA50, vùng khối lượng lớn, cách +5.93%)"
+     ],
+     "khang_cu": [
+      "29.85–30.2 ★★★★★ (6 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.73%)",
+      "30.68–31.36 ★★★★ (4 lần chạm, MA200, đáy cũ, cách -7.8%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 25.4–25.55 (16/10)"
+     ],
+     "rs_5p_20p": [
+      -2.27,
+      7.46
+     ]
+    },
+    {
+     "ma": "TCX",
+     "gt_khop_ty": 29.4,
+     "pb": 2.0,
+     "pe": 15.3,
+     "nn_rong_ty": -0.47,
+     "diem_dong_gop": -0.07,
+     "dong": 28.35,
+     "pct": -0.53,
+     "kl_x_tb20": 0.28,
+     "pct_5p_20p_60p": [
+      -2.24,
+      2.72,
+      -14.52
+     ],
+     "duong_ma": "MA10=28.21(+0.5%) MA20=28.36(-0.04%) MA50=29.25(-3.08%) MA200=34.11(-16.89%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "26.1·02/11·+8.62%",
+      "26.1·02/11·+8.62%",
+      "26.1·02/11·+8.62%"
+     ],
+     "dinh_60_250p": [
+      "35.415·26/08·-19.95%",
+      "44.537·24/02·-36.35%"
+     ],
+     "ho_tro": [
+      "26.5–26.6 ★★★ (2 lần chạm, chân nến tăng mạnh, đáy cũ, cách +6.78%)",
+      "26.1 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +8.62%)"
+     ],
+     "khang_cu": [
+      "28.7–28.75 ★★★ (1 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách -1.32%)",
+      "29.4 ★★ (1 lần chạm, MA50, đỉnh cũ, cách -3.57%)"
+     ],
+     "rs_5p_20p": [
+      -2.79,
+      1.02
+     ]
+    }
+   ],
+   "Bất động sản": [
+    {
+     "ma": "VHM",
+     "gt_khop_ty": 172.9,
+     "pb": 1.78,
+     "pe": 5.2,
+     "nn_rong_ty": 42.58,
+     "diem_dong_gop": 0.0,
+     "dong": 62.2,
+     "pct": 0.0,
+     "kl_x_tb20": 0.38,
+     "pct_5p_20p_60p": [
+      0.16,
+      1.97,
+      -10.12
+     ],
+     "duong_ma": "MA10=62.18(+0.03%) MA20=62.3(-0.16%) MA50=65.96(-5.7%) MA200=64.93(-4.2%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "57.6·20/10·+7.99%",
+      "57.6·20/10·+7.99%",
+      "41.891·04/03·+48.48%"
+     ],
+     "dinh_60_250p": [
+      "79.5·07/09·-21.76%",
+      "83.444·11/05·-25.46%"
+     ],
+     "vung_dang_test": "61.39–63.22 ★★★★ (3 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -0.18%)",
+     "ho_tro": [
+      "60.1–60.4 ★★★ (3 lần chạm, đáy cũ, đỉnh cũ, cách +3.24%)",
+      "57.6–57.8 ★★★ (2 lần chạm, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, cách +7.8%)"
+     ],
+     "khang_cu": [
+      "63.3 ★ (1 lần chạm, đáy cũ, cách -1.74%)",
+      "64.9–66.75 ★★★★★ (6 lần chạm, MA200, MA50, chân nến tăng mạnh, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -5.51%)"
+     ],
+     "rs_5p_20p": [
+      -0.39,
+      0.27
+     ]
+    },
+    {
+     "ma": "VIC",
+     "gt_khop_ty": 360.9,
+     "pb": 9.69,
+     "pe": 43.5,
+     "nn_rong_ty": -6.1,
+     "diem_dong_gop": 0.0,
+     "dong": 243.0,
+     "pct": 0.0,
+     "kl_x_tb20": 0.71,
+     "pct_5p_20p_60p": [
+      3.62,
+      13.02,
+      21.5
+     ],
+     "duong_ma": "MA10=239.01(+1.67%) MA20=234.97(+3.42%) MA50=233.79(+3.94%) MA200=200.86(+20.98%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "205.8·20/10·+18.08%",
+      "199.2·19/08·+21.99%",
+      "99.8·12/11/25·+143.49%"
+     ],
+     "dinh_60_250p": [
+      "265.0·07/09·-8.3%",
+      "265.0·07/09·-8.3%"
+     ],
+     "vung_dang_test": "242.8–247.1 ★★★★ (4 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -0.8%)",
+     "ho_tro": [
+      "235.6–242.0 ★★★★★ (3 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +1.76%)",
+      "227.0–232.0 ★★★★★ (4 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +5.88%)"
+     ],
+     "khang_cu": [
+      "265.0 ★★ (1 lần chạm, đỉnh cũ, cách -8.3%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 223.6–225.0 (22/10)",
+      "gap lên chưa lấp 234.5–234.8 (10/11)"
+     ],
+     "rs_5p_20p": [
+      3.07,
+      11.32
+     ]
+    },
+    {
+     "ma": "VRE",
+     "gt_khop_ty": 62.2,
+     "pb": 1.09,
+     "pe": 7.5,
+     "nn_rong_ty": -11.81,
+     "diem_dong_gop": 0.0,
+     "dong": 24.3,
+     "pct": 0.0,
+     "kl_x_tb20": 0.75,
+     "pct_5p_20p_60p": [
+      2.32,
+      6.35,
+      -0.41
+     ],
+     "duong_ma": "MA10=23.89(+1.72%) MA20=24.07(+0.96%) MA50=24.32(-0.08%) MA200=26.63(-8.75%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "22.75·19/10·+6.81%",
+      "22.15·15/10·+9.71%",
+      "20.9·28/07·+16.27%"
+     ],
+     "dinh_60_250p": [
+      "27.95·07/09·-13.06%",
+      "38.149·07/01·-36.3%"
+     ],
+     "ho_tro": [
+      "23.65–24.14 ★★★★ (5 lần chạm, MA50, đáy cũ, cách +1.67%)",
+      "22.7–23.2 ★★★★★ (5 lần chạm, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, cách +5.88%)"
+     ],
+     "khang_cu": [
+      "24.45–25.05 ★★★★★ (5 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -1.82%)",
+      "25.35–25.55 ★★★★ (2 lần chạm, vùng khối lượng lớn, đỉnh 20 phiên, đỉnh cũ, cách -4.52%)"
+     ],
+     "rs_5p_20p": [
+      1.77,
+      4.65
+     ]
+    },
+    {
+     "ma": "VPL",
+     "gt_khop_ty": 44.0,
+     "pb": 3.84,
+     "pe": 50.4,
+     "nn_rong_ty": -16.32,
+     "diem_dong_gop": 0.0,
+     "dong": 94.0,
+     "pct": 0.0,
+     "kl_x_tb20": 0.5,
+     "pct_5p_20p_60p": [
+      1.18,
+      18.99,
+      25.33
+     ],
+     "duong_ma": "MA10=92.44(+1.69%) MA20=89.1(+5.5%) MA50=84.05(+11.84%) MA200=83.84(+12.12%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "78.0·19/10·+20.51%",
+      "74.0·19/08·+27.03%",
+      "67.0·10/03·+40.3%"
+     ],
+     "dinh_60_250p": [
+      "94.5·05/11·-0.53%",
+      "111.0·09/12/25·-15.32%"
+     ],
+     "vung_dang_test": "93.0–95.5 ★★★ (4 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -0.27%)",
+     "ho_tro": [
+      "89.65–91.0 ★★★★ (4 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +4.06%)",
+      "88.2 ★★★ (3 lần chạm, đáy cũ, đỉnh cũ, cách +6.58%)"
+     ],
+     "khang_cu": [
+      "105.9–106.6 ★★ (2 lần chạm, đỉnh cũ, cách -11.53%)"
+     ],
+     "rs_5p_20p": [
+      0.63,
+      17.29
+     ]
+    },
+    {
+     "ma": "KDH",
+     "gt_khop_ty": 173.1,
+     "pb": 1.03,
+     "pe": 11.4,
+     "nn_rong_ty": 44.16,
+     "diem_dong_gop": 0.03,
+     "dong": 15.7,
+     "pct": 0.96,
+     "kl_x_tb20": 1.19,
+     "pct_5p_20p_60p": [
+      3.97,
+      10.95,
+      -2.43
+     ],
+     "duong_ma": "MA10=14.72(+6.66%) MA20=14.6(+7.53%) MA50=14.34(+9.48%) MA200=19.33(-18.78%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "12.75·03/11·+23.14%",
+      "12.75·03/11·+23.14%",
+      "12.75·03/11·+23.14%"
+     ],
+     "dinh_60_250p": [
+      "17.091·24/08·-8.14%",
+      "32.909·27/11/25·-52.29%"
+     ],
+     "ho_tro": [
+      "15.25–15.5 ★★★★★ (3 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +2.08%)",
+      "14.71–14.77 ★★★★ (2 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +6.51%)"
+     ],
+     "khang_cu": [
+      "15.82–16.0 ★★ (2 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -1.32%)",
+      "16.55–16.73 ★★★ (1 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách -5.65%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 13.8–13.85 (05/11)"
+     ],
+     "rs_5p_20p": [
+      3.42,
+      9.25
+     ]
+    },
+    {
+     "ma": "NLG",
+     "gt_khop_ty": 87.8,
+     "pb": 0.93,
+     "pe": 19.1,
+     "nn_rong_ty": -5.63,
+     "diem_dong_gop": 0.05,
+     "dong": 25.0,
+     "pct": 2.88,
+     "kl_x_tb20": 1.95,
+     "pct_5p_20p_60p": [
+      8.93,
+      16.28,
+      6.38
+     ],
+     "duong_ma": "MA10=22.86(+9.36%) MA20=22.73(+9.99%) MA50=22.81(+9.6%) MA200=25.16(-0.64%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "20.8·04/11·+20.19%",
+      "20.8·04/11·+20.19%",
+      "19.15·28/07·+30.55%"
+     ],
+     "dinh_60_250p": [
+      "25.95·07/09·-3.66%",
+      "37.38·17/11/25·-33.12%"
+     ],
+     "vung_dang_test": "24.5–25.02 ★★★★★ (6 lần chạm, MA200, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách +0.97%)",
+     "ho_tro": [
+      "23.5–24.04 ★★★★★ (4 lần chạm, vùng khối lượng lớn, đáy cũ, cách +5.17%)",
+      "23.11 ★★ (0 lần chạm, MA50, vùng khối lượng lớn, cách +8.18%)"
+     ],
+     "khang_cu": [
+      "25.25–25.95 ★★★★★ (4 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -2.34%)",
+      "26.05–26.8 ★★★★★ (6 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -5.41%)"
+     ],
+     "rs_5p_20p": [
+      8.38,
+      14.58
+     ]
+    },
+    {
+     "ma": "DXG",
+     "gt_khop_ty": 119.3,
+     "pb": 0.98,
+     "pe": 122.9,
+     "nn_rong_ty": 6.96,
+     "diem_dong_gop": 0.0,
+     "dong": 11.1,
+     "pct": 0.0,
+     "kl_x_tb20": 0.81,
+     "pct_5p_20p_60p": [
+      0.91,
+      9.36,
+      0.45
+     ],
+     "duong_ma": "MA10=10.79(+2.87%) MA20=10.5(+5.71%) MA50=10.44(+6.32%) MA200=12.01(-7.58%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "9.75·02/11·+13.85%",
+      "9.3·06/10·+19.35%",
+      "9.3·06/10·+19.35%"
+     ],
+     "dinh_60_250p": [
+      "12.15·27/08·-8.64%",
+      "17.412·17/11/25·-36.25%"
+     ],
+     "ho_tro": [
+      "11.0–11.02 ★★★ (2 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đỉnh cũ, cách +0.82%)",
+      "10.7–10.8 ★★★★★ (5 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +3.26%)"
+     ],
+     "khang_cu": [
+      "11.2–11.23 ★★★ (3 lần chạm, đáy cũ, đỉnh cũ, cách -0.98%)",
+      "11.45–11.75 ★★★ (4 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.31%)"
+     ],
+     "rs_5p_20p": [
+      0.36,
+      7.66
+     ]
+    },
+    {
+     "ma": "PDR",
+     "gt_khop_ty": 51.1,
+     "pb": 0.93,
+     "pe": 21.9,
+     "nn_rong_ty": -4.3,
+     "diem_dong_gop": -0.04,
+     "dong": 11.5,
+     "pct": -2.54,
+     "kl_x_tb20": 0.72,
+     "pct_5p_20p_60p": [
+      -2.13,
+      2.68,
+      -4.56
+     ],
+     "duong_ma": "MA10=11.56(-0.52%) MA20=11.6(-0.86%) MA50=11.51(-0.09%) MA200=14.17(-18.84%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "10.75·02/11·+6.98%",
+      "10.55·28/09·+9.0%",
+      "10.4·28/07·+10.58%"
+     ],
+     "dinh_60_250p": [
+      "12.95·24/08·-11.2%",
+      "23.35·18/11/25·-50.75%"
+     ],
+     "ho_tro": [
+      "11.3–11.45 ★★★★ (4 lần chạm, MA50, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách +1.05%)",
+      "10.75 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +6.98%)"
+     ],
+     "khang_cu": [
+      "11.65–11.95 ★★★★ (5 lần chạm, MA50, đáy cũ, đỉnh cũ, cách -2.54%)",
+      "12.03 ★★★ (0 lần chạm, vùng khối lượng lớn, cách -4.41%)"
+     ],
+     "rs_5p_20p": [
+      -2.68,
+      0.98
+     ]
+    },
+    {
+     "ma": "DIG",
+     "gt_khop_ty": 36.5,
+     "pb": 0.87,
+     "pe": 14.0,
+     "nn_rong_ty": -2.52,
+     "diem_dong_gop": -0.03,
+     "dong": 10.2,
+     "pct": -2.39,
+     "kl_x_tb20": 0.55,
+     "pct_5p_20p_60p": [
+      -1.92,
+      7.03,
+      2.0
+     ],
+     "duong_ma": "MA10=10.18(+0.2%) MA20=10.02(+1.8%) MA50=9.85(+3.55%) MA200=11.83(-13.78%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "9.16·02/11·+11.35%",
+      "8.71·06/10·+17.11%",
+      "8.71·06/10·+17.11%"
+     ],
+     "dinh_60_250p": [
+      "10.943·27/08·-6.79%",
+      "20.425·17/11/25·-50.06%"
+     ],
+     "vung_dang_test": "10.2–10.43 ★★★★★ (4 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách -1.07%)",
+     "ho_tro": [
+      "9.85 ★★ (1 lần chạm, MA50, đáy cũ, cách +3.55%)",
+      "9.49–9.76 ★★★★★ (5 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +6.03%)"
+     ],
+     "khang_cu": [
+      "10.57–10.7 ★★★ (3 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -4.05%)",
+      "10.9–10.94 ★★★ (2 lần chạm, đáy cũ, đỉnh cũ, cách -6.59%)"
+     ],
+     "rs_5p_20p": [
+      -2.47,
+      5.33
+     ]
+    },
+    {
+     "ma": "NVL",
+     "gt_khop_ty": 147.2,
+     "pb": 0.52,
+     "pe": 7.9,
+     "nn_rong_ty": -31.65,
+     "diem_dong_gop": 0.0,
+     "dong": 10.4,
+     "pct": 0.0,
+     "kl_x_tb20": 0.8,
+     "pct_5p_20p_60p": [
+      0.97,
+      -2.35,
+      -20.63
+     ],
+     "duong_ma": "MA10=10.45(-0.48%) MA20=10.52(-1.14%) MA50=11.1(-6.31%) MA200=12.65(-17.79%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "10.15·30/10·+2.46%",
+      "9.6·30/09·+8.33%",
+      "9.234·10/03·+12.63%"
+     ],
+     "dinh_60_250p": [
+      "13.699·24/08·-24.08%",
+      "19.392·29/04·-46.37%"
+     ],
+     "ho_tro": [
+      "10.05–10.27 ★★★★★ (7 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, cách +2.36%)",
+      "9.6 ★★ (1 lần chạm, đáy cũ, cách +8.33%)"
+     ],
+     "khang_cu": [
+      "10.5–10.6 ★★★★ (4 lần chạm, đáy cũ, đỉnh cũ, cách -1.42%)",
+      "11.0–11.3 ★★★★★ (6 lần chạm, MA50, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -6.73%)"
+     ],
+     "rs_5p_20p": [
+      0.42,
+      -4.05
+     ]
+    },
+    {
+     "ma": "HDC",
+     "gt_khop_ty": 33.7,
+     "pb": 1.0,
+     "pe": 15.4,
+     "nn_rong_ty": 0.57,
+     "diem_dong_gop": 0.01,
+     "dong": 13.1,
+     "pct": 1.55,
+     "kl_x_tb20": 0.82,
+     "pct_5p_20p_60p": [
+      1.95,
+      26.57,
+      12.45
+     ],
+     "duong_ma": "MA10=12.78(+2.5%) MA20=12.02(+8.99%) MA50=11.35(+15.42%) MA200=14.28(-8.26%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "10.2·20/10·+28.43%",
+      "9.6·06/10·+36.46%",
+      "9.6·06/10·+36.46%"
+     ],
+     "dinh_60_250p": [
+      "13.6·10/11·-3.68%",
+      "25.436·17/11/25·-48.5%"
+     ],
+     "ho_tro": [
+      "12.69–12.75 ★★★ (1 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách +2.99%)",
+      "12.2–12.25 ★★★ (3 lần chạm, đỉnh cũ, cách +7.2%)"
+     ],
+     "khang_cu": [
+      "13.21 ★★ (0 lần chạm, vùng khối lượng lớn, cách -0.83%)",
+      "14.0–14.35 ★★★★ (3 lần chạm, MA200, đáy cũ, cách -7.55%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 10.45–10.5 (21/10)",
+      "gap lên chưa lấp 12.6–12.75 (05/11)"
+     ],
+     "rs_5p_20p": [
+      1.4,
+      24.87
+     ]
+    },
+    {
+     "ma": "TCH",
+     "gt_khop_ty": 104.9,
+     "pb": 1.11,
+     "pe": 17.0,
+     "nn_rong_ty": 10.45,
+     "diem_dong_gop": 0.0,
+     "dong": 13.5,
+     "pct": 0.0,
+     "kl_x_tb20": 0.84,
+     "pct_5p_20p_60p": [
+      0.0,
+      20.54,
+      25.85
+     ],
+     "duong_ma": "MA10=13.05(+3.45%) MA20=12.46(+8.35%) MA50=11.81(+14.31%) MA200=13.07(+3.29%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "11.0·20/10·+22.73%",
+      "10.15·09/10·+33.0%",
+      "9.591·28/07·+40.76%"
+     ],
+     "dinh_60_250p": [
+      "13.75·12/11·-1.82%",
+      "19.0·21/11/25·-28.95%"
+     ],
+     "ho_tro": [
+      "13.14–13.41 ★★★★ (4 lần chạm, MA200, đáy cũ, đỉnh cũ, cách +1.73%)",
+      "12.59–12.91 ★★★★ (4 lần chạm, MA200, đáy cũ, đỉnh cũ, cách +5.88%)"
+     ],
+     "khang_cu": [
+      "13.65–13.82 ★★★★ (3 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -1.68%)",
+      "14.05–14.46 ★★★★★ (7 lần chạm, đáy cũ, đỉnh cũ, cách -5.26%)"
+     ],
+     "rs_5p_20p": [
+      -0.55,
+      18.84
+     ]
+    }
+   ],
+   "Thép": [
+    {
+     "ma": "HPG",
+     "gt_khop_ty": 199.6,
+     "pb": 1.19,
+     "pe": 6.5,
+     "nn_rong_ty": 24.56,
+     "diem_dong_gop": 0.0,
+     "dong": 21.05,
+     "pct": 0.0,
+     "kl_x_tb20": 0.47,
+     "pct_5p_20p_60p": [
+      -0.71,
+      0.72,
+      0.24
+     ],
+     "duong_ma": "MA10=21.16(-0.52%) MA20=21.07(-0.09%) MA50=20.93(+0.57%) MA200=22.87(-7.96%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "20.35·02/11·+3.44%",
+      "19.6·02/10·+7.4%",
+      "19.6·02/10·+7.4%"
+     ],
+     "dinh_60_250p": [
+      "22.4·27/08·-6.03%",
+      "26.514·25/02·-20.61%"
+     ],
+     "vung_dang_test": "21.01–21.6 ★★★★★ (5 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -1.17%)",
+     "ho_tro": [
+      "20.35–20.9 ★★★★★ (7 lần chạm, MA50, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +2.09%)",
+      "19.6–20.1 ★★★★ (3 lần chạm, đáy cũ, cách +6.05%)"
+     ],
+     "khang_cu": [
+      "21.74–22.35 ★★★★★ (4 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.54%)",
+      "22.4–22.65 ★★★★★ (5 lần chạm, MA200, đáy cũ, đỉnh cũ, cách -6.53%)"
+     ],
+     "rs_5p_20p": [
+      -1.26,
+      -0.98
+     ]
+    },
+    {
+     "ma": "HSG",
+     "gt_khop_ty": 19.9,
+     "pb": 0.75,
+     "pe": 14.3,
+     "nn_rong_ty": -1.14,
+     "diem_dong_gop": -0.02,
+     "dong": 10.9,
+     "pct": -1.36,
+     "kl_x_tb20": 0.49,
+     "pct_5p_20p_60p": [
+      0.0,
+      4.81,
+      2.83
+     ],
+     "duong_ma": "MA10=10.88(+0.18%) MA20=10.91(-0.09%) MA50=10.46(+4.21%) MA200=11.35(-3.96%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "10.2·02/11·+6.86%",
+      "9.75·09/10·+11.79%",
+      "9.7·28/07·+12.37%"
+     ],
+     "dinh_60_250p": [
+      "11.4·29/10·-4.39%",
+      "13.653·19/11/25·-20.16%"
+     ],
+     "vung_dang_test": "10.92–11.2 ★★★★★ (8 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -1.45%)",
+     "ho_tro": [
+      "10.75 ★ (1 lần chạm, đáy cũ, cách +1.4%)",
+      "10.35–10.62 ★★★★★ (6 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +4.01%)"
+     ],
+     "khang_cu": [
+      "11.25–11.55 ★★★★★ (8 lần chạm, MA200, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.39%)",
+      "11.63–11.92 ★★★★★ (12 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -7.47%)"
+     ],
+     "rs_5p_20p": [
+      -0.55,
+      3.11
+     ]
+    },
+    {
+     "ma": "NKG",
+     "gt_khop_ty": 55.5,
+     "pb": 0.8,
+     "pe": 25.5,
+     "nn_rong_ty": -2.74,
+     "diem_dong_gop": -0.02,
+     "dong": 12.35,
+     "pct": -1.98,
+     "kl_x_tb20": 0.67,
+     "pct_5p_20p_60p": [
+      1.65,
+      18.75,
+      16.51
+     ],
+     "duong_ma": "MA10=12.25(+0.82%) MA20=12.0(+2.92%) MA50=10.74(+14.99%) MA200=11.95(+3.35%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "10.35·19/10·+19.32%",
+      "9.0·09/10·+37.22%",
+      "9.0·09/10·+37.22%"
+     ],
+     "dinh_60_250p": [
+      "12.8·05/11·-3.52%",
+      "16.046·19/11/25·-23.03%"
+     ],
+     "vung_dang_test": "12.18–12.5 ★★★★★ (10 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.08%)",
+     "ho_tro": [
+      "11.96–12.0 ★★★★★ (3 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, cách +3.09%)",
+      "11.65–11.7 ★★★ (3 lần chạm, đáy cũ, cách +5.74%)"
+     ],
+     "khang_cu": [
+      "12.75–13.0 ★★★★★ (8 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.11%)",
+      "13.18–13.32 ★★★★★ (6 lần chạm, đáy cũ, đỉnh cũ, cách -6.79%)"
+     ],
+     "rs_5p_20p": [
+      1.1,
+      17.05
+     ]
+    }
+   ],
+   "Khu công nghiệp": [
+    {
+     "ma": "KBC",
+     "gt_khop_ty": 20.7,
+     "pb": 0.98,
+     "pe": 14.5,
+     "nn_rong_ty": -2.77,
+     "diem_dong_gop": -0.01,
+     "dong": 26.8,
+     "pct": -0.37,
+     "kl_x_tb20": 0.6,
+     "pct_5p_20p_60p": [
+      -0.56,
+      3.47,
+      -0.92
+     ],
+     "duong_ma": "MA10=26.84(-0.15%) MA20=26.78(+0.07%) MA50=26.25(+2.1%) MA200=29.83(-10.16%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "25.15·02/11·+6.56%",
+      "24.15·06/10·+10.97%",
+      "24.15·06/10·+10.97%"
+     ],
+     "dinh_60_250p": [
+      "27.9·26/08·-3.94%",
+      "38.2·04/02·-29.84%"
+     ],
+     "vung_dang_test": "26.07–26.85 ★★★★★ (5 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +1.28%)",
+     "ho_tro": [
+      "25.65 ★★ (2 lần chạm, đáy cũ, cách +4.48%)",
+      "25.15 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +6.56%)"
+     ],
+     "khang_cu": [
+      "26.98 ★★ (0 lần chạm, vùng khối lượng lớn, cách -0.67%)",
+      "27.4–28.2 ★★★★★ (11 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -3.6%)"
+     ],
+     "rs_5p_20p": [
+      -1.11,
+      1.77
+     ]
+    },
+    {
+     "ma": "IDC",
+     "gt_khop_ty": 17.1,
+     "pb": 2.05,
+     "pe": 8.2,
+     "nn_rong_ty": -0.9,
+     "dong": 35.0,
+     "pct": -1.96,
+     "kl_x_tb20": 0.53,
+     "pct_5p_20p_60p": [
+      0.29,
+      3.24,
+      6.38
+     ],
+     "duong_ma": "MA10=34.87(+0.37%) MA20=35.14(-0.4%) MA50=33.88(+3.31%) MA200=36.68(-4.58%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "31.9·03/11·+9.72%",
+      "29.1·21/09·+20.27%",
+      "28.766·06/01·+21.67%"
+     ],
+     "dinh_60_250p": [
+      "36.8·26/10·-4.89%",
+      "45.677·03/02·-23.38%"
+     ],
+     "vung_dang_test": "34.0–35.0 ★★★★★ (10 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +1.45%)",
+     "ho_tro": [
+      "32.8–33.7 ★★★★★ (6 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +5.26%)",
+      "31.7–32.6 ★★★★★ (5 lần chạm, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +8.86%)"
+     ],
+     "khang_cu": [
+      "35.13–36.09 ★★★★★ (4 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -1.71%)",
+      "36.3–36.96 ★★★★★ (5 lần chạm, MA200, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.45%)"
+     ],
+     "rs_5p_20p": [
+      -0.26,
+      1.54
+     ]
+    },
+    {
+     "ma": "BCM",
+     "gt_khop_ty": 14.4,
+     "pb": 1.75,
+     "pe": 20.1,
+     "nn_rong_ty": -3.62,
+     "diem_dong_gop": -0.1,
+     "dong": 37.15,
+     "pct": -1.85,
+     "kl_x_tb20": 0.63,
+     "pct_5p_20p_60p": [
+      -2.37,
+      -3.63,
+      -12.79
+     ],
+     "duong_ma": "MA10=37.83(-1.8%) MA20=39.08(-4.94%) MA50=39.39(-5.69%) MA200=49.15(-24.42%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "36.5·02/11·+1.78%",
+      "36.5·06/10·+1.78%",
+      "33.9·28/07·+9.59%"
+     ],
+     "dinh_60_250p": [
+      "45.5·27/08·-18.35%",
+      "82.277·20/01·-54.85%"
+     ],
+     "ho_tro": [
+      "36.2–37.0 ★★★★★ (4 lần chạm, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, cách +1.5%)"
+     ],
+     "khang_cu": [
+      "38.5–38.9 ★★★★★ (4 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -4.01%)",
+      "39.6–40.25 ★★★★★ (4 lần chạm, MA50, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách -6.94%)"
+     ],
+     "rs_5p_20p": [
+      -2.92,
+      -5.33
+     ]
+    },
+    {
+     "ma": "SZC",
+     "gt_khop_ty": 31.5,
+     "pb": 1.21,
+     "pe": 23.0,
+     "nn_rong_ty": 0.69,
+     "diem_dong_gop": 0.01,
+     "dong": 20.85,
+     "pct": 1.71,
+     "kl_x_tb20": 1.55,
+     "pct_5p_20p_60p": [
+      2.46,
+      19.83,
+      14.77
+     ],
+     "duong_ma": "MA10=20.25(+2.96%) MA20=19.8(+5.3%) MA50=18.48(+12.82%) MA200=22.8(-8.55%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "17.35·19/10·+20.17%",
+      "16.2·06/10·+28.7%",
+      "16.031·28/07·+30.06%"
+     ],
+     "dinh_60_250p": [
+      "21.5·05/11·-3.02%",
+      "35.478·04/02·-41.23%"
+     ],
+     "ho_tro": [
+      "20.21–20.5 ★★★ (1 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách +2.41%)",
+      "19.4–19.73 ★★★★ (4 lần chạm, đáy cũ, đỉnh cũ, cách +6.54%)"
+     ],
+     "khang_cu": [
+      "20.96–21.01 ★★ (2 lần chạm, đáy cũ, cách -0.67%)",
+      "21.38–21.72 ★★★ (2 lần chạm, vùng khối lượng lớn, đỉnh 20 phiên, đỉnh cũ, cách -3.25%)"
+     ],
+     "rs_5p_20p": [
+      1.91,
+      18.13
+     ]
+    },
+    {
+     "ma": "VGC",
+     "gt_khop_ty": 6.0,
+     "pb": 2.05,
+     "pe": 10.1,
+     "nn_rong_ty": 1.03,
+     "diem_dong_gop": -0.02,
+     "dong": 40.2,
+     "pct": -0.86,
+     "kl_x_tb20": 0.2,
+     "pct_5p_20p_60p": [
+      0.75,
+      -7.27,
+      -0.25
+     ],
+     "duong_ma": "MA10=40.31(-0.27%) MA20=42.2(-4.74%) MA50=42.23(-4.81%) MA200=41.88(-4.01%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "39.25·02/11·+2.42%",
+      "38.15·14/09·+5.37%",
+      "34.0·28/07·+18.24%"
+     ],
+     "dinh_60_250p": [
+      "47.6·26/10·-15.55%",
+      "55.125·04/02·-27.07%"
+     ],
+     "vung_dang_test": "39.2–40.29 ★★★★★ (12 lần chạm, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +1.13%)",
+     "ho_tro": [
+      "38.05–39.13 ★★★★★ (7 lần chạm, chân nến tăng mạnh, đáy cũ, cách +4.17%)",
+      "36.92–37.77 ★★★ (3 lần chạm, đáy cũ, cách +7.63%)"
+     ],
+     "khang_cu": [
+      "40.45–41.5 ★★★★ (5 lần chạm, MA200, đáy cũ, đỉnh cũ, cách -1.9%)",
+      "41.67–42.7 ★★★★★ (10 lần chạm, MA200, MA50, đáy cũ, đỉnh cũ, cách -4.72%)"
+     ],
+     "rs_5p_20p": [
+      0.2,
+      -8.97
+     ]
+    },
+    {
+     "ma": "GVR",
+     "gt_khop_ty": 22.4,
+     "pb": 1.84,
+     "pe": 16.7,
+     "nn_rong_ty": -0.08,
+     "diem_dong_gop": -0.11,
+     "dong": 29.0,
+     "pct": -0.68,
+     "kl_x_tb20": 0.5,
+     "pct_5p_20p_60p": [
+      0.35,
+      -5.91,
+      -8.12
+     ],
+     "duong_ma": "MA10=29.24(-0.82%) MA20=30.25(-4.13%) MA50=31.14(-6.87%) MA200=32.81(-11.61%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 11,
+     "day_20_60_250p": [
+      "28.701·02/11·+1.04%",
+      "28.701·02/11·+1.04%",
+      "24.756·12/12/25·+17.14%"
+     ],
+     "dinh_60_250p": [
+      "34.422·30/09·-15.75%",
+      "45.863·04/03·-36.77%"
+     ],
+     "ho_tro": [
+      "28.7–28.85 ★★★ (3 lần chạm, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +0.8%)",
+      "27.81–28.21 ★★★★ (4 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách +3.53%)"
+     ],
+     "khang_cu": [
+      "29.34 ★★ (1 lần chạm, đáy cũ, cách -1.16%)",
+      "30.08–30.92 ★★★★★ (8 lần chạm, MA50, chân nến tăng mạnh, đáy cũ, cách -4.92%)"
+     ],
+     "rs_5p_20p": [
+      -0.2,
+      -7.61
+     ]
+    }
+   ],
+   "Đầu tư công": [
+    {
+     "ma": "VCG",
+     "gt_khop_ty": 101.0,
+     "pb": 0.93,
+     "pe": 9.7,
+     "nn_rong_ty": -11.78,
+     "diem_dong_gop": -0.04,
+     "dong": 15.1,
+     "pct": -2.89,
+     "kl_x_tb20": 1.57,
+     "pct_5p_20p_60p": [
+      -2.27,
+      -0.33,
+      -4.43
+     ],
+     "duong_ma": "MA10=15.35(-1.63%) MA20=15.34(-1.56%) MA50=14.7(+2.72%) MA200=17.07(-11.54%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "14.5·02/11·+4.14%",
+      "13.15·06/10·+14.83%",
+      "13.15·06/10·+14.83%"
+     ],
+     "dinh_60_250p": [
+      "16.6·25/08·-9.04%",
+      "22.124·08/12/25·-31.75%"
+     ],
+     "ho_tro": [
+      "14.5–14.85 ★★★★ (3 lần chạm, MA50, đáy 20 phiên, đáy cũ, cách +2.86%)",
+      "14.15–14.2 ★★★ (3 lần chạm, chân nến tăng mạnh, đáy cũ, cách +6.49%)"
+     ],
+     "khang_cu": [
+      "15.4–15.8 ★★★★★ (7 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -3.21%)",
+      "15.95–16.2 ★★★ (4 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -6.04%)"
+     ],
+     "rs_5p_20p": [
+      -2.82,
+      -2.03
+     ]
+    },
+    {
+     "ma": "HHV",
+     "gt_khop_ty": 34.8,
+     "pb": 0.48,
+     "pe": 8.2,
+     "nn_rong_ty": -2.19,
+     "diem_dong_gop": -0.01,
+     "dong": 9.59,
+     "pct": -1.64,
+     "kl_x_tb20": 1.03,
+     "pct_5p_20p_60p": [
+      0.31,
+      0.95,
+      -4.1
+     ],
+     "duong_ma": "MA10=9.58(+0.1%) MA20=9.56(+0.31%) MA50=9.37(+2.35%) MA200=10.67(-10.12%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "9.05·02/11·+5.97%",
+      "8.56·09/10·+12.03%",
+      "8.56·09/10·+12.03%"
+     ],
+     "dinh_60_250p": [
+      "10.45·25/08·-8.23%",
+      "13.854·08/12/25·-30.78%"
+     ],
+     "vung_dang_test": "9.5–9.6 ★★★★★ (4 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.42%)",
+     "ho_tro": [
+      "9.21 ★ (1 lần chạm, đáy cũ, cách +4.13%)",
+      "8.88–9.1 ★★★★ (4 lần chạm, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +6.67%)"
+     ],
+     "khang_cu": [
+      "9.75–10.0 ★★★★★ (4 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -2.94%)",
+      "10.1–10.35 ★★★★ (4 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -6.16%)"
+     ],
+     "rs_5p_20p": [
+      -0.24,
+      -0.75
+     ]
+    },
+    {
+     "ma": "CII",
+     "gt_khop_ty": 143.3,
+     "pb": 0.98,
+     "pe": 90.3,
+     "nn_rong_ty": -4.02,
+     "diem_dong_gop": -0.04,
+     "dong": 13.8,
+     "pct": -2.82,
+     "kl_x_tb20": 0.86,
+     "pct_5p_20p_60p": [
+      0.0,
+      7.81,
+      -3.83
+     ],
+     "duong_ma": "MA10=13.74(+0.44%) MA20=13.65(+1.1%) MA50=13.1(+5.34%) MA200=15.94(-13.43%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "12.35·02/11·+11.74%",
+      "11.35·06/10·+21.59%",
+      "11.35·06/10·+21.59%"
+     ],
+     "dinh_60_250p": [
+      "15.2·24/08·-9.21%",
+      "27.7·04/12/25·-50.18%"
+     ],
+     "vung_dang_test": "13.75–13.81 ★★★★ (2 lần chạm, vùng khối lượng lớn, đáy cũ, cách +0.15%)",
+     "ho_tro": [
+      "13.3 ★ (1 lần chạm, đỉnh cũ, cách +3.76%)",
+      "12.95–13.08 ★★★ (1 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, cách +5.99%)"
+     ],
+     "khang_cu": [
+      "14.18–14.3 ★★★★ (1 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách -3.09%)",
+      "14.55–14.7 ★★★ (4 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -5.61%)"
+     ],
+     "rs_5p_20p": [
+      -0.55,
+      6.11
+     ]
+    },
+    {
+     "ma": "PLC",
+     "gt_khop_ty": 2.5,
+     "pb": 1.07,
+     "pe": 8.5,
+     "nn_rong_ty": 0.0,
+     "dong": 20.2,
+     "pct": 1.51,
+     "kl_x_tb20": 0.41,
+     "pct_5p_20p_60p": [
+      3.06,
+      6.88,
+      -1.94
+     ],
+     "duong_ma": "MA10=19.77(+2.18%) MA20=20.52(-1.56%) MA50=19.59(+3.11%) MA200=22.58(-10.54%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "18.5·02/11·+9.19%",
+      "17.9·06/10·+12.85%",
+      "17.0·21/07·+18.82%"
+     ],
+     "dinh_60_250p": [
+      "22.4·23/10·-9.82%",
+      "40.0·04/02·-49.5%"
+     ],
+     "vung_dang_test": "19.87–20.43 ★★★★★ (10 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.25%)",
+     "ho_tro": [
+      "18.9–19.45 ★★★★★ (3 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đỉnh cũ, cách +5.37%)",
+      "18.3–18.7 ★★★★★ (7 lần chạm, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +9.19%)"
+     ],
+     "khang_cu": [
+      "20.8–21.41 ★★★★★ (8 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -4.31%)",
+      "21.5–21.8 ★★★★ (4 lần chạm, đáy cũ, đỉnh cũ, cách -6.7%)"
+     ],
+     "rs_5p_20p": [
+      2.51,
+      5.18
+     ]
+    },
+    {
+     "ma": "CTD",
+     "gt_khop_ty": 145.9,
+     "pb": 0.83,
+     "pe": 10.3,
+     "nn_rong_ty": 31.25,
+     "diem_dong_gop": 0.04,
+     "dong": 76.0,
+     "pct": 3.4,
+     "kl_x_tb20": 2.81,
+     "pct_5p_20p_60p": [
+      11.27,
+      21.79,
+      23.58
+     ],
+     "duong_ma": "MA10=69.63(+9.15%) MA20=67.77(+12.14%) MA50=63.02(+20.6%) MA200=70.35(+8.03%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "61.6·02/11·+23.38%",
+      "56.8·17/09·+33.8%",
+      "54.7·23/07·+38.94%"
+     ],
+     "dinh_60_250p": [
+      "76.0·13/11·+0.0%",
+      "90.3·07/05·-15.84%"
+     ],
+     "vung_dang_test": "74.95–76.29 ★★★★ (7 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách +0.5%)",
+     "ho_tro": [
+      "72.67–74.76 ★★★★★ (9 lần chạm, đáy cũ, đỉnh cũ, cách +3.09%)",
+      "70.48–71.62 ★★★★★ (8 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, cách +6.97%)"
+     ],
+     "khang_cu": [
+      "77.9 ★ (1 lần chạm, đỉnh cũ, cách -2.44%)",
+      "79.78–81.24 ★★★ (4 lần chạm, đỉnh cũ, cách -5.6%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 58.9–59.0 (07/10)"
+     ],
+     "rs_5p_20p": [
+      10.72,
+      20.09
+     ]
+    },
+    {
+     "ma": "C4G",
+     "pb": 0.42,
+     "pe": 40.6,
+     "dong": 4.7,
+     "pct": 0.0,
+     "kl_x_tb20": 0.18,
+     "pct_5p_20p_60p": [
+      2.17,
+      2.17,
+      -14.55
+     ],
+     "duong_ma": "MA10=4.65(+1.08%) MA20=4.74(-0.84%) MA50=4.84(-2.89%) MA200=6.33(-25.75%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "4.4·02/11·+6.82%",
+      "4.3·06/10·+9.3%",
+      "4.3·06/10·+9.3%"
+     ],
+     "dinh_60_250p": [
+      "5.8·25/08·-18.97%",
+      "9.1·11/12/25·-48.35%"
+     ],
+     "vung_dang_test": "4.7 ★★ (2 lần chạm, đáy cũ, đỉnh cũ, cách +0.0%)",
+     "ho_tro": [
+      "4.6 ★★★ (1 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, cách +2.17%)",
+      "4.47–4.5 ★★★★ (4 lần chạm, vùng khối lượng lớn, đáy cũ, cách +4.91%)"
+     ],
+     "khang_cu": [
+      "4.8–4.81 ★★★★ (3 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -2.08%)",
+      "5.4–5.5 ★★★★★ (7 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -13.76%)"
+     ],
+     "rs_5p_20p": [
+      1.62,
+      0.47
+     ]
+    }
+   ],
+   "Dầu khí": [
+    {
+     "ma": "GAS",
+     "gt_khop_ty": 26.8,
+     "pb": 2.41,
+     "pe": 12.0,
+     "nn_rong_ty": -1.34,
+     "diem_dong_gop": -0.16,
+     "dong": 72.7,
+     "pct": -0.68,
+     "kl_x_tb20": 0.43,
+     "pct_5p_20p_60p": [
+      -1.89,
+      -4.47,
+      -10.41
+     ],
+     "duong_ma": "MA10=74.31(-2.17%) MA20=76.03(-4.38%) MA50=79.56(-8.62%) MA200=82.32(-11.69%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 10,
+     "day_20_60_250p": [
+      "72.5·09/11·+0.28%",
+      "72.5·09/11·+0.28%",
+      "58.891·12/11/25·+23.45%"
+     ],
+     "dinh_60_250p": [
+      "90.377·16/09·-19.56%",
+      "127.792·04/03·-43.11%"
+     ],
+     "vung_dang_test": "70.94–72.79 ★★★★ (6 lần chạm, đáy 20 phiên, đáy cũ, cách +1.17%)",
+     "ho_tro": [
+      "62.0–62.58 ★★ (2 lần chạm, đáy cũ, đỉnh cũ, cách +16.71%)",
+      "58.99–59.28 ★★★ (2 lần chạm, đáy cũ, cách +22.95%)"
+     ],
+     "khang_cu": [
+      "73.66–74.25 ★★★★ (4 lần chạm, chân nến tăng mạnh, đáy cũ, cách -1.69%)",
+      "75.5–77.65 ★★★★★ (12 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -5.05%)"
+     ],
+     "rs_5p_20p": [
+      -2.44,
+      -6.17
+     ]
+    },
+    {
+     "ma": "BSR",
+     "gt_khop_ty": 94.6,
+     "pb": 1.53,
+     "pe": 4.6,
+     "nn_rong_ty": -5.53,
+     "diem_dong_gop": -0.1,
+     "dong": 25.35,
+     "pct": -0.59,
+     "kl_x_tb20": 0.48,
+     "pct_5p_20p_60p": [
+      -3.43,
+      -10.58,
+      -6.8
+     ],
+     "duong_ma": "MA10=26.02(-2.57%) MA20=27.32(-7.21%) MA50=28.97(-12.5%) MA200=27.29(-7.11%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 12,
+     "day_20_60_250p": [
+      "25.2·11/11·+0.6%",
+      "25.2·11/11·+0.6%",
+      "13.349·12/12/25·+89.9%"
+     ],
+     "dinh_60_250p": [
+      "33.45·29/09·-24.22%",
+      "39.156·09/03·-35.26%"
+     ],
+     "ho_tro": [
+      "24.71–25.26 ★★★★★ (4 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +1.48%)",
+      "23.83–24.37 ★★★★ (4 lần chạm, đáy cũ, cách +5.19%)"
+     ],
+     "khang_cu": [
+      "25.51 ★★ (3 lần chạm, đáy cũ, đỉnh cũ, cách -0.63%)",
+      "25.91–26.4 ★★★★★ (5 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -3.06%)"
+     ],
+     "rs_5p_20p": [
+      -3.98,
+      -12.28
+     ]
+    },
+    {
+     "ma": "PVS",
+     "gt_khop_ty": 37.9,
+     "pb": 1.11,
+     "pe": 8.3,
+     "nn_rong_ty": -6.56,
+     "dong": 28.7,
+     "pct": 1.06,
+     "kl_x_tb20": 0.59,
+     "pct_5p_20p_60p": [
+      -2.05,
+      -8.6,
+      -3.53
+     ],
+     "duong_ma": "MA10=29.21(-1.75%) MA20=30.47(-5.81%) MA50=32.0(-10.31%) MA200=32.8(-12.5%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 12,
+     "day_20_60_250p": [
+      "27.8·12/11·+3.24%",
+      "27.8·12/11·+3.24%",
+      "23.499·15/12/25·+22.13%"
+     ],
+     "dinh_60_250p": [
+      "35.3·16/09·-18.7%",
+      "46.998·03/03·-38.93%"
+     ],
+     "ho_tro": [
+      "27.8–28.25 ★★★★★ (7 lần chạm, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +2.43%)",
+      "26.58–26.83 ★★★★ (4 lần chạm, đáy cũ, cách +7.45%)"
+     ],
+     "khang_cu": [
+      "28.8–29.58 ★★★★★ (11 lần chạm, đáy cũ, đỉnh cũ, cách -1.68%)",
+      "30.0–30.83 ★★★★ (4 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách -5.65%)"
+     ],
+     "rs_5p_20p": [
+      -2.6,
+      -10.3
+     ]
+    },
+    {
+     "ma": "PVD",
+     "gt_khop_ty": 27.0,
+     "pb": 0.89,
+     "pe": 16.9,
+     "nn_rong_ty": 0.47,
+     "diem_dong_gop": -0.02,
+     "dong": 16.35,
+     "pct": -0.91,
+     "kl_x_tb20": 0.41,
+     "pct_5p_20p_60p": [
+      -4.39,
+      -7.37,
+      -11.62
+     ],
+     "duong_ma": "MA10=17.02(-3.94%) MA20=17.7(-7.63%) MA50=18.2(-10.16%) MA200=19.3(-15.28%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 11,
+     "day_20_60_250p": [
+      "16.1·11/11·+1.55%",
+      "16.1·11/11·+1.55%",
+      "14.111·15/12/25·+15.87%"
+     ],
+     "dinh_60_250p": [
+      "20.4·16/09·-19.85%",
+      "27.264·04/03·-40.03%"
+     ],
+     "vung_dang_test": "16.1–16.36 ★★★★ (5 lần chạm, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +0.74%)",
+     "ho_tro": [
+      "15.85 ★ (1 lần chạm, đáy cũ, cách +3.15%)"
+     ],
+     "khang_cu": [
+      "16.69–16.7 ★★ (2 lần chạm, đáy cũ, cách -2.04%)",
+      "17.05–17.55 ★★★★★ (6 lần chạm, đáy cũ, đỉnh cũ, cách -5.49%)"
+     ],
+     "rs_5p_20p": [
+      -4.94,
+      -9.07
+     ]
+    },
+    {
+     "ma": "PVT",
+     "gt_khop_ty": 76.5,
+     "pb": 1.1,
+     "pe": 7.0,
+     "nn_rong_ty": -5.89,
+     "diem_dong_gop": 0.01,
+     "dong": 21.1,
+     "pct": 0.96,
+     "kl_x_tb20": 0.63,
+     "pct_5p_20p_60p": [
+      2.68,
+      -10.78,
+      3.43
+     ],
+     "duong_ma": "MA10=20.76(+1.64%) MA20=21.92(-3.74%) MA50=22.8(-7.46%) MA200=20.74(+1.74%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "20.05·02/11·+5.24%",
+      "19.9·07/09·+6.03%",
+      "15.727·15/12/25·+34.16%"
+     ],
+     "dinh_60_250p": [
+      "26.35·08/10·-19.92%",
+      "29.728·09/03·-29.02%"
+     ],
+     "vung_dang_test": "20.5–21.09 ★★★★★ (8 lần chạm, MA200, đáy cũ, đỉnh cũ, cách +1.44%)",
+     "ho_tro": [
+      "19.86–20.3 ★★★★★ (10 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +5.08%)",
+      "19.5–19.55 ★★★ (4 lần chạm, đáy cũ, đỉnh cũ, cách +8.09%)"
+     ],
+     "khang_cu": [
+      "21.73 ★ (1 lần chạm, đỉnh cũ, cách -2.9%)",
+      "22.14–22.3 ★★★ (3 lần chạm, đáy cũ, đỉnh cũ, cách -5.04%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 24.6–24.7 (15/10)",
+      "gap xuống chưa lấp 22.4–22.7 (29/10)"
+     ],
+     "rs_5p_20p": [
+      2.13,
+      -12.48
+     ]
+    },
+    {
+     "ma": "PLX",
+     "gt_khop_ty": 32.9,
+     "pb": 1.53,
+     "pe": 11.1,
+     "nn_rong_ty": -1.64,
+     "diem_dong_gop": -0.02,
+     "dong": 33.5,
+     "pct": -0.3,
+     "kl_x_tb20": 0.39,
+     "pct_5p_20p_60p": [
+      0.45,
+      -4.42,
+      -11.73
+     ],
+     "duong_ma": "MA10=33.23(+0.81%) MA20=34.17(-1.96%) MA50=35.37(-5.29%) MA200=39.66(-15.53%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "32.3·03/11·+3.72%",
+      "32.3·03/11·+3.72%",
+      "30.796·21/07·+8.78%"
+     ],
+     "dinh_60_250p": [
+      "39.5·16/09·-15.19%",
+      "67.964·04/03·-50.71%"
+     ],
+     "vung_dang_test": "33.26–34.1 ★★★★ (5 lần chạm, đáy cũ, đỉnh cũ, cách -0.53%)",
+     "ho_tro": [
+      "32.15–32.97 ★★★★★ (5 lần chạm, đáy 20 phiên, đáy cũ, cách +2.89%)",
+      "30.8 ★★★ (2 lần chạm, đáy cũ, cách +8.77%)"
+     ],
+     "khang_cu": [
+      "34.37–35.33 ★★★★★ (12 lần chạm, MA50, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách -3.87%)",
+      "35.53–36.4 ★★★★★ (6 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -6.84%)"
+     ],
+     "rs_5p_20p": [
+      -0.1,
+      -6.12
+     ]
+    },
+    {
+     "ma": "OIL",
+     "pb": 1.14,
+     "pe": 10.8,
+     "dong": 12.5,
+     "pct": 0.81,
+     "kl_x_tb20": 0.24,
+     "pct_5p_20p_60p": [
+      -2.34,
+      -3.1,
+      -6.06
+     ],
+     "duong_ma": "MA10=12.66(-1.26%) MA20=12.85(-2.72%) MA50=13.34(-6.3%) MA200=14.49(-13.73%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 12,
+     "day_20_60_250p": [
+      "12.2·13/11·+2.46%",
+      "12.2·13/11·+2.46%",
+      "10.053·04/12/25·+24.34%"
+     ],
+     "dinh_60_250p": [
+      "15.5·16/09·-19.35%",
+      "25.724·09/03·-51.41%"
+     ],
+     "vung_dang_test": "12.5–12.81 ★★★★★ (14 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách -1.26%)",
+     "ho_tro": [
+      "12.12–12.32 ★★★★ (4 lần chạm, đáy 20 phiên, đáy cũ, cách +2.29%)",
+      "10.94–11.04 ★★★ (3 lần chạm, đáy cũ, đỉnh cũ, cách +13.74%)"
+     ],
+     "khang_cu": [
+      "12.91–13.2 ★★★★★ (4 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -4.29%)",
+      "13.3–13.62 ★★★★★ (13 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -7.13%)"
+     ],
+     "rs_5p_20p": [
+      -2.89,
+      -4.8
+     ]
+    }
+   ],
+   "Bán lẻ - tiêu dùng": [
+    {
+     "ma": "MWG",
+     "gt_khop_ty": 128.5,
+     "pb": 2.36,
+     "pe": 9.6,
+     "nn_rong_ty": -0.07,
+     "diem_dong_gop": 0.0,
+     "dong": 73.0,
+     "pct": 0.0,
+     "kl_x_tb20": 0.68,
+     "pct_5p_20p_60p": [
+      -0.95,
+      -1.22,
+      1.62
+     ],
+     "duong_ma": "MA10=73.39(-0.53%) MA20=74.3(-1.75%) MA50=73.18(-0.25%) MA200=76.83(-4.99%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 3,
+     "day_20_60_250p": [
+      "71.3·02/11·+2.38%",
+      "67.694·14/09·+7.84%",
+      "60.731·28/07·+20.2%"
+     ],
+     "dinh_60_250p": [
+      "77.3·08/10·-5.56%",
+      "91.729·03/02·-20.42%"
+     ],
+     "vung_dang_test": "72.44–74.6 ★★★★★ (12 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -0.71%)",
+     "ho_tro": [
+      "70.26–72.1 ★★★★★ (7 lần chạm, MA50, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +2.56%)",
+      "67.69 ★★ (1 lần chạm, đáy cũ, cách +7.84%)"
+     ],
+     "khang_cu": [
+      "74.72–76.1 ★★★★★ (6 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -3.2%)",
+      "77.2–79.1 ★★★★★ (8 lần chạm, MA200, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -6.59%)"
+     ],
+     "rs_5p_20p": [
+      -1.5,
+      -2.92
+     ]
+    },
+    {
+     "ma": "DGW",
+     "gt_khop_ty": 26.8,
+     "pb": 2.79,
+     "pe": 9.2,
+     "nn_rong_ty": 5.71,
+     "diem_dong_gop": 0.0,
+     "dong": 39.5,
+     "pct": 0.13,
+     "kl_x_tb20": 0.44,
+     "pct_5p_20p_60p": [
+      2.6,
+      -11.24,
+      -2.69
+     ],
+     "duong_ma": "MA10=39.08(+1.07%) MA20=41.85(-5.62%) MA50=43.59(-9.38%) MA200=41.9(-5.73%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "38.1·02/11·+3.67%",
+      "38.1·02/11·+3.67%",
+      "30.761·28/07·+28.41%"
+     ],
+     "dinh_60_250p": [
+      "48.9·06/10·-19.22%",
+      "55.29·05/02·-28.56%"
+     ],
+     "vung_dang_test": "38.96–39.91 ★★★★★ (8 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.18%)",
+     "ho_tro": [
+      "37.62–38.73 ★★★★★ (8 lần chạm, đáy 20 phiên, đáy cũ, cách +3.46%)",
+      "36.63–36.76 ★★★ (3 lần chạm, đáy cũ, cách +7.63%)"
+     ],
+     "khang_cu": [
+      "40.58–41.42 ★★★★★ (9 lần chạm, MA200, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -3.66%)",
+      "41.86 ★★ (1 lần chạm, MA200, đỉnh cũ, cách -5.64%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 40.85–40.95 (02/11)"
+     ],
+     "rs_5p_20p": [
+      2.05,
+      -12.94
+     ]
+    },
+    {
+     "ma": "MSN",
+     "gt_khop_ty": 139.2,
+     "pb": 2.5,
+     "pe": 11.5,
+     "nn_rong_ty": 56.08,
+     "diem_dong_gop": 0.0,
+     "dong": 71.2,
+     "pct": 0.0,
+     "kl_x_tb20": 0.43,
+     "pct_5p_20p_60p": [
+      -2.47,
+      -0.28,
+      6.59
+     ],
+     "duong_ma": "MA10=71.4(-0.28%) MA20=72.22(-1.41%) MA50=70.9(+0.42%) MA200=72.9(-2.33%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "68.1·02/11·+4.55%",
+      "65.3·14/09·+9.04%",
+      "61.7·23/07·+15.4%"
+     ],
+     "dinh_60_250p": [
+      "76.1·07/10·-6.44%",
+      "85.5·16/01·-16.73%"
+     ],
+     "vung_dang_test": "70.2–71.8 ★★★★★ (8 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.28%)",
+     "ho_tro": [
+      "68.1–69.4 ★★★★★ (5 lần chạm, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +3.56%)",
+      "65.3–66.7 ★★★★★ (5 lần chạm, đáy cũ, cách +7.88%)"
+     ],
+     "khang_cu": [
+      "73.0–74.4 ★★★★★ (8 lần chạm, MA200, đáy cũ, đỉnh cũ, cách -3.39%)",
+      "75.3–77.5 ★★★★★ (13 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -6.81%)"
+     ],
+     "rs_5p_20p": [
+      -3.02,
+      -1.98
+     ]
+    },
+    {
+     "ma": "VNM",
+     "gt_khop_ty": 128.8,
+     "pb": 3.29,
+     "pe": 9.9,
+     "nn_rong_ty": -15.74,
+     "diem_dong_gop": -0.17,
+     "dong": 53.6,
+     "pct": -1.11,
+     "kl_x_tb20": 1.07,
+     "pct_5p_20p_60p": [
+      -3.08,
+      -3.08,
+      -9.79
+     ],
+     "duong_ma": "MA10=54.48(-1.62%) MA20=54.85(-2.28%) MA50=56.03(-4.34%) MA200=57.14(-6.2%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 3,
+     "day_20_60_250p": [
+      "53.198·02/11·+0.76%",
+      "53.198·02/11·+0.76%",
+      "52.241·06/07·+2.6%"
+     ],
+     "dinh_60_250p": [
+      "61.618·24/08·-13.01%",
+      "69.948·20/01·-23.37%"
+     ],
+     "vung_dang_test": "52.24–53.77 ★★★★★ (6 lần chạm, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, cách +1.11%)",
+     "khang_cu": [
+      "53.83–55.4 ★★★★★ (14 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -1.87%)",
+      "55.59–56.7 ★★★★★ (17 lần chạm, MA200, MA50, chân nến tăng mạnh, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.52%)"
+     ],
+     "rs_5p_20p": [
+      -3.63,
+      -4.78
+     ]
+    },
+    {
+     "ma": "FRT",
+     "gt_khop_ty": 18.3,
+     "pb": 5.04,
+     "pe": 19.5,
+     "nn_rong_ty": 3.31,
+     "diem_dong_gop": -0.02,
+     "dong": 147.0,
+     "pct": -0.54,
+     "kl_x_tb20": 0.29,
+     "pct_5p_20p_60p": [
+      3.52,
+      4.26,
+      1.31
+     ],
+     "duong_ma": "MA10=143.76(+2.25%) MA20=146.32(+0.46%) MA50=142.67(+3.03%) MA200=137.74(+6.72%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "138.0·03/11·+6.52%",
+      "127.5·14/09·+15.29%",
+      "100.2·23/07·+46.71%"
+     ],
+     "dinh_60_250p": [
+      "154.8·21/10·-5.04%",
+      "172.384·02/02·-14.73%"
+     ],
+     "ho_tro": [
+      "144.56 ★★★ (0 lần chạm, MA50, vùng khối lượng lớn, cách +1.69%)",
+      "139.72–143.1 ★★★★★ (8 lần chạm, MA200, MA50, đáy cũ, đỉnh cũ, cách +3.95%)"
+     ],
+     "khang_cu": [
+      "147.53–151.5 ★★★★★ (7 lần chạm, đỉnh cũ, cách -1.68%)",
+      "152.0–154.8 ★★★★★ (5 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.17%)"
+     ],
+     "rs_5p_20p": [
+      2.97,
+      2.56
+     ]
+    },
+    {
+     "ma": "PNJ",
+     "gt_khop_ty": 80.0,
+     "pb": 0.58,
+     "pe": 4.5,
+     "nn_rong_ty": -3.91,
+     "diem_dong_gop": 0.0,
+     "dong": 14.95,
+     "pct": 0.0,
+     "kl_x_tb20": 0.54,
+     "pct_5p_20p_60p": [
+      -0.66,
+      -20.48,
+      -57.35
+     ],
+     "duong_ma": "MA10=14.87(+0.54%) MA20=16.27(-8.11%) MA50=23.97(-37.63%) MA200=52.83(-71.7%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "13.3·10/11·+12.41%",
+      "13.3·10/11·+12.41%",
+      "13.3·10/11·+12.41%"
+     ],
+     "dinh_60_250p": [
+      "45.55·25/08·-67.18%",
+      "84.671·30/01·-82.34%"
+     ],
+     "khang_cu": [
+      "15.37 ★★★ (0 lần chạm, vùng khối lượng lớn, cách -2.73%)",
+      "17.25 ★★ (1 lần chạm, đáy cũ, cách -13.33%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 24.75–26.6 (01/10)",
+      "gap xuống chưa lấp 18.5–18.6 (23/10)"
+     ],
+     "rs_5p_20p": [
+      -1.21,
+      -22.18
+     ]
+    },
+    {
+     "ma": "SAB",
+     "gt_khop_ty": 12.9,
+     "pb": 2.65,
+     "pe": 11.8,
+     "nn_rong_ty": 2.01,
+     "diem_dong_gop": -0.03,
+     "dong": 42.75,
+     "pct": -0.35,
+     "kl_x_tb20": 0.71,
+     "pct_5p_20p_60p": [
+      0.35,
+      -0.58,
+      -7.67
+     ],
+     "duong_ma": "MA10=42.55(+0.47%) MA20=42.72(+0.07%) MA50=43.29(-1.25%) MA200=43.98(-2.8%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "41.7·02/11·+2.52%",
+      "41.7·02/11·+2.52%",
+      "39.342·30/03·+8.66%"
+     ],
+     "dinh_60_250p": [
+      "47.2·20/08·-9.43%",
+      "53.423·15/01·-19.98%"
+     ],
+     "vung_dang_test": "42.31–43.5 ★★★★★ (14 lần chạm, MA200, MA50, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -0.35%)",
+     "ho_tro": [
+      "41.07–42.29 ★★★★★ (9 lần chạm, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +2.57%)",
+      "39.34–39.72 ★★★ (3 lần chạm, đáy cũ, cách +8.15%)"
+     ],
+     "khang_cu": [
+      "43.6–44.81 ★★★★★ (12 lần chạm, MA200, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -3.3%)",
+      "45.05–46.22 ★★★★★ (11 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -6.31%)"
+     ],
+     "rs_5p_20p": [
+      -0.2,
+      -2.28
+     ]
+    }
+   ],
+   "Vận tải - cảng": [
+    {
+     "ma": "GMD",
+     "gt_khop_ty": 283.3,
+     "pb": 2.46,
+     "pe": 12.9,
+     "nn_rong_ty": -56.36,
+     "diem_dong_gop": 0.11,
+     "dong": 55.0,
+     "pct": 2.42,
+     "kl_x_tb20": 2.4,
+     "pct_5p_20p_60p": [
+      4.17,
+      1.85,
+      3.77
+     ],
+     "duong_ma": "MA10=52.6(+4.56%) MA20=53.61(+2.59%) MA50=52.57(+4.62%) MA200=50.46(+9.0%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "49.05·03/11·+12.13%",
+      "49.002·14/09·+12.24%",
+      "36.865·15/12/25·+49.19%"
+     ],
+     "dinh_60_250p": [
+      "57.9·22/10·-5.01%",
+      "57.987·02/03·-5.15%"
+     ],
+     "ho_tro": [
+      "53.74–54.67 ★★★★ (4 lần chạm, chân nến tăng mạnh, đỉnh cũ, cách +1.48%)",
+      "52.14–53.45 ★★★★★ (9 lần chạm, MA50, chân nến tăng mạnh, đỉnh cũ, cách +4.19%)"
+     ],
+     "khang_cu": [
+      "56.0 ★ (1 lần chạm, đỉnh cũ, cách -1.79%)",
+      "57.9–57.99 ★★★ (2 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -5.07%)"
+     ],
+     "rs_5p_20p": [
+      3.62,
+      0.15
+     ]
+    },
+    {
+     "ma": "HAH",
+     "gt_khop_ty": 7.1,
+     "pb": 1.68,
+     "pe": 7.0,
+     "nn_rong_ty": 1.1,
+     "diem_dong_gop": 0.0,
+     "dong": 48.1,
+     "pct": 0.1,
+     "kl_x_tb20": 0.33,
+     "pct_5p_20p_60p": [
+      0.42,
+      -1.64,
+      3.0
+     ],
+     "duong_ma": "MA10=48.02(+0.17%) MA20=49.14(-2.12%) MA50=49.08(-2.0%) MA200=51.21(-6.07%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "44.9·03/11·+7.13%",
+      "42.9·14/09·+12.12%",
+      "42.9·14/09·+12.12%"
+     ],
+     "dinh_60_250p": [
+      "53.5·08/10·-10.09%",
+      "68.875·03/03·-30.16%"
+     ],
+     "vung_dang_test": "47.25–48.13 ★★★★★ (6 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.86%)",
+     "ho_tro": [
+      "44.9–46.0 ★★★★ (5 lần chạm, đáy 20 phiên, đáy cũ, cách +5.83%)",
+      "42.9–43.05 ★★★ (2 lần chạm, đáy cũ, cách +11.94%)"
+     ],
+     "khang_cu": [
+      "48.8–49.76 ★★★★★ (4 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -2.39%)",
+      "50.43–51.87 ★★★★★ (7 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -5.96%)"
+     ],
+     "rs_5p_20p": [
+      -0.13,
+      -3.34
+     ]
+    },
+    {
+     "ma": "VSC",
+     "gt_khop_ty": 101.1,
+     "pb": 0.91,
+     "pe": 19.9,
+     "nn_rong_ty": -3.38,
+     "diem_dong_gop": -0.01,
+     "dong": 13.4,
+     "pct": -1.11,
+     "kl_x_tb20": 0.57,
+     "pct_5p_20p_60p": [
+      0.37,
+      3.08,
+      -7.9
+     ],
+     "duong_ma": "MA10=13.4(+0.0%) MA20=13.74(-2.47%) MA50=13.4(+0.0%) MA200=18.41(-27.21%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "12.7·02/11·+5.51%",
+      "12.25·14/09·+9.39%",
+      "12.25·14/09·+9.39%"
+     ],
+     "dinh_60_250p": [
+      "15.8·24/08·-15.19%",
+      "27.9·03/03·-51.97%"
+     ],
+     "ho_tro": [
+      "12.95–13.1 ★★★ (3 lần chạm, chân nến tăng mạnh, đáy cũ, cách +2.92%)",
+      "12.65–12.7 ★★★★ (3 lần chạm, đáy 20 phiên, đáy cũ, cách +5.68%)"
+     ],
+     "khang_cu": [
+      "13.45–13.8 ★★★★★ (2 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đỉnh cũ, cách -1.62%)",
+      "13.9 ★★ (1 lần chạm, đỉnh cũ, cách -3.6%)"
+     ],
+     "rs_5p_20p": [
+      -0.18,
+      1.38
+     ]
+    },
+    {
+     "ma": "VOS",
+     "gt_khop_ty": 3.0,
+     "pb": 0.76,
+     "pe": 4.4,
+     "nn_rong_ty": 0.44,
+     "diem_dong_gop": 0.0,
+     "dong": 10.8,
+     "pct": 1.41,
+     "kl_x_tb20": 0.34,
+     "pct_5p_20p_60p": [
+      0.93,
+      -5.26,
+      4.78
+     ],
+     "duong_ma": "MA10=10.72(+0.75%) MA20=11.19(-3.49%) MA50=11.29(-4.34%) MA200=11.6(-6.9%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "10.15·02/11·+6.4%",
+      "10.075·21/08·+7.2%",
+      "9.286·28/07·+16.3%"
+     ],
+     "dinh_60_250p": [
+      "12.9·08/10·-16.28%",
+      "17.411·04/03·-37.97%"
+     ],
+     "vung_dang_test": "10.63–10.87 ★★★★★ (5 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách +0.47%)",
+     "ho_tro": [
+      "10.42 ★★ (0 lần chạm, vùng khối lượng lớn, cách +3.65%)",
+      "10.03–10.15 ★★★★ (4 lần chạm, đáy 20 phiên, đáy cũ, cách +7.04%)"
+     ],
+     "khang_cu": [
+      "11.0–11.33 ★★★★★ (14 lần chạm, MA50, đáy cũ, đỉnh cũ, cách -3.31%)",
+      "11.38–11.7 ★★★★★ (7 lần chạm, MA200, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -6.41%)"
+     ],
+     "rs_5p_20p": [
+      0.38,
+      -6.96
+     ]
+    },
+    {
+     "ma": "VTP",
+     "gt_khop_ty": 7.8,
+     "pb": 3.87,
+     "pe": 25.0,
+     "nn_rong_ty": -0.48,
+     "diem_dong_gop": 0.0,
+     "dong": 45.9,
+     "pct": 0.11,
+     "kl_x_tb20": 0.49,
+     "pct_5p_20p_60p": [
+      -0.22,
+      -1.71,
+      -18.04
+     ],
+     "duong_ma": "MA10=46.06(-0.35%) MA20=46.55(-1.4%) MA50=48.46(-5.28%) MA200=55.23(-16.89%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "44.55·02/11·+3.03%",
+      "44.55·02/11·+3.03%",
+      "43.4·28/07·+5.76%"
+     ],
+     "dinh_60_250p": [
+      "58.1·20/08·-21.0%",
+      "82.425·15/01·-44.31%"
+     ],
+     "ho_tro": [
+      "44.55–45.3 ★★★★ (3 lần chạm, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, cách +2.18%)"
+     ],
+     "khang_cu": [
+      "48.1–49.25 ★★★★★ (6 lần chạm, MA50, chân nến tăng mạnh, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -5.69%)",
+      "51.77–52.34 ★★★ (1 lần chạm, vùng khối lượng lớn, đáy cũ, cách -11.83%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 46.65–47.15 (06/11)"
+     ],
+     "rs_5p_20p": [
+      -0.77,
+      -3.41
+     ]
+    }
+   ],
+   "Phân bón - hóa chất": [
+    {
+     "ma": "DPM",
+     "gt_khop_ty": 20.7,
+     "pb": 1.17,
+     "pe": 8.4,
+     "nn_rong_ty": 1.72,
+     "diem_dong_gop": 0.0,
+     "dong": 19.55,
+     "pct": 0.0,
+     "kl_x_tb20": 0.56,
+     "pct_5p_20p_60p": [
+      -0.51,
+      -7.78,
+      -9.91
+     ],
+     "duong_ma": "MA10=19.5(+0.26%) MA20=20.43(-4.31%) MA50=21.55(-9.28%) MA200=23.5(-16.81%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "19.05·02/11·+2.62%",
+      "19.05·02/11·+2.62%",
+      "19.05·02/11·+2.62%"
+     ],
+     "dinh_60_250p": [
+      "23.75·16/09·-17.68%",
+      "33.52·13/03·-41.68%"
+     ],
+     "ho_tro": [
+      "19.05 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +2.62%)"
+     ],
+     "khang_cu": [
+      "20.0–20.6 ★★★★ (5 lần chạm, đáy cũ, đỉnh cũ, cách -3.69%)",
+      "20.74–21.3 ★★★★★ (6 lần chạm, MA50, đáy cũ, đỉnh cũ, cách -6.99%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 20.75–20.85 (30/10)",
+      "gap xuống chưa lấp 20.3–20.4 (02/11)"
+     ],
+     "rs_5p_20p": [
+      -1.06,
+      -9.48
+     ]
+    },
+    {
+     "ma": "DCM",
+     "gt_khop_ty": 42.5,
+     "pb": 1.37,
+     "pe": 6.0,
+     "nn_rong_ty": 7.23,
+     "diem_dong_gop": -0.03,
+     "dong": 30.2,
+     "pct": -1.47,
+     "kl_x_tb20": 0.7,
+     "pct_5p_20p_60p": [
+      -5.92,
+      -10.91,
+      -1.63
+     ],
+     "duong_ma": "MA10=31.42(-3.88%) MA20=32.99(-8.46%) MA50=33.33(-9.39%) MA200=36.15(-16.46%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 12,
+     "day_20_60_250p": [
+      "29.95·12/11·+0.83%",
+      "29.95·12/11·+0.83%",
+      "28.5·23/07·+5.96%"
+     ],
+     "dinh_60_250p": [
+      "35.9·23/10·-15.88%",
+      "50.012·09/03·-39.61%"
+     ],
+     "vung_dang_test": "29.5–30.25 ★★★★ (4 lần chạm, đáy 20 phiên, đáy cũ, cách +1.1%)",
+     "khang_cu": [
+      "30.55–31.39 ★★★★★ (5 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -2.49%)",
+      "31.6–32.4 ★★★★★ (12 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -5.63%)"
+     ],
+     "rs_5p_20p": [
+      -6.47,
+      -12.61
+     ]
+    },
+    {
+     "ma": "DGC",
+     "gt_khop_ty": 7.7,
+     "pb": 0.95,
+     "pe": 6.7,
+     "nn_rong_ty": 0.07,
+     "diem_dong_gop": -0.01,
+     "dong": 32.7,
+     "pct": -0.46,
+     "kl_x_tb20": 0.68,
+     "pct_5p_20p_60p": [
+      -0.91,
+      -0.3,
+      -5.62
+     ],
+     "duong_ma": "MA10=32.93(-0.7%) MA20=33.11(-1.24%) MA50=34.51(-5.24%) MA200=41.57(-21.34%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 5,
+     "day_20_60_250p": [
+      "32.1·26/10·+1.87%",
+      "32.1·26/10·+1.87%",
+      "29.716·28/07·+10.04%"
+     ],
+     "dinh_60_250p": [
+      "39.746·07/09·-17.73%",
+      "81.799·14/11/25·-60.02%"
+     ],
+     "ho_tro": [
+      "32.1–32.5 ★★★★★ (4 lần chạm, đáy 20 phiên, đáy cũ, cách +1.24%)"
+     ],
+     "khang_cu": [
+      "33.07 ★★ (0 lần chạm, vùng khối lượng lớn, cách -1.12%)",
+      "33.74–34.4 ★★★★★ (5 lần chạm, MA50, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -4.02%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 35.9–36.0 (01/10)",
+      "gap xuống chưa lấp 33.05–33.4 (06/11)"
+     ],
+     "rs_5p_20p": [
+      -1.46,
+      -2.0
+     ]
+    },
+    {
+     "ma": "BFC",
+     "gt_khop_ty": 2.1,
+     "pb": 2.41,
+     "pe": 12.6,
+     "nn_rong_ty": -0.58,
+     "diem_dong_gop": -0.01,
+     "dong": 56.3,
+     "pct": -1.23,
+     "kl_x_tb20": 0.44,
+     "pct_5p_20p_60p": [
+      -3.1,
+      -4.58,
+      18.03
+     ],
+     "duong_ma": "MA10=57.11(-1.42%) MA20=57.2(-1.57%) MA50=54.46(+3.38%) MA200=53.86(+4.53%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "53.2·02/11·+5.83%",
+      "45.45·15/09·+23.87%",
+      "39.232·20/11/25·+43.51%"
+     ],
+     "dinh_60_250p": [
+      "64.2·14/10·-12.31%",
+      "72.766·04/03·-22.63%"
+     ],
+     "vung_dang_test": "54.83–56.33 ★★★★★ (5 lần chạm, MA50, đáy cũ, đỉnh cũ, cách +1.3%)",
+     "ho_tro": [
+      "53.2–54.55 ★★★★★ (6 lần chạm, MA200, MA50, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +4.49%)",
+      "51.75–52.23 ★★★★ (3 lần chạm, vùng khối lượng lớn, đáy cũ, cách +8.29%)"
+     ],
+     "khang_cu": [
+      "57.17–58.0 ★★ (2 lần chạm, chân nến tăng mạnh, đáy cũ, cách -2.22%)",
+      "64.2–64.83 ★★★ (2 lần chạm, đỉnh cũ, cách -12.73%)"
+     ],
+     "rs_5p_20p": [
+      -3.65,
+      -6.28
+     ]
+    },
+    {
+     "ma": "CSV",
+     "gt_khop_ty": 9.2,
+     "pb": 1.38,
+     "pe": 8.5,
+     "nn_rong_ty": -0.38,
+     "diem_dong_gop": -0.01,
+     "dong": 22.35,
+     "pct": -1.76,
+     "kl_x_tb20": 0.66,
+     "pct_5p_20p_60p": [
+      -1.11,
+      -2.83,
+      4.2
+     ],
+     "duong_ma": "MA10=22.51(-0.71%) MA20=23.03(-2.95%) MA50=21.83(+2.38%) MA200=24.65(-9.33%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "21.25·02/11·+5.18%",
+      "19.6·02/10·+14.03%",
+      "19.25·28/07·+16.1%"
+     ],
+     "dinh_60_250p": [
+      "24.75·23/10·-9.7%",
+      "34.5·03/03·-35.22%"
+     ],
+     "vung_dang_test": "22.0–22.6 ★★★★★ (6 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.22%)",
+     "ho_tro": [
+      "21.25–21.75 ★★★★★ (6 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +3.95%)",
+      "20.5–20.7 ★★★ (2 lần chạm, đáy cũ, đỉnh cũ, cách +8.5%)"
+     ],
+     "khang_cu": [
+      "22.85–23.35 ★★★★ (2 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -3.25%)",
+      "23.81 ★★ (0 lần chạm, vùng khối lượng lớn, cách -6.13%)"
+     ],
+     "rs_5p_20p": [
+      -1.66,
+      -4.53
+     ]
+    }
+   ],
+   "Thủy sản - dệt may": [
+    {
+     "ma": "VHC",
+     "gt_khop_ty": 20.6,
+     "pb": 1.09,
+     "pe": 8.5,
+     "nn_rong_ty": -3.83,
+     "diem_dong_gop": 0.03,
+     "dong": 51.2,
+     "pct": 2.4,
+     "kl_x_tb20": 1.44,
+     "pct_5p_20p_60p": [
+      4.38,
+      1.19,
+      -4.12
+     ],
+     "duong_ma": "MA10=49.27(+3.92%) MA20=50.39(+1.61%) MA50=50.51(+1.37%) MA200=56.42(-9.25%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "47.5·02/11·+7.79%",
+      "47.5·02/11·+7.79%",
+      "47.5·02/11·+7.79%"
+     ],
+     "dinh_60_250p": [
+      "53.7·09/10·-4.66%",
+      "69.9·03/02·-26.75%"
+     ],
+     "vung_dang_test": "50.9–52.4 ★★★★★ (8 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -0.87%)",
+     "ho_tro": [
+      "49.37–50.39 ★★★★★ (3 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, cách +2.65%)",
+      "47.5–48.0 ★★★★★ (3 lần chạm, đáy 20 phiên, đáy cũ, cách +7.23%)"
+     ],
+     "khang_cu": [
+      "52.6–53.7 ★★★★★ (7 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -3.67%)",
+      "54.8–56.2 ★★★★★ (9 lần chạm, MA200, đáy cũ, đỉnh cũ, cách -7.75%)"
+     ],
+     "rs_5p_20p": [
+      3.83,
+      -0.51
+     ]
+    },
+    {
+     "ma": "ANV",
+     "gt_khop_ty": 14.8,
+     "pb": 1.12,
+     "pe": 5.8,
+     "nn_rong_ty": -0.93,
+     "diem_dong_gop": -0.01,
+     "dong": 16.8,
+     "pct": -1.75,
+     "kl_x_tb20": 0.68,
+     "pct_5p_20p_60p": [
+      -3.17,
+      -2.68,
+      5.41
+     ],
+     "duong_ma": "MA10=17.23(-2.5%) MA20=17.35(-3.17%) MA50=16.42(+2.31%) MA200=19.79(-15.11%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "15.8·02/11·+6.33%",
+      "14.283·29/09·+17.62%",
+      "14.283·29/09·+17.62%"
+     ],
+     "dinh_60_250p": [
+      "18.634·09/10·-9.84%",
+      "29.559·19/11/25·-43.16%"
+     ],
+     "vung_dang_test": "16.55–16.84 ★★★★★ (6 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +0.6%)",
+     "ho_tro": [
+      "16.22 ★★ (1 lần chạm, MA50, đáy cũ, cách +3.58%)",
+      "15.8 ★★★ (2 lần chạm, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +6.33%)"
+     ],
+     "khang_cu": [
+      "17.07–17.44 ★★★★ (2 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -2.67%)",
+      "18.54–18.63 ★★★★ (2 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -9.63%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 15.087–15.134 (02/10)"
+     ],
+     "rs_5p_20p": [
+      -3.72,
+      -4.38
+     ]
+    },
+    {
+     "ma": "IDI",
+     "gt_khop_ty": 1.1,
+     "pb": 0.38,
+     "pe": 8.8,
+     "nn_rong_ty": 0.0,
+     "diem_dong_gop": -0.0,
+     "dong": 4.84,
+     "pct": -1.63,
+     "kl_x_tb20": 0.6,
+     "pct_5p_20p_60p": [
+      -2.42,
+      -6.38,
+      -0.41
+     ],
+     "duong_ma": "MA10=4.92(-1.63%) MA20=5.11(-5.28%) MA50=4.9(-1.22%) MA200=5.74(-15.68%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 13,
+     "day_20_60_250p": [
+      "4.81·02/11·+0.62%",
+      "4.39·06/10·+10.25%",
+      "4.39·06/10·+10.25%"
+     ],
+     "dinh_60_250p": [
+      "5.6·20/10·-13.57%",
+      "7.84·19/11/25·-38.27%"
+     ],
+     "ho_tro": [
+      "4.76–4.83 ★★★★★ (6 lần chạm, MA50, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +1.04%)",
+      "4.6–4.7 ★★★★ (3 lần chạm, đáy cũ, đỉnh cũ, cách +4.09%)"
+     ],
+     "khang_cu": [
+      "4.93–5.0 ★★★★ (1 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, cách -2.42%)",
+      "5.1–5.24 ★★★★★ (4 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách -6.38%)"
+     ],
+     "rs_5p_20p": [
+      -2.97,
+      -8.08
+     ]
+    },
+    {
+     "ma": "TNG",
+     "gt_khop_ty": 14.5,
+     "pb": 1.08,
+     "pe": 4.6,
+     "nn_rong_ty": -0.16,
+     "dong": 16.9,
+     "pct": -1.17,
+     "kl_x_tb20": 0.78,
+     "pct_5p_20p_60p": [
+      -4.46,
+      -2.31,
+      3.5
+     ],
+     "duong_ma": "MA10=17.43(-3.04%) MA20=17.93(-5.74%) MA50=17.08(-1.05%) MA200=18.26(-7.45%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 11,
+     "day_20_60_250p": [
+      "16.522·02/11·+2.29%",
+      "15.55·26/08·+8.68%",
+      "13.86·23/07·+21.93%"
+     ],
+     "dinh_60_250p": [
+      "19.438·29/10·-13.06%",
+      "25.096·01/04·-32.66%"
+     ],
+     "vung_dang_test": "16.52–17.01 ★★★★★ (9 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +0.78%)",
+     "ho_tro": [
+      "16.04–16.4 ★★★★★ (9 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +4.19%)",
+      "15.48–15.7 ★★★★★ (7 lần chạm, đáy cũ, cách +8.4%)"
+     ],
+     "khang_cu": [
+      "17.07–17.56 ★★★★★ (6 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -2.42%)",
+      "17.71–18.17 ★★★★★ (4 lần chạm, MA200, vùng khối lượng lớn, đỉnh cũ, cách -5.8%)"
+     ],
+     "rs_5p_20p": [
+      -5.01,
+      -4.01
+     ]
+    },
+    {
+     "ma": "MSH",
+     "gt_khop_ty": 3.0,
+     "pb": 1.75,
+     "pe": 6.1,
+     "nn_rong_ty": 0.07,
+     "diem_dong_gop": 0.01,
+     "dong": 34.8,
+     "pct": 2.35,
+     "kl_x_tb20": 0.49,
+     "pct_5p_20p_60p": [
+      -1.97,
+      10.65,
+      16.0
+     ],
+     "duong_ma": "MA10=34.87(-0.2%) MA20=34.54(+0.75%) MA50=32.09(+8.44%) MA200=33.64(+3.45%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 5,
+     "day_20_60_250p": [
+      "31.45·19/10·+10.65%",
+      "29.55·28/09·+17.77%",
+      "28.4·17/08·+22.54%"
+     ],
+     "dinh_60_250p": [
+      "36.9·28/10·-5.69%",
+      "40.156·05/02·-13.34%"
+     ],
+     "vung_dang_test": "34.4–35.39 ★★★★★ (7 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -0.29%)",
+     "ho_tro": [
+      "33.25–34.0 ★★★★★ (4 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +3.48%)",
+      "32.0–32.91 ★★★★★ (10 lần chạm, MA50, đáy cũ, đỉnh cũ, cách +7.21%)"
+     ],
+     "khang_cu": [
+      "35.49–36.17 ★★★★★ (11 lần chạm, đáy cũ, đỉnh cũ, cách -2.87%)",
+      "36.85–37.14 ★★★★ (4 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -5.95%)"
+     ],
+     "rs_5p_20p": [
+      -2.52,
+      8.95
+     ]
+    },
+    {
+     "ma": "VGT",
+     "pb": 0.7,
+     "pe": 4.9,
+     "dong": 11.3,
+     "pct": -0.88,
+     "kl_x_tb20": 0.32,
+     "pct_5p_20p_60p": [
+      0.0,
+      -0.88,
+      -2.59
+     ],
+     "duong_ma": "MA10=11.29(+0.09%) MA20=11.54(-2.08%) MA50=11.38(-0.7%) MA200=11.7(-3.42%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "10.7·02/11·+5.61%",
+      "10.5·15/09·+7.62%",
+      "10.138·28/07·+11.46%"
+     ],
+     "dinh_60_250p": [
+      "12.5·08/10·-9.6%",
+      "16.182·04/03·-30.17%"
+     ],
+     "vung_dang_test": "11.26–11.54 ★★★★★ (24 lần chạm, MA200, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -0.88%)",
+     "ho_tro": [
+      "10.89–11.21 ★★★★★ (16 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +2.26%)",
+      "10.5–10.8 ★★★★★ (9 lần chạm, đáy 20 phiên, đáy cũ, cách +6.1%)"
+     ],
+     "khang_cu": [
+      "11.6–11.89 ★★★★★ (16 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -3.83%)",
+      "12.01–12.28 ★★★★★ (11 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -6.92%)"
+     ],
+     "rs_5p_20p": [
+      -0.55,
+      -2.58
+     ]
+    }
+   ],
+   "Điện - năng lượng": [
+    {
+     "ma": "NT2",
+     "gt_khop_ty": 28.4,
+     "pb": 1.32,
+     "pe": 4.6,
+     "nn_rong_ty": 0.86,
+     "diem_dong_gop": 0.0,
+     "dong": 23.6,
+     "pct": 0.43,
+     "kl_x_tb20": 0.99,
+     "pct_5p_20p_60p": [
+      6.31,
+      5.68,
+      15.61
+     ],
+     "duong_ma": "MA10=22.7(+3.96%) MA20=22.85(+3.28%) MA50=21.53(+9.61%) MA200=22.64(+4.24%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "21.65·03/11·+9.01%",
+      "19.36·14/09·+21.9%",
+      "19.36·14/09·+21.9%"
+     ],
+     "dinh_60_250p": [
+      "24.05·13/11·-1.87%",
+      "28.225·02/03·-16.39%"
+     ],
+     "vung_dang_test": "23.48–24.15 ★★★★★ (10 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -0.92%)",
+     "ho_tro": [
+      "22.75–23.39 ★★★★★ (7 lần chạm, MA200, đáy cũ, đỉnh cũ, cách +2.3%)",
+      "22.0–22.62 ★★★★★ (13 lần chạm, MA200, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +5.78%)"
+     ],
+     "khang_cu": [
+      "24.3 ★ (1 lần chạm, đáy cũ, cách -2.88%)",
+      "25.68–26.26 ★★★★★ (8 lần chạm, đáy cũ, đỉnh cũ, cách -9.13%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 20.27–20.366 (30/09)"
+     ],
+     "rs_5p_20p": [
+      5.76,
+      3.98
+     ]
+    },
+    {
+     "ma": "POW",
+     "gt_khop_ty": 238.8,
+     "pb": 0.9,
+     "pe": 6.5,
+     "nn_rong_ty": 86.41,
+     "diem_dong_gop": 0.19,
+     "dong": 13.05,
+     "pct": 3.57,
+     "kl_x_tb20": 3.54,
+     "pct_5p_20p_60p": [
+      5.67,
+      6.97,
+      -2.25
+     ],
+     "duong_ma": "MA10=12.47(+4.65%) MA20=12.47(+4.65%) MA50=12.55(+3.98%) MA200=13.4(-2.61%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "11.9·02/11·+9.66%",
+      "11.9·02/11·+9.66%",
+      "11.5·12/12/25·+13.48%"
+     ],
+     "dinh_60_250p": [
+      "13.7·24/08·-4.74%",
+      "16.85·04/03·-22.55%"
+     ],
+     "vung_dang_test": "12.7–13.06 ★★★★★ (10 lần chạm, MA50, đáy cũ, đỉnh cũ, cách +1.32%)",
+     "ho_tro": [
+      "12.3–12.65 ★★★★★ (11 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +4.57%)",
+      "11.9–12.25 ★★★★★ (9 lần chạm, đáy 20 phiên, đáy cũ, cách +8.12%)"
+     ],
+     "khang_cu": [
+      "13.1–13.48 ★★★★★ (10 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -1.81%)",
+      "13.55–13.9 ★★★★★ (8 lần chạm, MA200, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -4.95%)"
+     ],
+     "rs_5p_20p": [
+      5.12,
+      5.27
+     ]
+    },
+    {
+     "ma": "PC1",
+     "gt_khop_ty": 10.1,
+     "pb": 1.14,
+     "pe": 7.1,
+     "nn_rong_ty": -0.52,
+     "diem_dong_gop": -0.02,
+     "dong": 16.5,
+     "pct": -1.49,
+     "kl_x_tb20": 0.82,
+     "pct_5p_20p_60p": [
+      0.3,
+      2.01,
+      -6.99
+     ],
+     "duong_ma": "MA10=16.42(+0.49%) MA20=16.5(+0.0%) MA50=16.97(-2.77%) MA200=19.16(-13.88%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "15.609·02/11·+5.71%",
+      "15.609·02/11·+5.71%",
+      "14.479·18/05·+13.96%"
+     ],
+     "dinh_60_250p": [
+      "18.653·23/09·-11.54%",
+      "28.001·02/03·-41.07%"
+     ],
+     "ho_tro": [
+      "15.61–15.83 ★★★★★ (5 lần chạm, đáy 20 phiên, đáy cũ, cách +4.96%)"
+     ],
+     "khang_cu": [
+      "16.7–17.18 ★★★★★ (5 lần chạm, MA50, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -2.6%)",
+      "17.3–17.78 ★★★★★ (6 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -5.93%)"
+     ],
+     "rs_5p_20p": [
+      -0.25,
+      0.31
+     ]
+    },
+    {
+     "ma": "HDG",
+     "gt_khop_ty": 44.1,
+     "pb": 0.93,
+     "pe": 8.2,
+     "nn_rong_ty": 0.89,
+     "diem_dong_gop": 0.01,
+     "dong": 16.4,
+     "pct": 0.61,
+     "kl_x_tb20": 2.1,
+     "pct_5p_20p_60p": [
+      1.86,
+      9.33,
+      2.18
+     ],
+     "duong_ma": "MA10=15.81(+3.73%) MA20=15.51(+5.74%) MA50=15.5(+5.81%) MA200=20.16(-18.65%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "14.35·02/11·+14.29%",
+      "14.15·09/10·+15.9%",
+      "14.15·09/10·+15.9%"
+     ],
+     "dinh_60_250p": [
+      "17.7·04/09·-7.34%",
+      "30.174·18/11/25·-45.65%"
+     ],
+     "vung_dang_test": "16.41–16.5 ★★★ (1 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách -0.3%)",
+     "ho_tro": [
+      "15.43–15.7 ★★★★★ (3 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +5.4%)",
+      "14.9–15.2 ★★★ (3 lần chạm, chân nến tăng mạnh, đáy cũ, cách +8.97%)"
+     ],
+     "khang_cu": [
+      "16.75–16.8 ★★ (2 lần chạm, chân nến tăng mạnh, đỉnh cũ, cách -2.21%)",
+      "17.15–17.2 ★★ (2 lần chạm, đỉnh 20 phiên, đỉnh cũ, cách -4.48%)"
+     ],
+     "rs_5p_20p": [
+      1.31,
+      7.63
+     ]
+    },
+    {
+     "ma": "REE",
+     "gt_khop_ty": 129.5,
+     "pb": 1.36,
+     "pe": 11.2,
+     "nn_rong_ty": -0.2,
+     "diem_dong_gop": 0.05,
+     "dong": 49.9,
+     "pct": 1.22,
+     "kl_x_tb20": 5.77,
+     "pct_5p_20p_60p": [
+      5.94,
+      11.01,
+      10.03
+     ],
+     "duong_ma": "MA10=47.08(+5.99%) MA20=46.42(+7.5%) MA50=46.16(+8.1%) MA200=50.23(-0.66%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "44.5·02/11·+12.13%",
+      "44.4·09/10·+12.39%",
+      "42.5·23/07·+17.41%"
+     ],
+     "dinh_60_250p": [
+      "49.9·13/11·+0.0%",
+      "64.524·30/03·-22.66%"
+     ],
+     "vung_dang_test": "49.9–51.2 ★★★★★ (10 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -1.29%)",
+     "ho_tro": [
+      "48.5–49.1 ★★★★ (3 lần chạm, đáy cũ, đỉnh cũ, cách +2.25%)",
+      "46.5–47.65 ★★★★★ (9 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +5.99%)"
+     ],
+     "khang_cu": [
+      "51.77–52.8 ★★★★★ (15 lần chạm, đáy cũ, cách -4.57%)",
+      "53.7–55.2 ★★★★★ (8 lần chạm, đáy cũ, đỉnh cũ, cách -8.36%)"
+     ],
+     "rs_5p_20p": [
+      5.39,
+      9.31
+     ]
+    },
+    {
+     "ma": "GEX",
+     "gt_khop_ty": 261.5,
+     "pb": 1.43,
+     "pe": 28.8,
+     "nn_rong_ty": -25.37,
+     "diem_dong_gop": -0.08,
+     "dong": 21.5,
+     "pct": -2.05,
+     "kl_x_tb20": 1.32,
+     "pct_5p_20p_60p": [
+      -4.23,
+      -4.44,
+      -13.65
+     ],
+     "duong_ma": "MA10=22.11(-2.76%) MA20=22.63(-4.99%) MA50=23.09(-6.89%) MA200=26.19(-17.91%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 2,
+     "day_20_60_250p": [
+      "21.0·02/11·+2.38%",
+      "21.0·02/11·+2.38%",
+      "19.7·28/07·+9.14%"
+     ],
+     "dinh_60_250p": [
+      "27.2·28/08·-20.96%",
+      "37.45·19/05·-42.59%"
+     ],
+     "vung_dang_test": "21.35–21.52 ★★★★ (3 lần chạm, chân nến tăng mạnh, đáy cũ, cách +0.33%)",
+     "ho_tro": [
+      "21.0 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +2.38%)"
+     ],
+     "khang_cu": [
+      "22.17–22.45 ★★★★★ (3 lần chạm, vùng khối lượng lớn, đáy cũ, cách -3.63%)",
+      "23.0 ★★ (1 lần chạm, MA50, chân nến tăng mạnh, cách -6.52%)"
+     ],
+     "rs_5p_20p": [
+      -4.78,
+      -6.14
+     ]
+    }
+   ],
+   "Cao su": [
+    {
+     "ma": "DRC",
+     "gt_khop_ty": 1.0,
+     "pb": 0.72,
+     "pe": 13.9,
+     "nn_rong_ty": -0.07,
+     "diem_dong_gop": 0.0,
+     "dong": 9.0,
+     "pct": 0.78,
+     "kl_x_tb20": 0.4,
+     "pct_5p_20p_60p": [
+      1.01,
+      -8.91,
+      -14.69
+     ],
+     "duong_ma": "MA10=8.95(+0.56%) MA20=9.18(-1.96%) MA50=9.62(-6.44%) MA200=11.64(-22.68%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "8.86·10/11·+1.58%",
+      "8.86·10/11·+1.58%",
+      "8.86·10/11·+1.58%"
+     ],
+     "dinh_60_250p": [
+      "10.7·24/08·-15.89%",
+      "15.754·04/03·-42.87%"
+     ],
+     "ho_tro": [
+      "8.86–8.9 ★★★ (3 lần chạm, đáy 20 phiên, đáy cũ, cách +1.35%)"
+     ],
+     "khang_cu": [
+      "9.12 ★ (1 lần chạm, đỉnh cũ, cách -1.32%)",
+      "9.3–9.39 ★★★ (1 lần chạm, vùng khối lượng lớn, đáy cũ, cách -3.74%)"
+     ],
+     "rs_5p_20p": [
+      0.46,
+      -10.61
+     ]
+    },
+    {
+     "ma": "DRI",
+     "pb": 1.31,
+     "pe": 4.6,
+     "dong": 13.5,
+     "pct": 3.85,
+     "kl_x_tb20": 0.88,
+     "pct_5p_20p_60p": [
+      3.05,
+      -14.01,
+      5.73
+     ],
+     "duong_ma": "MA10=13.33(+1.28%) MA20=14.19(-4.86%) MA50=14.67(-7.98%) MA200=13.06(+3.37%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "12.9·12/11·+4.65%",
+      "12.582·19/08·+7.3%",
+      "10.998·21/01·+22.75%"
+     ],
+     "dinh_60_250p": [
+      "17.2·09/10·-21.51%",
+      "17.2·09/10·-21.51%"
+     ],
+     "ho_tro": [
+      "13.26–13.33 ★★★ (1 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách +1.58%)",
+      "12.9–13.05 ★★★★★ (9 lần chạm, MA200, đáy 20 phiên, đáy cũ, cách +4.09%)"
+     ],
+     "khang_cu": [
+      "13.61–13.98 ★★★★★ (9 lần chạm, đỉnh cũ, cách -2.1%)",
+      "14.07–14.35 ★★★★ (3 lần chạm, đỉnh cũ, cách -5.0%)"
+     ],
+     "rs_5p_20p": [
+      2.5,
+      -15.71
+     ]
+    },
+    {
+     "ma": "PHR",
+     "gt_khop_ty": 12.5,
+     "pb": 1.47,
+     "pe": 6.5,
+     "nn_rong_ty": -0.07,
+     "diem_dong_gop": 0.0,
+     "dong": 29.4,
+     "pct": 0.17,
+     "kl_x_tb20": 1.09,
+     "pct_5p_20p_60p": [
+      -1.01,
+      -8.13,
+      -10.61
+     ],
+     "duong_ma": "MA10=29.54(-0.47%) MA20=30.91(-4.89%) MA50=31.87(-7.75%) MA200=33.34(-11.82%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 14,
+     "day_20_60_250p": [
+      "28.65·03/11·+2.62%",
+      "28.65·03/11·+2.62%",
+      "28.65·03/11·+2.62%"
+     ],
+     "dinh_60_250p": [
+      "34.6·01/10·-15.03%",
+      "40.54·21/05·-27.48%"
+     ],
+     "ho_tro": [
+      "28.65 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +2.62%)"
+     ],
+     "khang_cu": [
+      "29.47–29.9 ★★★★★ (6 lần chạm, đáy cũ, cách -0.98%)",
+      "30.39–31.04 ★★★★★ (5 lần chạm, chân nến tăng mạnh, đáy cũ, cách -4.3%)"
+     ],
+     "rs_5p_20p": [
+      -1.56,
+      -9.83
+     ]
+    },
+    {
+     "ma": "DPR",
+     "gt_khop_ty": 12.3,
+     "pb": 1.13,
+     "pe": 7.8,
+     "nn_rong_ty": -3.3,
+     "diem_dong_gop": -0.0,
+     "dong": 35.85,
+     "pct": -0.83,
+     "kl_x_tb20": 1.02,
+     "pct_5p_20p_60p": [
+      -2.0,
+      1.47,
+      2.59
+     ],
+     "duong_ma": "MA10=36.18(-0.91%) MA20=36.38(-1.46%) MA50=36.39(-1.48%) MA200=37.85(-5.28%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 4,
+     "day_20_60_250p": [
+      "34.753·02/11·+3.16%",
+      "34.705·19/08·+3.3%",
+      "33.117·28/07·+8.25%"
+     ],
+     "dinh_60_250p": [
+      "38.315·30/09·-6.43%",
+      "46.691·04/03·-23.22%"
+     ],
+     "vung_dang_test": "35.62–36.68 ★★★★★ (16 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -0.83%)",
+     "ho_tro": [
+      "34.56–35.33 ★★★★★ (5 lần chạm, đáy 20 phiên, đáy cũ, cách +2.58%)",
+      "33.7–33.74 ★★ (2 lần chạm, đáy cũ, cách +6.32%)"
+     ],
+     "khang_cu": [
+      "36.87–37.93 ★★★★★ (10 lần chạm, MA200, MA50, đáy cũ, đỉnh cũ, cách -4.14%)",
+      "38.03–38.7 ★★★★★ (13 lần chạm, MA200, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -6.54%)"
+     ],
+     "rs_5p_20p": [
+      -2.55,
+      -0.23
+     ]
+    }
+   ],
+   "Công nghệ": [
+    {
+     "ma": "FPT",
+     "gt_khop_ty": 717.4,
+     "pb": 2.18,
+     "pe": 9.1,
+     "nn_rong_ty": -221.52,
+     "diem_dong_gop": 0.14,
+     "dong": 50.1,
+     "pct": 1.11,
+     "kl_x_tb20": 1.61,
+     "pct_5p_20p_60p": [
+      -1.38,
+      -13.92,
+      -20.13
+     ],
+     "duong_ma": "MA10=51.06(-1.88%) MA20=53.39(-6.16%) MA50=59.21(-15.39%) MA200=66.71(-24.9%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 16,
+     "day_20_60_250p": [
+      "49.1·13/11·+2.04%",
+      "49.1·13/11·+2.04%",
+      "49.1·13/11·+2.04%"
+     ],
+     "dinh_60_250p": [
+      "68.001·10/09·-26.32%",
+      "97.475·19/01·-48.6%"
+     ],
+     "ho_tro": [
+      "49.1–49.55 ★★ (2 lần chạm, đáy 20 phiên, đáy cũ, cách +1.56%)"
+     ],
+     "khang_cu": [
+      "50.4 ★ (1 lần chạm, chân nến tăng mạnh, cách -0.6%)",
+      "55.8–55.91 ★★★ (2 lần chạm, đáy cũ, cách -10.3%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 51.8–52.8 (06/11)"
+     ],
+     "rs_5p_20p": [
+      -1.93,
+      -15.62
+     ]
+    },
+    {
+     "ma": "CMG",
+     "gt_khop_ty": 6.0,
+     "pb": 1.21,
+     "pe": 10.4,
+     "nn_rong_ty": -2.12,
+     "diem_dong_gop": 0.0,
+     "dong": 17.6,
+     "pct": 0.0,
+     "kl_x_tb20": 1.19,
+     "pct_5p_20p_60p": [
+      0.0,
+      -10.89,
+      -26.82
+     ],
+     "duong_ma": "MA10=17.73(-0.73%) MA20=18.6(-5.38%) MA50=20.48(-14.06%) MA200=26.42(-33.38%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 15,
+     "day_20_60_250p": [
+      "17.2·09/11·+2.33%",
+      "17.2·09/11·+2.33%",
+      "17.2·09/11·+2.33%"
+     ],
+     "dinh_60_250p": [
+      "24.9·24/08·-29.32%",
+      "39.0·16/01·-54.87%"
+     ],
+     "ho_tro": [
+      "17.5 ★ (1 lần chạm, đáy cũ, cách +0.57%)"
+     ],
+     "khang_cu": [
+      "17.94 ★★ (0 lần chạm, vùng khối lượng lớn, cách -1.9%)",
+      "18.95–19.0 ★★★ (2 lần chạm, đáy cũ, đỉnh cũ, cách -7.27%)"
+     ],
+     "rs_5p_20p": [
+      -0.55,
+      -12.59
+     ]
+    },
+    {
+     "ma": "CTR",
+     "gt_khop_ty": 10.0,
+     "pb": 3.52,
+     "pe": 11.9,
+     "nn_rong_ty": 0.12,
+     "diem_dong_gop": -0.01,
+     "dong": 61.7,
+     "pct": -0.48,
+     "kl_x_tb20": 0.98,
+     "pct_5p_20p_60p": [
+      -5.51,
+      -9.26,
+      -19.97
+     ],
+     "duong_ma": "MA10=64.67(-4.59%) MA20=66.5(-7.22%) MA50=69.54(-11.27%) MA200=74.49(-17.17%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 7,
+     "day_20_60_250p": [
+      "61.6·03/11·+0.16%",
+      "61.6·03/11·+0.16%",
+      "61.6·03/11·+0.16%"
+     ],
+     "dinh_60_250p": [
+      "77.9·24/08·-20.8%",
+      "99.124·15/01·-37.75%"
+     ],
+     "vung_dang_test": "61.6 ★★ (1 lần chạm, đáy 20 phiên, đáy cũ, cách +0.16%)",
+     "khang_cu": [
+      "65.0–66.23 ★★★★ (4 lần chạm, chân nến tăng mạnh, đáy cũ, cách -5.96%)",
+      "67.1–68.9 ★★★★★ (5 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -9.26%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 66.6–66.9 (06/11)"
+     ],
+     "rs_5p_20p": [
+      -6.06,
+      -10.96
+     ]
+    },
+    {
+     "ma": "VGI",
+     "pb": 5.42,
+     "pe": 19.3,
+     "dong": 73.7,
+     "pct": 0.96,
+     "kl_x_tb20": 0.67,
+     "pct_5p_20p_60p": [
+      -0.27,
+      -3.53,
+      -11.24
+     ],
+     "duong_ma": "MA10=73.98(-0.38%) MA20=75.5(-2.38%) MA50=78.17(-5.72%) MA200=86.28(-14.58%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 13,
+     "day_20_60_250p": [
+      "72.1·03/11·+2.22%",
+      "69.6·18/09·+5.89%",
+      "62.465·25/12/25·+17.99%"
+     ],
+     "dinh_60_250p": [
+      "86.394·26/08·-14.69%",
+      "136.462·22/01·-45.99%"
+     ],
+     "ho_tro": [
+      "72.08–72.1 ★★★ (2 lần chạm, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +2.23%)",
+      "68.61–70.44 ★★★★ (5 lần chạm, đáy cũ, đỉnh cũ, cách +6.0%)"
+     ],
+     "khang_cu": [
+      "74.67–76.88 ★★★★★ (5 lần chạm, chân nến tăng mạnh, đáy cũ, cách -2.74%)",
+      "76.98–79.19 ★★★★★ (7 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -5.61%)"
+     ],
+     "rs_5p_20p": [
+      -0.82,
+      -5.23
+     ]
+    }
+   ],
+   "Bất động sản (nổi bật hôm nay)": [
+    {
+     "ma": "TIG",
+     "gt_khop_ty": 94.3,
+     "tran_san": "SÀN",
+     "nn_rong_ty": 0.57,
+     "dong": 2.7,
+     "pct": -10.0,
+     "kl_x_tb20": 26.32,
+     "pct_5p_20p_60p": [
+      -38.64,
+      -50.0,
+      -53.45
+     ],
+     "duong_ma": "MA10=4.1(-34.15%) MA20=4.67(-42.18%) MA50=5.26(-48.67%) MA200=6.43(-58.01%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 16,
+     "day_20_60_250p": [
+      "2.7·13/11·+0.0%",
+      "2.7·13/11·+0.0%",
+      "2.7·13/11·+0.0%"
+     ],
+     "dinh_60_250p": [
+      "6.3·28/08·-57.14%",
+      "9.2·22/01·-70.65%"
+     ],
+     "vung_dang_test": "2.7 ★ (1 lần chạm, đáy 20 phiên, cách +0.0%)",
+     "khang_cu": [
+      "2.75 ★★ (0 lần chạm, vùng khối lượng lớn, cách -1.82%)",
+      "2.97 ★★ (0 lần chạm, vùng khối lượng lớn, cách -9.09%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 3.6–4.0 (10/11)",
+      "gap xuống chưa lấp 3.3–3.6 (11/11)"
+     ],
+     "rs_5p_20p": [
+      -39.19,
+      -51.7
+     ]
+    },
+    {
+     "ma": "TAL",
+     "gt_khop_ty": 25.7,
+     "pb": 2.08,
+     "pe": 13.9,
+     "nn_rong_ty": 0.39,
+     "diem_dong_gop": 0.08,
+     "dong": 25.1,
+     "pct": 4.8,
+     "kl_x_tb20": 4.91,
+     "pct_5p_20p_60p": [
+      4.8,
+      15.94,
+      5.02
+     ],
+     "duong_ma": "MA10=23.1(+8.66%) MA20=22.47(+11.7%) MA50=22.52(+11.46%) MA200=27.07(-7.28%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "20.2·29/10·+24.26%",
+      "20.2·29/10·+24.26%",
+      "19.5·23/07·+28.72%"
+     ],
+     "dinh_60_250p": [
+      "25.3·27/08·-0.79%",
+      "39.265·08/12/25·-36.08%"
+     ],
+     "ho_tro": [
+      "24.72 ★★ (0 lần chạm, vùng khối lượng lớn, cách +1.54%)",
+      "23.6–23.85 ★★★★★ (3 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đỉnh cũ, cách +5.77%)"
+     ],
+     "khang_cu": [
+      "25.2–25.65 ★★★★ (3 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -1.26%)",
+      "27.2 ★★ (1 lần chạm, MA200, đỉnh cũ, cách -7.72%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 21.4–21.5 (05/11)"
+     ],
+     "rs_5p_20p": [
+      4.25,
+      14.24
+     ]
+    }
+   ],
+   "Du lịch và Giải trí (nổi bật hôm nay)": [
+    {
+     "ma": "VJC",
+     "gt_khop_ty": 255.8,
+     "pb": 3.96,
+     "pe": 47.6,
+     "nn_rong_ty": 57.75,
+     "diem_dong_gop": 0.3,
+     "dong": 139.4,
+     "pct": 2.12,
+     "kl_x_tb20": 1.84,
+     "pct_5p_20p_60p": [
+      3.49,
+      9.33,
+      12.87
+     ],
+     "duong_ma": "MA10=135.28(+3.05%) MA20=132.68(+5.06%) MA50=130.43(+6.88%) MA200=130.58(+6.75%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "124.2·20/10·+12.24%",
+      "122.1·21/08·+14.17%",
+      "111.919·09/03·+24.55%"
+     ],
+     "dinh_60_250p": [
+      "140.0·13/11·-0.43%",
+      "169.224·26/11/25·-17.62%"
+     ],
+     "vung_dang_test": "139.22–142.5 ★★★★ (3 lần chạm, vùng khối lượng lớn, đỉnh 20 phiên, đỉnh cũ, cách -1.04%)",
+     "ho_tro": [
+      "134.4–138.3 ★★★★★ (12 lần chạm, đáy cũ, đỉnh cũ, cách +2.24%)",
+      "130.1–133.84 ★★★★★ (8 lần chạm, MA200, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +5.63%)"
+     ],
+     "khang_cu": [
+      "143.53–146.15 ★★★★ (3 lần chạm, đỉnh cũ, cách -3.76%)",
+      "163.76–167.92 ★★★ (3 lần chạm, đỉnh cũ, cách -15.94%)"
+     ],
+     "rs_5p_20p": [
+      2.94,
+      7.63
+     ]
+    }
+   ]
+  }
+ },
+ "nhat_ky": [
+  "đủ dữ liệu lúc 15:20",
+  "DPR: dựng lại kho — giá tham chiếu 36.15 lệch nến cũ 37.55 (quyền?)",
+  "TIG: dựng lại kho — kho thiếu phiên (cuối 2026-11-05)",
+  "VJC: dựng lại kho — kho thiếu phiên (cuối 2026-10-30)",
+  "TAL: dựng lại kho — kho trống/ngắn"
+ ],
+ "so_du_bao": {
+  "vua_cham_hom_nay": [],
+  "dang_mo": [
+   {
+    "id": "bced6200a1",
+    "ngay_ghi": "2026-11-09",
+    "ban": "cach_1_luot",
+    "doi_tuong": "VNINDEX",
+    "loai": "giu",
+    "moc": 1692.36,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "VN-Index sẽ duy trì vận động trên vùng hỗ trợ 1.692,36 điểm trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 4,
+    "ngay_cham_cuoi": "2026-11-13"
+   },
+   {
+    "id": "68ad440ed5",
+    "ngay_ghi": "2026-11-09",
+    "ban": "cach_1_luot",
+    "doi_tuong": "SSI",
+    "loai": "giu",
+    "moc": 19.2,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "SSI sẽ giữ được vùng hỗ trợ kỹ thuật 19,2 trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 4,
+    "ngay_cham_cuoi": "2026-11-13"
+   },
+   {
+    "id": "f641c0be73",
+    "ngay_ghi": "2026-11-09",
+    "ban": "cach_1_luot",
+    "doi_tuong": "HPG",
+    "loai": "giu",
+    "moc": 20.35,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "HPG sẽ không đóng cửa thủng vùng đáy cũ 20,35 trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 4,
+    "ngay_cham_cuoi": "2026-11-13"
+   },
+   {
+    "id": "ed366c78b8",
+    "ngay_ghi": "2026-11-10",
+    "ban": "cach_1_luot",
+    "doi_tuong": "VNINDEX",
+    "loai": "giu",
+    "moc": 1715.21,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "VN-Index sẽ duy trì vận động trên vùng hỗ trợ 1.715,21 điểm trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 3,
+    "ngay_cham_cuoi": "2026-11-13"
+   },
+   {
+    "id": "e24b842c62",
+    "ngay_ghi": "2026-11-10",
+    "ban": "cach_1_luot",
+    "doi_tuong": "SSI",
+    "loai": "giu",
+    "moc": 19.65,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "SSI sẽ giữ được vùng hỗ trợ kỹ thuật 19,65 điểm trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 3,
+    "ngay_cham_cuoi": "2026-11-13"
+   },
+   {
+    "id": "02062116ce",
+    "ngay_ghi": "2026-11-10",
+    "ban": "cach_1_luot",
+    "doi_tuong": "KDH",
+    "loai": "giu",
+    "moc": 15.25,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "KDH sẽ không đóng cửa thủng vùng hỗ trợ 15,25 điểm trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 3,
+    "ngay_cham_cuoi": "2026-11-13"
+   },
+   {
+    "id": "a8d7f1a1a7",
+    "ngay_ghi": "2026-11-11",
+    "ban": "cach_1_luot",
+    "doi_tuong": "VNINDEX",
+    "loai": "giu",
+    "moc": 1715.21,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "VN-Index sẽ duy trì vận động trên vùng hỗ trợ 1.715,21 điểm trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 2,
+    "ngay_cham_cuoi": "2026-11-13"
+   },
+   {
+    "id": "ba35918e6d",
+    "ngay_ghi": "2026-11-12",
+    "ban": "cach_1_luot",
+    "doi_tuong": "VNINDEX",
+    "loai": "giu",
+    "moc": 1715.21,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "VN-Index sẽ tiếp tục duy trì đóng cửa trên mốc hỗ trợ 1.715,21 điểm trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 1,
+    "ngay_cham_cuoi": "2026-11-13"
+   },
+   {
+    "id": "3cad29b8d9",
+    "ngay_ghi": "2026-11-12",
+    "ban": "cach_1_luot",
+    "doi_tuong": "FPT",
+    "loai": "giu",
+    "moc": 49.45,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "FPT sẽ không đóng cửa thủng vùng đáy 49,45 trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 1,
+    "ngay_cham_cuoi": "2026-11-13"
+   },
+   {
+    "id": "510de9711d",
+    "ngay_ghi": "2026-11-12",
+    "ban": "cach_1_luot",
+    "doi_tuong": "CTD",
+    "loai": "giu",
+    "moc": 70.33,
+    "han_phien": 5,
+    "loai_moc": "CAN",
+    "noi_dung": "CTD sẽ duy trì đóng cửa trên mốc MA200 quanh 70,33 trong 5 phiên tới.",
+    "trang_thai": "mo",
+    "phien_da_qua": 1,
+    "ngay_cham_cuoi": "2026-11-13"
+   }
+  ],
+  "tich_luy": {
+   "so_dong_da_cham": 56,
+   "dung": 33,
+   "ty_le_dung_pct": 58.9,
+   "ghi_chu": "chỉ hiện tỷ lệ khi đã chấm từ 10 dòng trở lên"
+  }
+ },
+ "ban": [
+  {
+   "cach": "cach_1_luot",
+   "loi": [
+    "Bản viết bằng model dự phòng gemini-3.6-flash vì các model tốt (gemini-3.8-flash, gemini-3.7-flash) quá tải/hết lượt — câu chữ có thể kém hơn",
+    "lời thoại ngắn (2215 chữ, cần ~3.000 cho 20 phút)"
+   ],
+   "phan_tich": {
+    "signature": {
+     "index_noi_gi": "VN-Index đóng cửa quanh 1.735 điểm, tăng nhẹ 0,18 điểm (+0,01%), phản ánh trạng thái đi ngang cầm chừng trong vùng test 1.715–1.741 điểm.",
+     "co_phieu_noi_gi": "Độ rộng thị trường nghiêng về bên bán với 189 mã giảm so với 100 mã tăng, cho thấy đà phục hồi có sự phân hóa mạnh chứ chưa lan tỏa đồng đều.",
+     "dong_tien_noi_gi": "Thanh khoản khớp lệnh HOSE chỉ đạt 9.772,5 tỷ đồng (bằng 0,78 lần trung bình 20 phiên), xác nhận thị trường đang trong tình trạng thiếu tiền và tâm lý quan sát chiếm ưu thế."
+    },
+    "doi_chieu_du_bao": [
+     {
+      "id": "bced6200a1",
+      "noi_dung": "VN-Index sẽ duy trì vận động trên vùng hỗ trợ 1.692,36 điểm trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 4/5 chỉ số đóng cửa tại 1.734,93 điểm, nằm cao hơn mốc 1.692,36 điểm."
+     },
+     {
+      "id": "68ad440ed5",
+      "noi_dung": "SSI sẽ giữ được vùng hỗ trợ kỹ thuật 19,2 trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 4/5 SSI đóng cửa 20,2 điểm, duy trì phía trên mốc 19,2 điểm."
+     },
+     {
+      "id": "f641c0be73",
+      "noi_dung": "HPG sẽ không đóng cửa thủng vùng đáy cũ 20,35 trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 4/5 HPG đóng cửa tại 21,05 điểm, giữ vững trên vùng 20,35 điểm."
+     },
+     {
+      "id": "ed366c78b8",
+      "noi_dung": "VN-Index sẽ duy trì vận động trên vùng hỗ trợ 1.715,21 điểm trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 3/5 chỉ số giữ mốc 1.734,93 điểm, trên bờ dưới mốc 1.715,21 điểm."
+     },
+     {
+      "id": "e24b842c62",
+      "noi_dung": "SSI sẽ giữ được vùng hỗ trợ kỹ thuật 19,65 điểm trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 3/5 SSI đóng cửa 20,2 điểm, nằm trên mốc 19,65 điểm."
+     },
+     {
+      "id": "02062116ce",
+      "noi_dung": "KDH sẽ không đóng cửa thủng vùng hỗ trợ 15,25 điểm trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 3/5 KDH đóng cửa tại 15,7 điểm, duy trì trên mốc 15,25 điểm."
+     },
+     {
+      "id": "a8d7f1a1a7",
+      "noi_dung": "VN-Index sẽ duy trì vận động trên vùng hỗ trợ 1.715,21 điểm trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 2/5 chỉ số duy trì vận động trên vùng 1.715,21 điểm."
+     },
+     {
+      "id": "ba35918e6d",
+      "noi_dung": "VN-Index sẽ tiếp tục duy trì đóng cửa trên mốc hỗ trợ 1.715,21 điểm trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 1/5 chỉ số giữ mốc 1.734,93 điểm."
+     },
+     {
+      "id": "3cad29b8d9",
+      "noi_dung": "FPT sẽ không đóng cửa thủng vùng đáy 49,45 trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 1/5 FPT đóng cửa tại 50,1 điểm, bật tăng trở lại từ đáy 49,1 điểm."
+     },
+     {
+      "id": "510de9711d",
+      "noi_dung": "CTD sẽ duy trì đóng cửa trên mốc MA200 quanh 70,33 trong 5 phiên tới.",
+      "ket_qua": "đang mở",
+      "nhan_xet": "Phiên thứ 1/5 CTD bứt phá đóng cửa 76,0 điểm, vượt xa vùng MA200."
+     }
+    ],
+    "the_gioi": [
+     {
+      "bien": "DXY",
+      "muc": "103,138 điểm (15h11)",
+      "nguong": "Cao 20 phiên: 103,17 điểm",
+      "kenh_truyen_dan": "Tỷ giá USD/VND và khẩu vị rủi ro dòng vốn gián tiếp",
+      "he_qua_neu_vuot": "Nếu DXY vượt hẳn 103,17 điểm sẽ gia tăng áp lực rút vốn ngoại trên thị trường chứng khoán Việt Nam",
+      "nhan": "OBSERVATION"
+     },
+     {
+      "bien": "Lợi suất TPCP Mỹ 10 năm (US10Y)",
+      "muc": "5,103% (2h59)",
+      "nguong": "Cao 20 phiên: 5,146%",
+      "kenh_truyen_dan": "Chi phí cơ hội vốn toàn cầu và định giá tài sản rủi ro",
+      "he_qua_neu_vuot": "Nếu US10Y tiệm cận 5,15% sẽ tiếp tục thắt chặt thanh khoản vốn ngoại toàn cầu",
+      "nhan": "OBSERVATION"
+     },
+     {
+      "bien": "Dầu Brent",
+      "muc": "96,11 USD/thùng (15h11)",
+      "nguong": "Thấp 20 phiên: 91,49 USD/thùng",
+      "kenh_truyen_dan": "Kỳ vọng lạm phát và chi phí nhóm hàng không, vận tải",
+      "he_qua_neu_vuot": "Nếu Brent hạ nhiệt sâu dưới 91,5 USD/thùng sẽ làm giảm áp lực chi phí nhiên liệu nhưng gây sức ép ngắn hạn lên nhóm dầu khí",
+      "nhan": "OBSERVATION"
+     }
+    ],
+    "suc_khoe_vn": "VN-Index đóng cửa tại 1.734,93 điểm (+0,01%). Độ rộng HOSE kém tích cực với 100 mã tăng và 189 mã giảm. Chỉ số đứng yên nhưng độ rộng suy yếu phản ánh sự bất đồng thuận, thị trường chủ yếu neo nhờ một vài cổ phiếu trụ.",
+    "thanh_khoan": "Tổng giá trị giao dịch HOSE đạt 15.137,8 tỷ đồng, nhưng thỏa thuận chiếm tới 35,4% (5,365,3 tỷ đồng). Thanh khoản khớp lệnh thực tế chỉ đạt 9.772,5 tỷ đồng, giảm so với phiên trước (10.347,3 tỷ) và thấp hơn rõ rệt so với trung bình 20 phiên (12.489 tỷ đồng, đạt 0,78 lần). Thị trường chính thức ở trạng thái thiếu tiền.",
+    "dong_tien": "Khối ngoại quay lại mua ròng +320,6 tỷ đồng trên HOSE (tập trung mua VIX +308,05 tỷ, POW +86,41 tỷ, VJC +57,75 tỷ; bán ròng mạnh FPT -221,52 tỷ). Tự doanh phiên 12/11 mua ròng +305,8 tỷ đồng. Tổng thể dòng tiền mang tính chất trung tính - xoay vòng chọn lọc chứ chưa có đồng thuận risk-on rộng rãi.",
+    "index_distortion": "Nhóm Vin có tác động 0,0 điểm đến chỉ số. Phần còn lại của thị trường đóng góp +0,18 điểm. Nhóm tăng điểm gánh chỉ số gồm STB (+0,59 điểm), TCB (+0,43 điểm), VJC (+0,30 điểm), VPB (+0,27 điểm). Nhóm kéo giảm gồm BID (-0,26 điểm), VNM (-0,17 điểm), GAS (-0,16 điểm). Chỉ số không bị méo lệch quá mức bởi trụ đơn lẻ nhưng độ rộng giảm cho thấy bên trong vẫn chịu áp lực điều chỉnh.",
+    "ky_thuat_chi_so": {
+     "moc_chinh": "1715.21–1741.37",
+     "loai_moc": "CAN",
+     "nguon_goc": "5 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ",
+     "vi_sao_thi_truong_nhan_ra": "Đây là vùng tập trung mật độ giao dịch dày đặc trong các tháng gần đây, đóng vai trò là trục cân bằng ngắn hạn",
+     "neu_giu": "Nếu duy trì đóng cửa trên bờ dưới 1.715 điểm, chỉ số giữ được trạng thái tích lũy đi ngang và tạo dư địa cho các cổ phiếu riêng lẻ phục hồi",
+     "neu_thung": "Nếu đóng cửa thủng 1.715 điểm, chỉ số sẽ quay về kiểm tra vùng hỗ trợ 1.692–1696 điểm (đáy cũ 20 phiên), làm độ rộng thị trường suy yếu nghiêm trọng hơn",
+     "xac_nhan": "Thanh khoản khớp lệnh vượt trung bình 20 phiên (trên 12.500 tỷ) đi kèm độ rộng đảo chiều sang số mã tăng áp đảo",
+     "vo_hieu": "Một phiên giảm mạnh thủng 1.715 điểm với khối lượng bán tăng đột biến",
+     "ho_tro_ke_tiep": "1692.36–1695.95 (★★)"
+    },
+    "regime": {
+     "ten": "Rotation/Divergence",
+     "co_tien": "thiếu tiền",
+     "ung_ho": [
+      "Thanh khoản khớp lệnh thấp hơn trung bình 20 phiên (0,78x)",
+      "Độ rộng phân hóa rõ rệt (100 tăng / 189 giảm)",
+      "Dòng tiền tập trung cục bộ vào các mã có tin hỗ trợ hoặc câu chuyện riêng (CTD, VJC, STB, NLG)"
+     ],
+     "phan_bac": [
+      "Khối ngoại mua ròng trở lại 320,6 tỷ đồng",
+      "Chỉ số không bị thủng mốc hỗ trợ then chốt 1.715 điểm"
+     ],
+     "so_voi_den_nsi": "Đèn NSI giữ màu CAM (chốt phiên 12/11), hoàn toàn phù hợp với diễn biến suy yếu thanh khoản và phân hóa của thị trường."
+    },
+    "nganh": [
+     {
+      "nhom": "Ngân hàng",
+      "nhan_dinh": "Phân hóa rõ rệt. STB (+3,34%) và TCB (+1,39%) đóng vai trò gánh chỉ số, trong khi BID và VCB chịu áp lực điều chỉnh nhẹ. Thanh khoản toàn ngành ở mức vừa phải.",
+      "ma": [
+       {
+        "ma": "STB",
+        "cau_truc": "Nằm trên MA10 và MA20, đang test vùng đỉnh 20 phiên quanh 71",
+        "moc_theo_doi": 70.7,
+        "sl": 68.3,
+        "muc_tieu": 74.2,
+        "thung_thi": "Thủng 68,3 sẽ gãy cấu trúc phục hồi, tìm về vùng 64,8",
+        "xac_nhan": "Bứt phá vượt hẳn vùng 71,2 với thanh khoản lớn",
+        "diem_dung_cach_pct": 4.07,
+        "rong_hon_chuan_7": false,
+        "dinh_gia": "P/B 2,03x, P/E 85,2x",
+        "nhan": "OBSERVATION"
+       },
+       {
+        "ma": "TCB",
+        "cau_truc": "Nằm trên MA10 và MA200, đang test vùng kháng cự 21,8–22,33",
+        "moc_theo_doi": 21.8,
+        "sl": 21.07,
+        "muc_tieu": 22.47,
+        "thung_thi": "Thủng 21,07 sẽ mất đường MA200 và quay lại đáy cũ 20,4",
+        "xac_nhan": "Đóng cửa trên 22,33 đi kèm khối lượng lớn",
+        "diem_dung_cach_pct": 3.57,
+        "rong_hon_chuan_7": false,
+        "dinh_gia": "P/B 1,22x, P/E 8,0x",
+        "nhan": "OBSERVATION"
+       },
+       {
+        "ma": "VCB",
+        "cau_truc": "Nằm dưới MA10, MA20, MA50, MA200; sát vùng đáy 20 phiên",
+        "moc_theo_doi": 53.1,
+        "sl": 52.6,
+        "muc_tieu": 55.5,
+        "thung_thi": "Thủng 52,6 sẽ gãy đáy 250 phiên",
+        "xac_nhan": "Vượt lại trên MA10 mốc 53,9",
+        "diem_dung_cach_pct": 2.23,
+        "rong_hon_chuan_7": false,
+        "dinh_gia": "P/B 1,78x, P/E 10,8x",
+        "nhan": "OBSERVATION"
+       }
+      ]
+     },
+     {
+      "nhom": "Chứng khoán",
+      "nhan_dinh": "Biến động hẹp, phần lớn điều chỉnh nhẹ dưới 1,5%. Thanh khoản sụt giảm sâu cho thấy dòng tiền chưa sẵn sàng đua giá cao.",
+      "ma": [
+       {
+        "ma": "SSI",
+        "cau_truc": "Nằm trên MA10, MA20, MA50; nằm dưới MA200",
+        "moc_theo_doi": 19.65,
+        "sl": 19.2,
+        "muc_tieu": 20.98,
+        "thung_thi": "Thủng 19,2 sẽ trôi về đáy 250 phiên quanh 17,3",
+        "xac_nhan": "Đóng cửa vượt 20,38 với vol lớn",
+        "diem_dung_cach_pct": 4.95,
+        "rong_hon_chuan_7": false,
+        "dinh_gia": "P/B 1,55x, P/E 13,6x",
+        "nhan": "OBSERVATION"
+       },
+       {
+        "ma": "VIX",
+        "cau_truc": "Nằm trên MA10, MA20, MA50; tích lũy đi ngang",
+        "moc_theo_doi": 12.85,
+        "sl": 12.25,
+        "muc_tieu": 13.45,
+        "thung_thi": "Thủng 12,25 gãy MA50 và kiểm tra lại đáy 11,45",
+        "xac_nhan": "Vượt kháng cự 13,19",
+        "diem_dung_cach_pct": 6.13,
+        "rong_hon_chuan_7": false,
+        "dinh_gia": "P/B 1,02x, P/E 20,0x",
+        "nhan": "OBSERVATION"
+       }
+      ]
+     },
+     {
+      "nhom": "Bất động sản",
+      "nhan_dinh": "Đi ngang tích lũy là chủ đạo ở các mã lớn, phân hóa mạnh ở nhóm trung bình. NLG (+2,88%) bứt phá nhờ tin MSCI, TIG giảm sàn đột biến do áp lực riêng.",
+      "ma": [
+       {
+        "ma": "NLG",
+        "cau_truc": "Bứt phá lên test MA200 quanh 25,0, nằm trên MA10, MA20, MA50",
+        "moc_theo_doi": 24.5,
+        "sl": 23.5,
+        "muc_tieu": 25.95,
+        "thung_thi": "Thủng 23,5 sẽ mất xu hướng ngắn hạn",
+        "xac_nhan": "Vượt hẳn 25,25 đóng cửa thuyết phục",
+        "diem_dung_cach_pct": 6.0,
+        "rong_hon_chuan_7": false,
+        "dinh_gia": "P/B 0,93x, P/E 19,1x",
+        "nhan": "OBSERVATION"
+       },
+       {
+        "ma": "VHM",
+        "cau_truc": "Nằm trên MA10, đi ngang quanh vùng test 61,39–63,22",
+        "moc_theo_doi": 61.39,
+        "sl": 60.1,
+        "muc_tieu": 64.9,
+        "thung_thi": "Thủng 60,1 sẽ lùi về đáy cũ 57,6",
+        "xac_nhan": "Vượt kháng cự 63,3",
+        "diem_dung_cach_pct": 3.38,
+        "rong_hon_chuan_7": false,
+        "dinh_gia": "P/B 1,78x, P/E 5,2x",
+        "nhan": "OBSERVATION"
+       }
+      ]
+     },
+     {
+      "nhom": "Thép",
+      "nhan_dinh": "Đi ngang siết biên độ với thanh khoản rất thấp. HPG giữ nền 21,05 điểm làm trụ đỡ tâm lý.",
+      "ma": [
+       {
+        "ma": "HPG",
+        "cau_truc": "Nằm quanh MA10 và MA20, đang trong vùng test 21,01–21,6",
+        "moc_theo_doi": 20.9,
+        "sl": 20.35,
+        "muc_tieu": 21.74,
+        "thung_thi": "Thủng 20,35 sẽ mở rộng đà giảm về 19,6",
+        "xac_nhan": "Vượt kháng cự 21,6 với vol tăng",
+        "diem_dung_cach_pct": 3.33,
+        "rong_hon_chuan_7": false,
+        "dinh_gia": "P/B 1,19x, P/E 6,5x",
+        "nhan": "OBSERVATION"
+       }
+      ]
+     },
+     {
+      "nhom": "Đầu tư công",
+      "nhan_dinh": "CTD (+3,4%) bứt phá nổi bật vươn lên đỉnh mới với thanh khoản bùng nổ (2,8x TB20). Các mã còn lại như VCG, CII lùi nhẹ.",
+      "ma": [
+       {
+        "ma": "CTD",
+        "cau_truc": "Vượt đỉnh 20 phiên, nằm trên tất cả các đường MA10, MA20, MA50, MA200",
+        "moc_theo_doi": 74.95,
+        "sl": 70.48,
+        "muc_tieu": 79.78,
+        "thung_thi": "Thủng 70,48 sẽ chui lại xuống dưới MA200",
+        "xac_nhan": "Giữ vững trên 76,0 trong phiên tới",
+        "diem_dung_cach_pct": 7.26,
+        "rong_hon_chuan_7": true,
+        "dinh_gia": "P/B 0,83x, P/E 10,3x",
+        "nhan": "OBSERVATION"
+       }
+      ]
+     },
+     {
+      "nhom": "Công nghệ",
+      "nhan_dinh": "FPT hồi phục nhẹ (+1,11%) lên 50,1 điểm dù bị khối ngoại xả mạnh 221,5 tỷ. Nhóm công nghệ nhìn chung vẫn nằm trong kênh điều chỉnh ngắn hạn dưới MA10/MA20.",
+      "ma": [
+       {
+        "ma": "FPT",
+        "cau_truc": "Nằm dưới MA10, MA20, MA50, MA200; phục hồi từ đáy 20 phiên 49,1",
+        "moc_theo_doi": 49.1,
+        "sl": 49.1,
+        "muc_tieu": 51.8,
+        "thung_thi": "Thủng 49,1 sẽ tìm đáy thấp hơn",
+        "xac_nhan": "Vượt lấp gap 51,8–52,8",
+        "diem_dung_cach_pct": 1.99,
+        "rong_hon_chuan_7": false,
+        "dinh_gia": "P/B 2,18x, P/E 9,1x",
+        "nhan": "OBSERVATION"
+       }
+      ]
+     }
+    ],
+    "xoay_vong": "Dòng tiền thiếu hụt khiến sự xoay vòng diễn ra cực kỳ hẹp và mang tính cục bộ. Nhóm tài chính (Ngân hàng) đóng vai trò giữ nhịp nhưng không bứt phá đồng loạt. Nhóm bất động sản và đầu tư công chỉ có một vài điểm sáng riêng lẻ (CTD, NLG, TAL) có tin tức hoặc sức mạnh riêng, còn lại phân hóa lùi dần.",
+    "luan_diem_chinh": [
+     "VN-Index đóng cửa 1.734,93 điểm, đi ngang trong vùng test 1.715–1.741 điểm.",
+     "Thanh khoản khớp lệnh giảm xuống 9.772,5 tỷ đồng (0,78x TB20), xác nhận trạng thái thiếu tiền.",
+     "Độ rộng 100 mã tăng / 189 mã giảm cho thấy sự bất đồng thuận rõ rệt giữa chỉ số và đa số cổ phiếu.",
+     "Khối ngoại mua ròng +320,6 tỷ đồng, tập trung gom VIX (+308 tỷ) và xả mạnh FPT (-221,5 tỷ).",
+     "Dòng tiền phân hóa cực hẹp, chỉ tập trung vào một số ít mã riêng lẻ có câu chuyện như CTD, NLG, VJC, STB."
+    ],
+    "phien_toi": {
+     "cung_co": [
+      "Thanh khoản khớp lệnh cải thiện lên trên 12.000 tỷ đồng",
+      "Độ rộng HOSE đảo chiều với số mã tăng vượt 180 mã"
+     ],
+     "lam_yeu": [
+      "Khối ngoại quay lại bán ròng mạnh trên 500 tỷ",
+      "Thanh khoản tiếp tục sụt giảm dưới 9.000 tỷ đồng"
+     ],
+     "xac_nhan": [
+      "VN-Index đóng cửa vượt hoàn toàn vùng 1.741 điểm với vol lớn"
+     ],
+     "vo_hieu": [
+      "VN-Index đóng cửa thủng bờ dưới 1.715 điểm"
+     ]
+    },
+    "du_bao_moi": [
+     {
+      "doi_tuong": "VNINDEX",
+      "loai": "giu",
+      "moc": 1715.21,
+      "han_phien": 5,
+      "loai_moc": "CAN",
+      "noi_dung": "VN-Index sẽ duy trì đóng cửa trên vùng hỗ trợ 1.715,21 điểm trong 5 phiên tới."
+     },
+     {
+      "doi_tuong": "CTD",
+      "loai": "giu",
+      "moc": 72.67,
+      "han_phien": 5,
+      "loai_moc": "CAN",
+      "noi_dung": "CTD sẽ không đóng cửa thủng vùng hỗ trợ 72,67 điểm trong 5 phiên tới."
+     }
+    ]
+   },
+   "script": {
+    "tieu_de_youtube": "VN-INDEX ĐỨNG YÊN QUANH 1.735 ĐIỂM, THANH KHOẢN KHỚP LỆNH XUỐNG DƯỚI 10.000 TỶ: CƠ HỘI SĂN MÃ RIÊNG LẺ HAY BẪY PHÂN HÓA?",
+    "thoi_luong_phut": 20,
+    "phan": [
+     {
+      "ten": "Hook",
+      "phut": 1.0,
+      "loi_thoai": "Index tăng nhẹ gần 0,2 điểm, nghe thì như một phiên bình yên đúng không anh chị? Nhưng nhìn vào bên trong bảng điện: 189 mã giảm trong khi chỉ có 100 mã tăng, và tiền khớp lệnh trên sàn HOSE tụt xuống chưa đầy 9.800 tỷ đồng. Chỉ số đứng yên nhưng phần lớn cổ phiếu trong danh mục của anh chị lại bào nhẹ. Vậy câu hỏi lớn nhất hôm nay không phải là VN-Index tăng hay giảm bao nhiêu điểm, mà là thị trường thiếu tiền thế này thì dòng tiền ít ỏi đang trốn vào đâu, và chúng ta nên gồng tiếp hay chủ động thu hẹp vị thế? Cùng em Sơn rà soát kỹ từng số liệu trong phiên hôm nay nhé.",
+      "chen_hinh": "Chart VN-Index ngày 13/11 kèm bảng thanh khoản khớp lệnh 9.772 tỷ và độ rộng 100 tăng / 189 giảm."
+     },
+     {
+      "ten": "Đối chiếu dự báo",
+      "phut": 1.0,
+      "loi_thoai": "Trước khi đi vào chi tiết, em nhìn lại những mốc em đã nói như thường lệ. Hôm nay không có dòng dự báo nào vừa chạm hạn. Hệ thống NSI vẫn đang mở 10 vị thế theo dõi. Trong đó, VN-Index đã có phiên thứ 4 liên tiếp giữ vững trên mốc 1.692 điểm và phiên thứ 3 giữ trên mốc quan trọng 1.715 điểm. Cổ phiếu SSI vẫn đang neo tốt trên mốc 19,65 điểm, HPG giữ vững nền 20,35 điểm, còn FPT sau nhịp bị xả phiên qua thì hôm nay đã rút chân giữ đúng mốc 49,1 điểm. Tất cả các mốc kỹ thuật này vẫn đang phát huy đúng vai trò hỗ trợ như em đã chia sẻ.",
+      "chen_hinh": "Bảng danh sách sổ dự báo đang mở với các mốc VN-Index 1.715,21, SSI 19,65, FPT 49,45, CTD 70,33."
+     },
+     {
+      "ten": "Thế giới",
+      "phut": 2.0,
+      "loi_thoai": "Nhìn ra bức tranh liên thị trường, có mấy biến số anh chị cần để ý. Đêm qua chứng khoán Mỹ giảm nhẹ, Dow Jones mất 0,36%, S&P 500 giảm 0,35% còn Nasdaq giảm 0,39%. Chỉ số đo rủi ro VIX nhích lên 18,7 điểm sau thông tin lãnh đạo doanh nghiệp công nghệ lớn rời ghế. Nhưng kênh truyền dẫn trực tiếp nhất sang Việt Nam lúc này vẫn là chỉ số đồng USD và lợi suất trái phiếu. DXY chiều nay đang chạy ở mức 103,138 điểm, rất gần sát mốc cao nhất 20 phiên là 103,17 điểm. Lợi suất TPCP Mỹ 10 năm đứng ở mức 5,103%. DXY neo cao liên tục là lý do vì sao tỷ giá USD/VND chưa thể hạ nhiệt ngay, hôm nay ghi nhận quanh 25.674 đồng. Ở chiều ngược lại, giá dầu Brent chiều nay giao dịch quanh 96,11 USD/thùng, hạ nhiệt đáng kể so với đỉnh 3 tháng. Giá dầu giảm giúp bớt áp lực lạm phát đầu vào cho nền kinh tế, nhưng nó cũng khiến nhóm cổ phiếu dầu khí trong nước thiếu đi sức bật ngắn hạn.",
+      "chen_hinh": "Bảng thống kê liên thị trường: DXY 103.138, US10Y 5.103%, Brent 96.11 USD, Dow Jones, S&P 500."
+     },
+     {
+      "ten": "Thị trường Việt Nam",
+      "phut": 2.5,
+      "loi_thoai": "Quay trở lại với thị trường trong nước. Hôm nay tổng giá trị giao dịch trên HOSE đạt khoảng 15.138 tỷ đồng. Nghe con số hơn 15.000 tỷ thì có vẻ ổn, nhưng anh chị bóc tách ra sẽ thấy: giao dịch thỏa thuận đã chiếm tới hơn 5.365 tỷ đồng, tương đương 35,4% tổng thanh khoản. Con số này phóng đại quy mô thực tế. Thanh khoản khớp lệnh thực sự của nhà đầu tư chúng ta hôm nay chỉ đạt 9.772 tỷ đồng. So với trung bình 20 phiên là khoảng 12.489 tỷ, con số hôm nay chỉ đạt 0,78 lần, tức là thấp hơn trung bình tới hơn một phần tư. Khi tiền khớp lệnh dưới 10.000 tỷ, thị trường xác nhận trạng thái thiếu tiền. Khối ngoại hôm nay quay lại mua ròng nhẹ 320,6 tỷ đồng sau phiên xả mạnh hôm qua. Điểm đáng chú ý là họ mua tập trung rất mạnh vào VIX với hơn 308 tỷ, POW gần 86 tỷ, VJC và HDB hơn 57 tỷ. Ngược lại, họ tiếp tục trút hàng tại FPT với giá trị bán ròng hơn 221 tỷ đồng, cộng với GMD hơn 56 tỷ. Tự doanh phiên hôm qua ngày 12/11 ghi nhận mua ròng hơn 305 tỷ đồng, tập trung vào GMD, REE và NLG.",
+      "chen_hinh": "Biểu đồ thanh khoản HOSE so sánh giữa Khớp lệnh (9.772B) và Thỏa thuận (5.365B); Bảng top mua bán ròng Khối ngoại."
+     },
+     {
+      "ten": "Index thật sự giảm/tăng bao nhiêu",
+      "phut": 1.5,
+      "loi_thoai": "Nhiều anh chị nhìn chỉ số tăng nhẹ 0,18 điểm thì bảo thị trường xanh. Nhưng em hay nói với anh chị rồi, phải bóc tách xem điểm số đến từ đâu. Hôm nay nhóm Vin gần như đóng góp bằng 0,0 điểm. Phần còn lại của thị trường đóng góp đúng cộng 0,18 điểm. Nhóm đỡ điểm chính cho Index hôm nay là STB kéo cộng 0,59 điểm, TCB cộng 0,43 điểm, VJC cộng 0,3 điểm, VPB cộng 0,27 điểm và POW cộng 0,19 điểm. Ở chiều ngược lại, BID lấy đi 0,26 điểm, VNM mất 0,17 điểm, GAS mất 0,16 điểm. Không có cổ phiếu nào làm méo lệch chỉ số quá đà. Nhưng sự chênh lệch nằm ở độ rộng: 189 mã đỏ so với 100 mã xanh. Nghĩa là cứ 1 mã tăng thì có gần 2 mã giảm. Chỉ số xanh nhẹ là nhờ vài mã ngân hàng và trụ lẻ đỡ đần, còn đa số các nhóm cổ phiếu vừa và nhỏ vẫn chịu áp lực rỉ đọt lùi dần.",
+      "chen_hinh": "Bảng tác động điểm số Top 5 kéo tăng (STB, TCB, VJC, VPB, POW) và Top 5 kéo giảm (BID, VNM, GAS, DMX, VCB)."
+     },
+     {
+      "ten": "Bản đồ kỹ thuật",
+      "phut": 2.0,
+      "loi_thoai": "Về mặt kỹ thuật, VN-Index hôm nay đóng cửa tại 1.734 điểm, tiếp tục nằm trọn trong vùng kiểm tra then chốt 1.715 đến 1.741 điểm. Đây là vùng giá được hệ thống NSI đánh giá cực kỳ mạnh với rất mạnh và 5 lần chạm thực tế trong quá khứ, hội tụ cả chân nến tăng mạnh, vùng khối lượng lớn và các đỉnh đáy cũ. Mốc quan trọng nhất mà em muốn anh chị ghi nhớ cho các phiên tới là bờ dưới của vùng này: mốc 1.715 điểm. Trường hợp CẦN thiết để giữ nhịp cho thị trường là chỉ số phải tiếp tục đóng cửa trên 1.715 điểm. Nếu giữ được mốc này, thị trường sẽ duy trì trạng thái tích lũy cân bằng, tạo không gian cho các cổ phiếu có dòng tiền riêng đi ngược. Còn nếu xuất hiện một phiên bán mạnh đóng cửa thủng 1.715 điểm, chỉ số sẽ gãy trục cân bằng ngắn hạn và lùi về vùng hỗ trợ tiếp theo quanh 1.692 đến 1.696 điểm. Khi đó, áp lực bán sẽ lan rộng sang cả những mã đang neo nền cao. Ngược lại, điều kiện xác nhận tạo đáy phục hồi uy tín là Index phải bứt phá vượt hoàn toàn kháng cự 1.742 đến 1.770 điểm đi kèm thanh khoản khớp lệnh quay lại trên 12.500 tỷ đồng.",
+      "chen_hinh": "Chart kỹ thuật VN-Index thể hiện rõ khung vùng test 1.715–1.741 điểm và vùng hỗ trợ 1.692–1.696 điểm."
+     },
+     {
+      "ten": "Quét ngành",
+      "phut": 6.0,
+      "loi_thoai": "Bây giờ chúng ta cùng lướt qua các nhóm ngành theo đúng rổ theo dõi để xem dòng tiền đang hành xử thế nào. Nhóm Ngân hàng hôm nay phân hóa nhưng đóng vai trò là xương sống giữ nhịp. STB bứt phá ấn tượng nhất nhóm khi tăng 3,34%, đóng cửa 71,2 điểm, khối lượng đạt 1,17 lần trung bình. TCB cũng tăng 1,39% lên 21,85 điểm. HDB xanh nhẹ 0,44% lên 22,6. Ngược lại, BID giảm 0,78% xuống 31,85, VCB giảm nhẹ 0,19% xuống 53,8. Nhìn chung nhóm ngân hàng đa số đã lấy lại hoặc duy trì trên MA10 và MA20, đóng vai trò gánh điểm chính khi thị trường thiếu tiền. Nhóm Chứng khoán – thước đo độ nhạy của thị trường – hôm nay vận động trầm lắng. SSI giảm nhẹ 0,25% đóng cửa 20,2 điểm. VCI giảm 1,01% về 19,65. HCM giảm 1,08% xuống 22,95 điểm và đang test vùng hỗ trợ cứng 22,9. VND và VIX giữ tham chiếu. Điểm chung của nhóm chứng khoán hôm nay là thanh khoản rất thấp, như SSI khối lượng chỉ bằng một nửa trung bình 20 phiên. Tiền chưa vào đuổi nhưng bên bán cũng dừng ép giá. Nhóm Bất động sản ghi nhận sự phân hóa lớn. Điểm sáng nhất là NLG tăng hơn 2,8% lên 25,0 điểm nhờ thông tin được thêm vào rổ MSCI, khối lượng nổ gấp gần 2 lần trung bình 20 phiên và đang test lại đường MA200. KDH tăng 0,96% lên 15,7. Các mã trụ như VHM, VIC, VRE đi ngang tham chiếu. Ngược lại, PDR giảm 2,54% xuống 11,5, DIG giảm 2,39% về 10,2. Đặc biệt cá biệt có TIG giảm sàn mốc 2,7 điểm với khối lượng kỷ lục 26 lần trung bình do áp lực riêng. Nhóm Thép tiếp tục trạng thái siết nền. HPG đóng cửa tham chiếu 21,05 điểm, thanh khoản chỉ bằng 0,47 lần trung bình 20 phiên. HSG giảm 1,36% xuống 10,9, NKG giảm 1,98% về 12,35. Nhóm thép tiền vào rất ít nhưng HPG giữ được mốc 20,35–20,9 điểm vẫn là điểm tựa an toàn. Nhóm Khu công nghiệp ghi nhận SZC tăng 1,71% lên 20,85 điểm. Ngược lại IDC giảm 1,96% về 35,0, BCM giảm 1,85% xuống 37,15. KBC lùi nhẹ 0,37% về 26,8 điểm. Dòng tiền nhóm này vẫn mang tính tỉa đậu ngắn hạn. Nhóm Đầu tư công hôm nay chứng kiến cú bứt phá rất khỏe của CTD khi tăng 3,4% leo lên mốc 76,0 điểm – đỉnh mới trong nhịp này, khối lượng nổ gấp 2,8 lần trung bình. Các mã hạ tầng khác thì chững lại: VCG giảm 2,89% xuống 15,1, CII giảm 2,82% về 13,8, HHV giảm 1,64% xuống 9,59. Nhóm Dầu khí chịu áp lực từ giá dầu thế giới lùi sâu. GAS giảm 0,68% về 72,7, BSR giảm 0,59% xuống 25,35, PVD giảm 0,91% về 16,35. Chỉ duy nhất PVS xanh nhẹ 1,06% lên 28,7 điểm và PVT tăng 0,96% lên 21,1. Nhóm Bán lẻ – Tiêu dùng không có nhiều sóng gió. MWG, MSN, PNJ giữ nguyên tham chiếu. DGW nhích nhẹ 0,13% lên 39,5. Nhóm Vận tải cảng biển có GMD bật tăng 2,42% lên 55,0 điểm với khối lượng nổ 2,4 lần trung bình, bất chấp việc bị khối ngoại bán ròng. HAH giữ 48,1 điểm. Nhóm Phân bón – Hóa chất suy yếu nhẹ: DCM giảm 1,47% về 30,2, DPM giữ tham chiếu 19,55, DGC giảm 0,46% về 32,7 điểm. Nhóm ngóc ngách Thủy sản – Dệt may có tín hiệu tiền vào riêng lẻ: VHC tăng 2,4% lên 51,2 điểm, MSH tăng 2,35% lên 34,8 điểm. Nhóm Điện – Năng lượng ghi nhận POW bứt phá 3,57% lên 13,05 điểm nhờ khối lượng đột biến gấp 3,5 lần trung bình và ngoại mua ròng 86 tỷ. REE cũng tăng 1,22% lên 49,9 điểm. Cuối cùng, nhóm Công nghệ tiếp tục tìm điểm cân bằng. FPT xanh lại 1,11% lên 50,1 điểm dù bị ngoại xả hơn 221 tỷ. CTR giảm nhẹ 0,48% về 61,7, VGI xanh 0,96% lên 73,7 điểm.",
+      "chen_hinh": "Slide lướt qua bảng giá và đồ thị các nhóm: Ngân hàng, Chứng khoán, Bất động sản, Thép, Đầu tư công, Dầu khí, Bán lẻ, Công nghệ."
+     },
+     {
+      "ten": "Mã đáng nói",
+      "phut": 2.0,
+      "loi_thoai": "Trong danh mục quét vừa rồi, em muốn anh chị lưu ý kỹ 3 cổ phiếu có câu chuyện dòng tiền rất rõ nét hôm nay. Đầu tiên là CTD. Hôm nay CTD tăng 3,4% lên mốc 76,0 điểm, vươn lên đỉnh cao mới đi kèm khối lượng nổ 2,81 lần trung bình 20 phiên. CTD đã vượt hoàn toàn đường MA200 quanh mốc 70,35 điểm và duy trì đà tăng rất thanh thoát. Mốc theo dõi hỗ trợ ngắn hạn của CTD hiện tại dời lên vùng 72,67–74,95 điểm; chừng nào giữ trên mốc này thì cấu trúc tăng vượt trội vẫn được bảo toàn. Thứ hai là FPT. Mặc dù bị khối ngoại bán ròng dồn dập hơn 221 tỷ đồng hôm nay, FPT vẫn rút chân tăng 1,11% lên 50,1 điểm. Việc FPT bật lại từ đúng vùng đáy cũ 49,1 điểm cho thấy lực cầu nội bắt đáy quanh mốc này là tương đối chủ động. Kháng cự gần nhất của FPT là lấp gap 51,8 đến 52,8 điểm, thủng 49,1 thì cấu trúc phục hồi mới gãy hẳn. Cuối cùng là POW. Phiên hôm nay POW nổi sóng tăng 3,57% lên 13,05 điểm với thanh khoản bùng nổ gấp 3,5 lần trung bình và được ngoại gom hơn 86 tỷ. POW đang tiến thẳng vào vùng test kháng cự mạnh 13,1–13,48 điểm (nơi có đường MA200). Anh chị có hàng lưu ý vùng kháng cự này để quan sát lực áp đảo của bên bán.",
+      "chen_hinh": "Chart phân tích chi tiết 3 mã CTD, FPT, POW kèm các vùng hỗ trợ/kháng cự rõ ràng."
+     },
+     {
+      "ten": "Regime và phiên tới",
+      "phut": 1.0,
+      "loi_thoai": "Tổng kết lại, thị trường đang nằm trong trạng thái Rotation hay còn gọi là Xoay vòng phân hóa trong bối cảnh thiếu tiền. Khi tiền khớp lệnh toàn sàn chỉ dưới 10.000 tỷ, việc thị trường bứt phá đồng loạt là rất khó. Tiền sẽ chỉ tập trung tỉa vào từng mã riêng lẻ có câu chuyện hỗ trợ hoặc nội lực khỏe. Cho phiên ngày mai, yếu tố củng cố kịch bản tích lũy là thanh khoản khớp lệnh phải phục hồi lên trên 12.000 tỷ và độ rộng mở rộng trở lại. Ngược lại, yếu tố làm yếu thị trường là nếu khối ngoại quay lại xả ròng trên 500 tỷ hoặc thanh khoản hụt sâu dưới 9.000 tỷ. Mốc chìa khóa duy nhất em nhắc lại 3 lần trong video hôm nay: VN-Index phải giữ vững vùng hỗ trợ 1.715 điểm. Giữ 1.715 thì cổ phiếu khỏe vẫn có đường đi riêng; thủng 1.715 thì anh chị cần hạ bớt tỷ trọng gồng ngắn hạn.",
+      "chen_hinh": "Bảng tóm tắt Regime: Rotation/Divergence, Mốc chìa khóa 1.715 điểm và Kịch bản phiên tới."
+     },
+     {
+      "ten": "Chào",
+      "phut": 0.5,
+      "loi_thoai": "Cảm ơn anh chị đã dành thời gian theo dõi bản tin rà soát thị trường hôm nay. Anh chị bấm đăng ký kênh và để lại ý kiến dưới phần bình luận nhé. Xin chào và hẹn gặp lại anh chị trong bản tin ngày mai!",
+      "chen_hinh": "Màn hình Cảm ơn, Đăng ký kênh và Thông tin liên hệ."
+     }
+    ],
+    "tiktok": [
+     {
+      "tieu_de": "Dư nợ Margin lập kỷ lục 457.500 tỷ: Túi tiền người vay tiêu dùng hay gửi tiết kiệm chịu ảnh hưởng thế nào?",
+      "goc": "Từ số liệu dư nợ margin kỷ lục và tiền lãi 13.000 tỷ/quý trên thị trường chứng khoán để phân tích bức tranh mặt bằng lãi suất chung đến người dân.",
+      "nguong_chuyen": "ban_tin_sang",
+      "giay": 55,
+      "loi_thoai": "Dư nợ vay đòn bẩy margin trên thị trường vừa chạm kỷ lục 457.500 tỷ đồng, và mỗi quý nhà đầu tư đang phải trả tới 13.000 tỷ đồng tiền lãi vay. Con số này liên quan gì đến túi tiền của anh chị nếu không chơi chứng khoán? Rất liên quan đấy nhé! Khi lượng tiền vay đòn bẩy quá lớn gánh mức lãi suất huy động neo cao từ 7,8% đến 9%, nó xác nhận một thực tế: dư địa để các ngân hàng giảm thêm lãi suất cho vay là gần như không còn. Nhu cầu vốn cuối năm tăng cao khiến các nhà bancassurance và ngân hàng phải giữ nền lãi suất cao để hút tiền gửi. Điều này nghĩa là nếu anh chị chuẩn bị vay mua nhà, mua xe hay vay kinh doanh cuối năm, mặt bằng lãi suất vay sẽ khó có chuyện rẻ như trước. Còn nếu anh chị có tiền gửi tiết kiệm, đây lại là giai đoạn hưởng mức lãi suất tương đối tối ưu. Theo dõi ngay biến động thanh khoản để chủ động dòng tiền cá nhân nhé!",
+      "du_lieu_dung": [
+       "457.500 tỷ đồng",
+       "13.000 tỷ/quý",
+       "7,8-9%"
+      ]
+     },
+     {
+      "tieu_de": "NHNN bơm VND mua ngoại tệ, hạ lãi suất liên ngân hàng về 0.6%: Tiền mặt có bớt hiếm?",
+      "goc": "Từ sự kiện NHNN mua USD bơm VND giúp hạ lãi suất liên ngân hàng từ 6,1% về 0,6% giải thích bài toán thanh khoản hệ thống.",
+      "nguong_chuyen": "ban_tin_sang",
+      "giay": 50,
+      "loi_thoai": "Anh chị có biết tuần qua Ngân hàng Nhà nước đã thực hiện mua ngoại tệ giao ngay, trực tiếp bơm nguồn vốn VND dồi dào để hỗ trợ thanh khoản cho toàn hệ thống? Động thái này lập tức kéo lãi suất liên ngân hàng từ mức nóng 6,1% lùi sâu về chỉ còn 0,6%. Chuyện này chạm vào túi tiền anh chị thế nào? Khi thanh khoản tại các ngân hàng được giải tỏa cơn khát tiền mặt ngắn hạn, chi phí vốn giữa các tổ chức tài chính giảm xuống. Điều này giúp ngăn chặn làn sóng đua tăng lãi suất huy động cục bộ, giúp doanh nghiệp bớt áp lực chi phí tài chính cuối năm. Nhờ đó, dòng tiền kinh doanh của các doanh nghiệp sản xuất và các công ty chứng khoán duy trì được sự ổn định, giảm rủi ro thắt chặt thanh khoản đột ngột. Để ý xem tiếp theo lượng tiền mặt này có lan tỏa ra nền kinh tế thực trong quý cuối năm không nhé!",
+      "du_lieu_dung": [
+       "6,1%",
+       "0,6%"
+      ]
+     },
+     {
+      "tieu_de": "VN-Index đứng yên 1.735 điểm nhưng 189 mã đỏ: Thiếu tiền thì cổ phiếu đi về đâu?",
+      "goc": "Diễn biến phiên 13/11 với thanh khoản khớp lệnh chỉ 9.770 tỷ và sự phân hóa độ rộng để cảnh báo cách quản trị tài sản.",
+      "nguong_chuyen": "phien",
+      "giay": 55,
+      "loi_thoai": "VN-Index đóng cửa quanh 1.735 điểm, xanh nhẹ gần 0,2 điểm. Nghe thì có vẻ bình yên, nhưng sao tài khoản của nhiều anh chị vẫn lùi nhẹ? Lý do nằm ở chỗ: toàn sàn HOSE hôm nay có tới 189 mã giảm giá, gấp đôi số mã tăng. Và quan trọng nhất, giá trị khớp lệnh thực tế lùi xuống chưa đầy 9.770 tỷ đồng, thấp hơn trung bình 20 phiên tới hơn 20%. Thị trường chính thức bước vào trạng thái thiếu tiền! Khi tiền ít, dòng tiền không thể kéo tất cả cổ phiếu cùng tăng. Nó buộc phải phân hóa: chỉ tìm đến những mã có câu chuyện riêng như CTD hay NLG, còn lại các mã yếu hơn sẽ bị lùi dần vì bên mua dừng đuổi giá. Bài học cho túi tiền của anh chị giai đoạn này là gì? Đừng thấy chỉ số đứng yên mà chủ quan. Hãy rà soát ngay danh mục, cơ cấu bỏ những mã thiếu thanh khoản và giữ tiền mặt ở mức an toàn. Mốc hỗ trợ quan trọng của Index là 1.715 điểm, cùng em theo dõi sát nhé!",
+      "du_lieu_dung": [
+       "1.735 điểm",
+       "189 mã giảm",
+       "9.770 tỷ",
+       "1.715 điểm"
+      ]
+     }
+    ]
+   },
+   "model": "gemini-3.6-flash",
+   "nhan": "Bản 1"
+  }
+ ],
+ "viet_lai": [],
+ "trang_thai_chay": "mot_phan",
+ "ai": {
+  "models": [
+   "gemini-3.1-pro-preview",
+   "gemini-3.8-flash",
+   "gemini-3.7-flash",
+   "gemini-3.6-flash",
+   "gemini-3.5-flash",
+   "gemini-3.5-flash-lite",
+   "gemini-3.1-flash-lite"
+  ],
+  "so_luot": 1,
+  "token_vao": 66091,
+  "token_ra": 10393,
+  "nhat_ky": [
+   "08:21:22 gemini-3.1-pro-preview 0s — HTTP 429: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+   "08:21:33 gemini-3.8-flash 3s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:21:56 gemini-3.8-flash 3s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:22:43 gemini-3.8-flash 8s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:24:24 gemini-3.7-flash 41s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:29:44 gemini-3.7-flash 300s — mạng: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300)",
+   "08:29:59 gemini-3.7-flash 4s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:33:01 gemini-3.8-flash 2s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:33:47 gemini-3.8-flash 27s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:34:29 gemini-3.8-flash 1s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:35:36 gemini-3.7-flash 8s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:36:00 gemini-3.7-flash 4s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:40:45 gemini-3.7-flash 245s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:42:54 gemini-3.6-flash 69s — ok, ra 10393 token",
+   "08:44:14 gemini-3.8-flash 80s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:48:29 gemini-3.8-flash 236s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:49:13 gemini-3.8-flash 4s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:50:15 gemini-3.7-flash 2s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:50:36 gemini-3.7-flash 1s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "08:51:19 gemini-3.7-flash 3s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } "
+  ]
+ },
+ "xong_luc": "2026-11-13T15:52+07:00",
+ "chay_giay": 1884
 }

@@ -1,0 +1,139 @@
+{
+ "ngay": "2026-11-16",
+ "ban_goc": "cach_1_luot",
+ "nguoi_kiem": "Claude",
+ "kiem_tra": [
+  "Bản Gemini ĐẠT: gemini-3.8-flash, 3.054 chữ, đủ 10 phần, loi rỗng → chế độ kiểm.",
+  "Số VN-Index, breadth, thanh khoản (khớp 8.541 tỷ, 0,68 TB20, thỏa thuận 28%), khối ngoại, đóng góp Vin 8,54 / còn lại −6,58 khớp FACT.",
+  "Đối chiếu dự báo khớp so_du_bao.vua_cham_hom_nay (3 ĐÚNG: VNI 1.692, SSI 19,2, HPG 20,35; 3 SAI: KDH 15,25, FPT 49,45, CTD 72,67).",
+  "Bỏ câu 'tuyên bố diều hâu của Fed rạng sáng nay' — không có trong FACT (bịa tin). US10Y là số lúc 14/11 (phiên Mỹ cuối tuần), không phải 'đêm qua'.",
+  "Brent 'giảm hơn 12% trong 20 phiên' không có căn cứ; FACT chỉ có đỉnh 20 phiên 117,64 → 96,08 thấp hơn ~18%.",
+  "Câu 'áp lực ngoại biên giải thích vì sao khối ngoại e dè' là nhân quả + trái số (ngoại mua ròng 20,6 tỷ) → đổi thành áp lực cần theo dõi.",
+  "Gap VIC 234,5 và gap VIX 12,6 không có trong FACT; VIX thủng 12,59 rồi 'lấp gap 12,6' sai thứ tự giá → thay bằng HT kế tiếp có trong FACT.",
+  "Bỏ 'điểm dừng lỗ' LPB 34,55 (không có căn cứ), FPT 48,0 (FPT không có HT dưới 49,1), CTD 68,0; bỏ 'mục tiêu'; bỏ câu 'anh chị đang cầm phải quản trị rủi ro ngay' (hô bán).",
+  "FPT không lập đáy mới hôm nay (đóng 49,4 > đáy 20 phiên 49,1 ngày 13/11); 'xả kỷ lục' không có căn cứ → 'mạnh nhất sàn'. DPG 'áp lực giải chấp' không có căn cứ → bỏ.",
+  "Bỏ 'đèn NSI' trên sóng và cách gọi 'vùng 5 sao'. Regime Rotation/Divergence giữ nguyên: breadth 97/216, khớp 0,68 TB20, VIC gánh điểm — hợp lý, nhưng đây mới một phiên.",
+  "Breadth hai nguồn lệch nhẹ: 97/216 (chính) và 102/220 (đếm đối chiếu); giữ số chính.",
+  "Không kiểm được với FACT: giá MBB, VPB, SHB, VCI, BSI, VHM, NLG, DXG, PDR, DIG, HSG, IDC, SZC, VCG, CII, DPG, PVS, PLX, DMX, MWG, HAH, DPM, BFC, CSV, TNG, NT2, CTR và tin NKG (người nhà Chủ tịch mua 5 triệu cp), PHR (mảng cốt lõi −96%) — anh tự soát trước khi lên sóng.",
+  "Tự doanh mới tới 12/11 — lời thoại đã nói rõ, ổn."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "ky_thuat_chi_so.nguon_goc",
+   "gia_tri": "Vùng 1.715,21–1.741,37 với 5 lần chạm, tập trung chân nến tăng mạnh, vùng khối lượng lớn, hợp lưu giữa đáy cũ và đỉnh cũ."
+  },
+  {
+   "duong_dan": "regime.so_voi_den_nsi",
+   "gia_tri": ""
+  },
+  {
+   "duong_dan": "nganh[1].ma[1].cau_truc",
+   "gia_tri": "Giảm 1,92% về 12,8, mất MA10, thanh khoản 0,66 TB20."
+  },
+  {
+   "duong_dan": "nganh[1].ma[1].thung_thi",
+   "gia_tri": "Thủng 12,59 thì hỗ trợ kế tiếp là vùng 12,25–12,35."
+  },
+  {
+   "duong_dan": "nganh[2].ma[0].thung_thi",
+   "gia_tri": "Thủng 242,8 thì hỗ trợ kế tiếp là vùng 235,6–242,0 (MA50)."
+  },
+  {
+   "duong_dan": "nganh[0].ma[2].sl",
+   "gia_tri": null
+  },
+  {
+   "duong_dan": "nganh[0].ma[2].thung_thi",
+   "gia_tri": "Thủng 37,0 thì nhịp nảy hôm nay thành bẫy tăng giá; hỗ trợ kế tiếp là đáy 20 phiên 33,9, rủi ro rộng hơn chuẩn 7%."
+  },
+  {
+   "duong_dan": "nganh[13].ma[0].sl",
+   "gia_tri": null
+  },
+  {
+   "duong_dan": "nganh[13].ma[0].thung_thi",
+   "gia_tri": "Thủng 49,1 thì FPT không còn vùng hỗ trợ gần trong dữ liệu — chưa đủ dữ liệu để xác định mốc kế tiếp."
+  },
+  {
+   "duong_dan": "nganh[13].nhan_dinh",
+   "gia_tri": "Khối ngoại bán ròng FPT 163 tỷ, mạnh nhất sàn; FPT áp sát đáy 20 phiên 49,1 nhưng chưa thủng."
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "Tuyên bố diều hâu từ các quan chức Fed rạng sáng nay làm thị trường tin rằng lãi suất Mỹ sẽ còn neo cao lâu hơn. Kênh truyền dẫn lập tức đập vào tỷ giá:",
+   "thay": "Kênh truyền dẫn cần theo dõi là tỷ giá:"
+  },
+  {
+   "tim": "Lợi suất trái phiếu chính phủ Mỹ 10 năm đêm qua cũng nhích lên 5,15%",
+   "thay": "Lợi suất trái phiếu chính phủ Mỹ 10 năm, số chốt phiên Mỹ cuối tuần trước, nhích lên 5,15%"
+  },
+  {
+   "tim": "có nhích nhẹ nhưng tính chung 20 phiên vẫn giảm hơn 12%.",
+   "thay": "có nhích nhẹ nhưng vẫn thấp hơn đỉnh 20 phiên quanh 117,6 khoảng 18%."
+  },
+  {
+   "tim": "Tóm lại, áp lực ngoại biên chưa giảm nhiệt, giải thích vì sao khối ngoại vẫn còn e dè.",
+   "thay": "Tóm lại, áp lực ngoại biên chưa giảm nhiệt. Đây là áp lực cần theo dõi, chưa đủ để nói nó là nguyên nhân của phiên hôm nay, vì khối ngoại hôm nay vẫn mua ròng nhẹ."
+  },
+  {
+   "tim": "Đây là vùng em đánh giá đạt chuẩn rất mạnh tối đa.",
+   "thay": "Đây là vùng hỗ trợ mạnh nhất trên đồ thị lúc này."
+  },
+  {
+   "tim": "mốc em theo dõi là 37,0, nếu thủng 37 thì phiên bật hôm nay chỉ là nến nhiễu, điểm dừng lỗ kỹ thuật chuẩn quanh 34,55.",
+   "thay": "mốc em theo dõi là 37,0, nếu thủng 37 thì phiên bật hôm nay chỉ là nến nhiễu, hỗ trợ kế tiếp là đáy 20 phiên 33,9."
+  },
+  {
+   "tim": "thủng vùng này thì nguy cơ cao sẽ quay về lấp gap vùng 12,6 và test đáy 12,25.",
+   "thay": "thủng vùng này thì hỗ trợ kế tiếp là vùng 12,25 đến 12,35."
+  },
+  {
+   "tim": "nếu thủng 242,8 thì có thể quay về lấp gap 234,5, mục tiêu cản gần nhất là đỉnh cũ 251.",
+   "thay": "nếu thủng 242,8 thì hỗ trợ kế tiếp là vùng 235,6 đến 242, kháng cự kế tiếp là đỉnh 20 phiên 251."
+  },
+  {
+   "tim": "còn mục tiêu vượt cản là 21,44.",
+   "thay": "còn kháng cự kế tiếp là 21,44."
+  },
+  {
+   "tim": ", cho thấy nhóm xây dựng đang chịu áp lực giải chấp cục bộ.",
+   "thay": ", cho thấy nhóm xây dựng đang chịu áp lực bán mạnh."
+  },
+  {
+   "tim": "FPT bị khối ngoại xả ròng kỷ lục hơn 163 tỷ, giảm 1,4% về 49,4, lập đáy mới 20 phiên",
+   "thay": "FPT bị khối ngoại xả ròng hơn 163 tỷ, mạnh nhất sàn hôm nay, giảm 1,4% về 49,4, áp sát đáy 20 phiên 49,1"
+  },
+  {
+   "tim": "nếu thủng tiếp 49,1 thì FPT sẽ kích hoạt làn sóng cắt lỗ mới, điểm cắt lỗ kỹ thuật nên đặt quanh 48,0.",
+   "thay": "nếu thủng tiếp 49,1 thì FPT không còn vùng hỗ trợ gần trong dữ liệu, chưa đủ dữ liệu để xác định mốc kế tiếp."
+  },
+  {
+   "tim": "Thủng mốc 70,48 thì xu hướng tăng trung hạn chấm dứt, anh chị nào đang cầm phải quản trị rủi ro ngay với điểm dừng lỗ quanh 68,0, cách giá hiện tại khoảng 5,3%.",
+   "thay": "Thủng mốc 70,48 thì xu hướng tăng trung hạn bị đe dọa, hỗ trợ kế tiếp là vùng 68 đến 69,9."
+  },
+  {
+   "tim": "Đèn NSI của hệ thống vẫn duy trì màu CAM từ ngày 09 đến 13/11, cảnh báo chúng ta phải cực kỳ thận trọng, ưu tiên quản trị danh mục hơn là tìm kiếm cơ hội ngắn hạn. ",
+   "thay": "Mức rủi ro thị trường vẫn ở mức cần thận trọng, ưu tiên quản trị rủi ro hơn là tìm kiếm cơ hội ngắn hạn. "
+  }
+ ],
+ "slide": {
+  "cau_hoi": "Phân hóa lành mạnh để tạo đáy, hay bẫy neo trụ?",
+  "regime": "Rotation/Divergence — thiếu tiền",
+  "ma_dang_noi": [
+   "VIC",
+   "FPT",
+   "CTD"
+  ],
+  "ly_do": {
+   "VIC": "Một mình góp 8,05 điểm, ngoại mua ròng 117 tỷ, gánh toàn bộ điểm tăng của chỉ số.",
+   "FPT": "Ngoại bán ròng 163 tỷ, 17 phiên dưới MA10, áp sát đáy 49,1.",
+   "CTD": "Giảm 5,5% với khối lượng 1,43 lần, thủng 72,67 và lùi về vùng MA200."
+  },
+  "tieu_de_ma": {
+   "VIC": "trụ gánh chỉ số",
+   "FPT": "áp sát đáy 49,1",
+   "CTD": "gãy 72,67, về MA200"
+  }
+ }
+}

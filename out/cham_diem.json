@@ -1,32 +1,32 @@
 {
- "cap_nhat": "2026-11-15T08:15+07:00",
+ "cap_nhat": "2026-11-16T07:06+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 600,
-   "ty_le_dung": 45.5
+   "n": 618,
+   "ty_le_dung": 45.1
   },
   "phe_than_trong": {
-   "n": 397,
-   "ty_le_dung": 55.9
+   "n": 403,
+   "ty_le_dung": 56.1
   },
   "phe_vi_mo": {
-   "n": 488,
-   "ty_le_dung": 49.4
+   "n": 502,
+   "ty_le_dung": 49.0
   },
   "tab_web": {
-   "n": 706,
-   "ty_le_dung": 50.0
+   "n": 725,
+   "ty_le_dung": 49.9
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 781,
-   "ty_le_dung": 50.1
+   "n": 800,
+   "ty_le_dung": 50.0
   },
   "xac_minh_da_xac_minh": {
-   "n": 744,
+   "n": 763,
    "ty_le_dung": 50.1
   },
   "xac_minh_mot_nguon": {
@@ -39,327 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "VN-Index phục hồi vượt 1.770 điểm nhờ nhóm ngân hàng dẫn dắt",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "ACB",
-   "du_bao": 1,
-   "vuot_t0": 0.6,
-   "vuot_t4": 0.43,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "VN-Index phục hồi vượt 1.770 điểm nhờ nhóm ngân hàng dẫn dắt",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": 0.81,
-   "vuot_t4": 3.74,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Khối ngoại quay lại bán ròng gần 470 tỷ đồng trong phiên 23/10",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -0.57,
-   "vuot_t4": -3.43,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Lãi suất tiết kiệm tăng 11 tháng liên tiếp trước khi hạ nhiệt",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VNINDEX",
-   "du_bao": 1,
-   "vuot_t4": -1.83,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Quốc hội thảo luận sửa đổi các luật thuế và Luật Đấu thầu",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VNINDEX",
-   "du_bao": 1,
-   "vuot_t4": -1.83,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Giá dầu Brent vọt lên 115 USD/thùng do xung đột Trung Đông",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PVD",
-   "du_bao": 1,
-   "vuot_t0": 0.86,
-   "vuot_t4": -2.18,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Giá dầu Brent vọt lên 115 USD/thùng do xung đột Trung Đông",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PVS",
-   "du_bao": 1,
-   "vuot_t0": -0.02,
-   "vuot_t4": -3.74,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Giá vàng thế giới lao dốc, chênh lệch trong nước giãn rộng 16 triệu",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": 0.6,
-   "vuot_t4": -9.34,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Giá vàng thế giới lao dốc, chênh lệch trong nước giãn rộng 16 triệu",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "GAS",
-   "du_bao": 1,
-   "vuot_t0": 3.41,
-   "vuot_t4": 1.45,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Cổ phiếu VIC tăng hơn 11% sau hai phiên hỗ trợ nhóm Vingroup",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": 0.81,
-   "vuot_t4": 3.74,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Cổ phiếu VIC tăng hơn 11% sau hai phiên hỗ trợ nhóm Vingroup",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": -0.02,
-   "vuot_t4": -0.19,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Cổ phiếu công nghệ Mỹ bị bán tháo do lo ngại bong bóng AI",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": -1.16,
-   "vuot_t4": -5.71,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "SeABank giảm 15% mục tiêu lợi nhuận năm 2026 và đổi Chủ tịch HĐQT",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "SSB",
-   "du_bao": -1,
-   "vuot_t0": -3.91,
-   "vuot_t4": -7.78,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Techcombank đạt 28.900 tỷ lợi nhuận 9 tháng và xin lập ngân hàng mới",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -0.57,
-   "vuot_t4": -3.43,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Techcombank đạt 28.900 tỷ lợi nhuận 9 tháng và xin lập ngân hàng mới",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.67,
-   "vuot_t4": -0.69,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Khởi công siêu dự án Lotte Eco Smart City Thủ Thiêm 60.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PDR",
-   "du_bao": 1,
-   "vuot_t0": -3.11,
-   "vuot_t4": -5.16,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Khởi công siêu dự án Lotte Eco Smart City Thủ Thiêm 60.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.67,
-   "vuot_t4": -0.69,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Khởi công siêu dự án Lotte Eco Smart City Thủ Thiêm 60.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -0.53,
-   "vuot_t4": -0.27,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-24",
-   "tab": "web",
-   "chu_de": "Khởi công siêu dự án Lotte Eco Smart City Thủ Thiêm 60.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BID",
-   "du_bao": 1,
-   "vuot_t0": -0.86,
-   "vuot_t4": -0.65,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-10-24",
    "tab": "web",
@@ -5128,6 +4807,329 @@
     "lac_quan": null,
     "than_trong": true,
     "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "Lãi suất huy động dự báo giảm thêm, áp lực tỷ giá USD/VND hạ nhiệt",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "SSI",
+   "du_bao": 1,
+   "vuot_t0": -1.81,
+   "vuot_t4": -1.54,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "Lãi suất huy động dự báo giảm thêm, áp lực tỷ giá USD/VND hạ nhiệt",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "KDH",
+   "du_bao": 1,
+   "vuot_t0": 0.31,
+   "vuot_t4": 3.42,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "VN-Index giữ vùng 1.700 điểm, dòng tiền chờ tín hiệu xác nhận đáy",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": 0.41,
+   "vuot_t4": 0.37,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "VN-Index giữ vùng 1.700 điểm, dòng tiền chờ tín hiệu xác nhận đáy",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": 1.03,
+   "vuot_t4": -1.93,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "Fed giữ lãi suất 3.75-4%, Phố Wall thận trọng định giá lại nhóm AI",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": 1.03,
+   "vuot_t4": -1.93,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "BSR điều chỉnh tăng mạnh kế hoạch lợi nhuận 2026 lên gần 18.600 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BSR",
+   "du_bao": 1,
+   "vuot_t0": -0.5,
+   "vuot_t4": -3.98,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "POW báo lãi 9 tháng vượt 6 lần kế hoạch năm 2026 nhờ sản lượng điện",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": 2.26,
+   "vuot_t4": 5.11,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "9 ngân hàng thương mại xúc tiến kế hoạch mở ngân hàng con tại VIFC",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "VCB",
+   "du_bao": 1,
+   "vuot_t0": 0.64,
+   "vuot_t4": -0.18,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "9 ngân hàng thương mại xúc tiến kế hoạch mở ngân hàng con tại VIFC",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": 0.9,
+   "vuot_t4": -1.07,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "9 ngân hàng thương mại xúc tiến kế hoạch mở ngân hàng con tại VIFC",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": 0.41,
+   "vuot_t4": 0.37,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "Quỹ PYN Elite báo hiệu suất âm 14,68% do tỷ trọng FPT và STB",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "STB",
+   "du_bao": -1,
+   "vuot_t0": -1.5,
+   "vuot_t4": 1.16,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "Quỹ PYN Elite báo hiệu suất âm 14,68% do tỷ trọng FPT và STB",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": 1.03,
+   "vuot_t4": -1.93,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "Quỹ PYN Elite báo hiệu suất âm 14,68% do tỷ trọng FPT và STB",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.78,
+   "vuot_t4": -1.26,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "Chính phủ trình Quốc hội đầu tư 3 dự án cao tốc tổng vốn 162.393 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": 0.01,
+   "vuot_t4": -0.24,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "Chính phủ trình Quốc hội đầu tư 3 dự án cao tốc tổng vốn 162.393 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "VCG",
+   "du_bao": 1,
+   "vuot_t0": -2.27,
+   "vuot_t4": -2.82,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "Chính phủ trình Quốc hội đầu tư 3 dự án cao tốc tổng vốn 162.393 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.78,
+   "vuot_t4": -1.26,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "VinCons tuyển dụng quy mô lớn, Vinmec mở rộng cơ sở thứ 12",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": -2.1,
+   "vuot_t4": -0.39,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "VinCons tuyển dụng quy mô lớn, Vinmec mở rộng cơ sở thứ 12",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VIC",
+   "du_bao": 1,
+   "vuot_t0": 0.6,
+   "vuot_t4": 3.07,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-09",
+   "tab": "web",
+   "chu_de": "UBCKNN phạt 1,5 tỷ đồng cá nhân thao túng giá cổ phiếu",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "BCE",
+   "du_bao": -1,
+   "vuot_t0": -2.99,
+   "vuot_t4": -9.07,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
    }
   }
  ],

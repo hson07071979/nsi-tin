@@ -1,0 +1,250 @@
+{
+ "ngay": "2026-11-17",
+ "ban_goc": "cach_1_luot",
+ "kiem_tra": [
+  "Bản Gemini ĐẠT: gemini-3.8-flash, 3.414 chữ, đủ 10 phần, loi rỗng — chỉ kiểm, không viết lại.",
+  "Breadth hai nguồn lệch: 107/199/62 (HOSE) và đếm đối chiếu 110/207/62 — thoại dùng 107/199.",
+  "Tự doanh mới có tới phiên 16/11 (−33,7 tỷ); thoại đã nói rõ.",
+  "Nhân quả → tương quan: dầu→dầu khí (Brent hôm nay chỉ −0,71%), Nasdaq→công nghệ, tỷ giá→khối ngoại bán, khối ngoại→FPT thủng đáy.",
+  "Sai số liệu: 'nhóm chứng khoán neo giữ MA20' — SSI 19,85 < MA20 19,96, VCI 19,35 < MA20 19,48.",
+  "Sai: regime/thoại nói 'Điện giữ sắc xanh' — ngành Điện −1,47%, chỉ POW, NT2 tăng.",
+  "KDH: tin lợi nhuận NSI Tin đánh giá 'xấu' (doanh thu −83%), Gemini nói 'phản ứng tích cực trước tin tăng trưởng' → sửa.",
+  "Không có căn cứ, đã bỏ: 'hôm qua Vin kéo', 'midcap giữ nền ổn định' (trái breadth), 'vùng 1.715 đỡ nhịp rơi đầu tháng 11'.",
+  "Mốc sai vùng: POW 'cản 13,9–14,1' → 13,55–13,9; PVD 'thủng 15,43 phá đáy năm' → đáy 250 phiên 14,11; VCB 54,7 không phải MA20 (MA20 54,85).",
+  "Bỏ từ cấm trên sóng: 'mục tiêu' (11 chỗ), 'mốc dừng', 'SL', 'đèn NSI', 'tỷ trọng nhỏ'; bỏ câu hô 'không vội mua khi dao đang rơi'.",
+  "Regime giữ Rotation/Divergence nhưng yếu: breadth 1:2 và 8 mã sàn nghiêng về điều chỉnh diện rộng — đã thêm phản bác.",
+  "Sổ dự báo: 3 dòng đóng hôm nay (VNI 1.715 ĐÚNG, SSI 19,65 ĐÚNG, FPT 49,1 SAI) khớp so_du_bao.",
+  "Lượt kiểm khởi động muộn (17:15) nên xong sau 17:00."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "regime.ung_ho[1]",
+   "gia_tri": "Phân hóa: Dịch vụ tài chính +0,34%, POW và NT2 tăng dù ngành Điện −1,47%; Dầu khí −4,13% và Công nghệ −1,83% bị bán mạnh."
+  },
+  {
+   "duong_dan": "regime.phan_bac",
+   "gia_tri": [
+    "Khối ngoại bán ròng 359,5 tỷ.",
+    "VCB, BID, FPT phá đáy 20/60/250 phiên.",
+    "Breadth 107 tăng/199 giảm, 8 mã sàn — gần điều chỉnh diện rộng hơn là xoay vòng."
+   ]
+  },
+  {
+   "duong_dan": "the_gioi[3].he_qua_neu_vuot",
+   "gia_tri": "Brent −15,6% trong 20 phiên là áp lực lên kỳ vọng lợi nhuận nhóm dầu khí; trong phiên Brent chỉ −0,71% nên chưa đủ chứng minh là nguyên nhân trực tiếp."
+  },
+  {
+   "duong_dan": "the_gioi[4].he_qua_neu_vuot",
+   "gia_tri": "Nhóm công nghệ trong nước giảm cùng chiều (−1,83%); tương quan, chưa phải nhân quả."
+  },
+  {
+   "duong_dan": "doi_chieu_du_bao[2].nhan_xet",
+   "gia_tri": "FPT đóng cửa 48,5, thủng mốc 49,1 ngay phiên đầu; cùng phiên khối ngoại bán ròng 146,89 tỷ."
+  },
+  {
+   "duong_dan": "nganh[0].ma[0].xac_nhan",
+   "gia_tri": "Cần vượt lại 54,7 (biên dưới vùng kháng cự 54,7–56,13; MA20 54,85)."
+  },
+  {
+   "duong_dan": "nganh[1].nhan_dinh",
+   "gia_tri": "Giữ nền khá hơn chỉ số (ngành +0,34%), nhưng SSI, VCI vẫn dưới MA10 và MA20 — chưa có tín hiệu xác nhận đáy."
+  },
+  {
+   "duong_dan": "nganh[5].ma[0].thung_thi",
+   "gia_tri": "Thủng 70,48 (MA200 70,35 nằm sát) thì về vùng 68,0–69,9."
+  },
+  {
+   "duong_dan": "nganh[6].nhan_dinh",
+   "gia_tri": "Tâm điểm giảm của phiên, nhiều mã về đáy 20 phiên; Brent trong phiên chỉ −0,71% nên giá dầu chưa giải thích hết mức giảm."
+  },
+  {
+   "duong_dan": "nganh[6].ma[2].thung_thi",
+   "gia_tri": "Thủng 15,43 thì hướng về đáy 250 phiên 14,11."
+  },
+  {
+   "duong_dan": "nganh[13].nhan_dinh",
+   "gia_tri": "Giảm 1,83%; khối ngoại bán ròng FPT 146,89 tỷ, cùng chiều Nasdaq −2,49% đêm trước (tương quan, chưa phải nhân quả)."
+  },
+  {
+   "duong_dan": "xoay_vong",
+   "gia_tri": "Một phiên chưa đủ kết luận xoay vòng. POW, NT2, MSN, KDH giữ tốt hơn trong khi công nghệ, dầu khí bị bán mạnh; ngành Điện nói chung vẫn −1,47%. Chứng khoán giữ nền nhưng chưa xác nhận."
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "Em dự báo FPT giữ được đáy 49,1 nhưng hôm nay khối ngoại xả ròng hơn 146 tỷ khiến giá đóng cửa rơi về 48,5.",
+   "thay": "Em dự báo FPT giữ được đáy 49,1 nhưng hôm nay giá đóng cửa ở 48,5, cùng phiên khối ngoại bán ròng gần 147 tỷ."
+  },
+  {
+   "tim": "Kênh truyền dẫn ở đây rất trực diện: tỷ giá căng thẳng buộc Ngân hàng Nhà nước phải ưu tiên ổn định tiền tệ, tuần vừa rồi đã rút ròng hơn 25.200 tỷ qua OMO.",
+   "thay": "Kênh truyền dẫn cần theo dõi là tỷ giá và thanh khoản tiền đồng. Theo bản tin sáng, tuần 9 đến 13 tháng 11 Ngân hàng Nhà nước rút ròng hơn 25.200 tỷ."
+  },
+  {
+   "tim": "Hôm nay khối ngoại bán ròng gần 360 tỷ chính là biểu hiện của áp lực này.",
+   "thay": "Hôm nay khối ngoại bán ròng gần 360 tỷ. Diễn biến này cùng chiều với áp lực tỷ giá, nhưng một phiên chưa đủ chứng minh tỷ giá là nguyên nhân."
+  },
+  {
+   "tim": "Áp lực bán tháo cổ phiếu công nghệ bên Mỹ đã tác động tiêu cực đến tâm lý nhóm công nghệ trong nước phiên sáng nay.",
+   "thay": "Nhóm công nghệ trong nước hôm nay cũng giảm mạnh. Em coi đây là diễn biến cùng chiều với Mỹ, chưa đủ bằng chứng để nói là do Mỹ."
+  },
+  {
+   "tim": "Giá dầu Brent lúc kết phiên giao dịch quanh 91,78 USD một thùng, giảm mạnh hơn 15% trong 20 phiên vừa qua và đang lùi sát đáy cũ 91,49 USD.",
+   "thay": "Giá dầu Brent lúc 15h11 quanh 91,78 USD một thùng. Hôm nay dầu chỉ giảm khoảng 0,7%, nhưng tính 20 phiên thì đã giảm hơn 15% và đang sát đáy 20 phiên 91,49 USD."
+  },
+  {
+   "tim": "nhưng trên bảng điện thì cổ phiếu dầu khí chịu đòn ngay lập tức. GAS, BSR, PVS hôm nay rơi rất nặng.",
+   "thay": "nhưng trên bảng điện cổ phiếu dầu khí hôm nay giảm mạnh, GAS, BSR, PVS đều mất trên 3%. Dầu trong phiên chỉ giảm nhẹ, nên giá dầu chưa giải thích hết mức rơi này."
+  },
+  {
+   "tim": "nghĩa là thị trường đang ở trạng thái cực kỳ thiếu tiền.",
+   "thay": "nghĩa là thị trường đang thiếu tiền rõ rệt."
+  },
+  {
+   "tim": "Khối ngoại hành động rất rõ ràng: mã nào gãy cấu trúc thì họ dứt khoát hạ tỷ trọng, mã nào có câu chuyện riêng hoặc định giá rẻ thì họ vẫn túc tắc gom vào.",
+   "thay": "Khối ngoại bán không chỉ ở mã gãy cấu trúc như FPT, VCB, mà cả STB, mã đang khỏe nhất nhóm ngân hàng. Nên từ một phiên, em chưa đọc ra quy luật rõ ràng."
+  },
+  {
+   "tim": "Hôm qua thị trường được nhóm Vin kéo, thì hôm nay nhóm Vin gần như trung tính.",
+   "thay": "Hôm nay nhóm Vin gần như trung tính."
+  },
+  {
+   "tim": "Như vậy, thị trường hôm nay chịu tác động kép: một bên là nhóm dầu khí bị ảnh hưởng bởi giá hàng hóa thế giới, một bên là các cổ phiếu trụ lớn bị khối ngoại xả ròng. Tuy nhiên, phần còn lại của thị trường không có hiện tượng hoảng loạn bán tháo, các nhóm midcap vẫn giữ được nền giá tương đối ổn định.",
+   "thay": "Như vậy, lực đè hôm nay đến từ hai nhóm: dầu khí và trụ ngân hàng quốc doanh, trong đó VCB còn bị khối ngoại bán ròng hơn 100 tỷ. Nhưng điểm giảm không chỉ do vài trụ: số mã giảm gấp đôi số mã tăng. Chỉ có 8 mã sàn, nên em chưa thấy dấu hiệu bán tháo hoảng loạn."
+  },
+  {
+   "tim": "Đây là vùng hỗ trợ cực mạnh rất mạnh trong hệ thống dữ liệu, nơi có 5 lần chạm pivot thành công,",
+   "thay": "Đây là vùng hỗ trợ rất mạnh trong hệ thống dữ liệu, nơi giá đã chạm 5 lần,"
+  },
+  {
+   "tim": "Bởi vì đây chính là cái đệm đỡ nhịp rơi hồi đầu tháng 11.",
+   "thay": "Bởi vì đây là nơi trùng đỉnh cũ, đáy cũ và vùng khối lượng giao dịch lớn."
+  },
+  {
+   "tim": "tức là phải đạt trên 12.000 tỷ đồng.",
+   "thay": "tức là khoảng 12.300 tỷ đồng."
+  },
+  {
+   "tim": "mục tiêu hồi kỹ thuật chỉ quanh 54,7",
+   "thay": "kháng cự kế tiếp quanh 54,7"
+  },
+  {
+   "tim": "mục tiêu hướng lên vùng cản 74,2",
+   "thay": "kháng cự kế tiếp là vùng 72,3 đến 74,2"
+  },
+  {
+   "tim": "Hôm nay toàn ngành tăng 0,34%, phản ứng rất tích cực trước đà giảm của chỉ số.",
+   "thay": "Hôm nay ngành dịch vụ tài chính tăng 0,34%, khá hơn chỉ số."
+  },
+  {
+   "tim": "mốc dừng kỹ thuật quanh 19,2",
+   "thay": "hỗ trợ kế tiếp quanh 19,2"
+  },
+  {
+   "tim": "mục tiêu hồi phục quanh 20,1",
+   "thay": "kháng cự kế tiếp quanh 20,1"
+  },
+  {
+   "tim": "nếu giữ được thì mục tiêu là vùng 13,45 đến 13,8",
+   "thay": "kháng cự kế tiếp là vùng 13,45 đến 13,8"
+  },
+  {
+   "tim": "mục tiêu ngắn hạn quanh 24,0.",
+   "thay": "kháng cự kế tiếp quanh 23,6 đến 24,0."
+  },
+  {
+   "tim": "Nhóm chứng khoán không bị bán tháo mà neo giữ được MA20 chính là tín hiệu cho thấy tâm lý dòng tiền nội chưa hề hoảng loạn.",
+   "thay": "Nhóm chứng khoán không bị bán tháo, nhưng SSI và VCI vẫn nằm dưới MA10 và MA20. Nên đây mới là giữ nền, chưa phải tín hiệu xác nhận tạo đáy."
+  },
+  {
+   "tim": "KDH bật tăng mạnh 3,64% lên 15,65 nhờ khối ngoại mua ròng hơn 44 tỷ và thông tin lợi nhuận; mốc theo dõi là 15,25, mục tiêu ngắn hạn là vùng đỉnh 16,0.",
+   "thay": "KDH bật tăng mạnh 3,64% lên 15,65, khối ngoại mua ròng hơn 44 tỷ; mốc theo dõi là 15,25, kháng cự kế tiếp là vùng đỉnh 16,0."
+  },
+  {
+   "tim": "cho thấy áp lực bán ở bất động sản thương mại đã hạ nhiệt đáng kể.",
+   "thay": "nhưng cả ngành bất động sản vẫn giảm 0,2%, nên chưa đủ để nói áp lực bán đã hạ nhiệt."
+  },
+  {
+   "tim": "còn mục tiêu hồi phục là vùng 21,4 đến 22,0",
+   "thay": "còn kháng cự kế tiếp là vùng 21,4 đến 22,0"
+  },
+  {
+   "tim": "mục tiêu cản cũ quanh 12,75 đến 13,0",
+   "thay": "kháng cự kế tiếp quanh 12,75 đến 13,0"
+  },
+  {
+   "tim": "mốc theo dõi là 70,5, mục tiêu là 74,7.",
+   "thay": "mốc theo dõi là 70,5, kháng cự kế tiếp là 74,7."
+  },
+  {
+   "tim": "Cả ngành giảm tới 4,13% do tác động từ giá dầu thế giới.",
+   "thay": "Cả ngành giảm tới 4,13%, trong khi Brent hôm nay chỉ giảm khoảng 0,7%."
+  },
+  {
+   "tim": "mở gap giảm và thủng MA10, mốc theo dõi là 69,9.",
+   "thay": "mở gap giảm, đã 12 phiên nằm dưới MA10, mốc theo dõi là 69,9."
+  },
+  {
+   "tim": "anh chị nào có ý định bắt đáy thì tuyệt đối phải chờ tín hiệu cân bằng của giá dầu thế giới, không vội vàng mua khi dao đang rơi.",
+   "thay": "tín hiệu cân bằng đầu tiên cần thấy là giá ngừng tạo đáy mới, ví dụ GAS lấp lại gap 72,6."
+  },
+  {
+   "tim": "mốc theo dõi là 70,2, mục tiêu là 74,4.",
+   "thay": "mốc theo dõi là 70,2, kháng cự kế tiếp là 74,4."
+  },
+  {
+   "tim": "anh chị chỉ nên theo dõi tỷ trọng nhỏ.",
+   "thay": "em chỉ để trong danh sách theo dõi."
+  },
+  {
+   "tim": "hôm nay bị bán rất rát do ảnh hưởng từ đà giảm của Nasdaq và áp lực xả ròng của khối ngoại.",
+   "thay": "hôm nay giảm 1,83%, cùng chiều với Nasdaq đêm qua và khối ngoại bán ròng FPT."
+  },
+  {
+   "tim": "Khi thị trường thiếu tiền và bất ổn, dòng tiền có xu hướng tìm đến cổ phiếu phòng thủ, định giá rẻ với P/B chỉ 0,91 lần.",
+   "thay": "Định giá P/B khoảng 0,91 lần. Nhưng ngành điện nói chung hôm nay vẫn giảm gần 1,5%, nên một phiên của POW chưa đủ để nói dòng tiền đã xoay sang nhóm điện."
+  },
+  {
+   "tim": "còn nếu vượt dứt khoát MA200 thì mục tiêu kế tiếp là vùng cản 13,9 đến 14,1.",
+   "thay": "còn nếu vượt dứt khoát MA200 thì kháng cự kế tiếp là vùng 13,55 đến 13,9."
+  },
+  {
+   "tim": "Cổ phiếu phản ứng tích cực trước thông tin lợi nhuận dự báo năm nay tăng trưởng, bứt phá khỏi nền MA50.",
+   "thay": "Tin gần đây là Khang Điền dự báo lãi ròng khoảng 1.540 tỷ, dù doanh thu thuần giảm 83%, nên em không coi tin này là lý do chắc chắn của phiên tăng. Về kỹ thuật, giá đã nằm trên MA10, MA20 và MA50."
+  },
+  {
+   "tim": "thủng mốc này thì SL quanh 14,7; nếu duy trì đà tăng thì mục tiêu ngắn hạn là vùng đỉnh cũ quanh 16,0.",
+   "thay": "thủng mốc này thì hỗ trợ kế tiếp quanh 14,7; kháng cự kế tiếp là vùng đỉnh cũ quanh 16,0."
+  },
+  {
+   "tim": "Anh chị đang cầm FPT cần hết sức kỷ luật quản trị rủi ro theo đúng nguyên tắc.",
+   "thay": "Với FPT, mốc 48,5 là điều kiện vô hiệu hóa gần nhất cần theo dõi."
+  },
+  {
+   "tim": "Đèn thị trường NSI hiện tại vẫn giữ màu CAM từ ngày 10 tháng 11 đến nay, cảnh báo rủi ro ở mức trung bình và thanh khoản thấp.",
+   "thay": "Rủi ro thị trường em đánh giá ở mức trung bình, thanh khoản thấp."
+  },
+  {
+   "tim": "Thị trường thiếu tiền thì không thể kéo đồng loạt, tiền lớn sẽ rút khỏi những mã bị khối ngoại xả hoặc chịu ảnh hưởng tiêu cực từ hàng hóa, để xoay sang phòng thủ ở nhóm điện, bán lẻ thiết yếu và chứng khoán giữ nền.",
+   "thay": "Thiếu tiền thì khó tăng đồng loạt. Hôm nay POW, MSN và nhóm chứng khoán giữ tốt hơn, nhưng mới một phiên, chưa đủ để nói dòng tiền đã xoay hẳn. Bằng chứng trái chiều là số mã giảm gấp đôi số mã tăng, nghiêng về một phiên điều chỉnh diện rộng hơn là xoay vòng."
+  }
+ ],
+ "slide": {
+  "cau_hoi": "Bán diện rộng hay chỉ ép trụ khi tiền co cụm?",
+  "regime": "Phân hóa trong thiếu tiền",
+  "ma_dang_noi": [
+   "POW",
+   "KDH",
+   "FPT"
+  ],
+  "ly_do": {
+   "POW": "Tăng 3,1% với khối lượng gấp 2,8 lần TB20, khối ngoại mua ròng, áp sát MA200 13,39.",
+   "KDH": "Tăng 3,6%, nằm trên MA10/20/50, khối ngoại mua ròng 44 tỷ dù tin lợi nhuận không tích cực.",
+   "FPT": "Thủng đáy 49,1, đóng 48,5 tại đáy 250 phiên, khối ngoại bán ròng 147 tỷ."
+  },
+  "tieu_de_ma": {
+   "POW": "áp sát MA200",
+   "KDH": "trên MA50, chờ 16,0",
+   "FPT": "thủng đáy 49,1"
+  }
+ }
+}

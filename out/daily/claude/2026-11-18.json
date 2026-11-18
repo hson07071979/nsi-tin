@@ -1,0 +1,233 @@
+{
+ "ngay": "2026-11-18",
+ "ban_goc": "cach_1_luot",
+ "kiem_tra": [
+  "Bản Gemini ĐẠT: 3.416 chữ, đủ 10 phần, model gemini-3.8-flash (gemini-3.1-pro bị 429 hết quota).",
+  "Breadth hai nguồn lệch: 61 tăng/267 giảm (dùng trong bài) và đếm đối chiếu 64/272; số đứng giá cùng là 49.",
+  "Tỷ giá: trung tâm 25.652 là kỷ lục (bản tin 7h) nhưng USD/VND thị trường 25.705, −0,19% lúc 11:27 (bản 7h ghi 25.753); bài cũ nói 'tỷ giá căng' một chiều, đã thêm bằng chứng trái chiều.",
+  "Bỏ 'do nhóm công nghệ bị bán tháo': Nasdaq −0,74% giảm ít hơn Dow −1,64% và S&P 500 −1,03%. Bỏ gắn FPT với công nghệ Mỹ.",
+  "Bỏ 'kỷ lục' ở FPT −225,72 tỷ: không có dữ liệu so sánh lịch sử.",
+  "Vùng 1.675–1.692 không có thuộc tính 'vùng khối lượng lớn' trong FACT; biên 1.675,08 chính là đáy phiên hôm nay nên 'phản ứng chuẩn xác' là lập luận vòng. Đáy 250 phiên cũng là 1.675,08, sửa 60 phiên thành 250 phiên.",
+  "Regime đổi từ Distribution sang 'Hồi kỹ thuật / dò đáy, chưa xác nhận': chỉ số ở đáy 250 phiên nên không còn là 'chỉ số còn cao'; SSI dưới MA10, MA20 nên chưa có xác nhận.",
+  "VND: sl 13,02 chỉ là giá đóng cửa trừ 7%, không có căn cứ trong FACT nên bỏ; mốc theo dõi đưa về 13,9 khớp lời thoại.",
+  "Khối ngoại ngành ngân hàng: -424 tỷ không khớp, cộng 13 mã theo dõi được -402,5 tỷ.",
+  "Ngưỡng 'trên 180 mã tăng' ở phien_toi không có căn cứ, thay bằng điều kiện thanh khoản như lời thoại.",
+  "Đã bỏ trên sóng: đèn NSI, dừng lỗ, mục tiêu, SL, chuẩn 7%, 'kênh trên/dưới' (dẫn xuất Bollinger), chấm sao.",
+  "Tự doanh mới có tới phiên 17/11; giá urê, cao su, thép trong nước không có nguồn."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "signature.index_noi_gi",
+   "gia_tri": "VN-Index giảm 23,71 điểm về 1.703,01 sau khi nhúng sâu xuống 1.675,08, mức thấp nhất 250 phiên, rồi rút chân lên trên vùng hỗ trợ 1.675–1.692."
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.nguon_goc",
+   "gia_tri": "Hợp lưu của 4 lần chạm, chân nến tăng mạnh, đáy cũ và đáy 20 phiên; biên dưới 1.675,08 là đáy phiên 18/11, cũng là đáy 250 phiên."
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.neu_thung",
+   "gia_tri": "Cấu trúc tạo đáy ngắn hạn bị vô hiệu, chỉ số đi vào vùng chưa có hỗ trợ trong dữ liệu 250 phiên."
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.ho_tro_ke_tiep",
+   "gia_tri": "Chưa có vùng hỗ trợ rõ ràng bên dưới 1.675 trong dữ liệu 250 phiên gần nhất."
+  },
+  {
+   "duong_dan": "regime.ten",
+   "gia_tri": "Hồi kỹ thuật / dò đáy, chưa xác nhận"
+  },
+  {
+   "duong_dan": "regime.ung_ho[2]",
+   "gia_tri": "VN-Index dưới cả MA10 (1.730,67) và MA20 (1.738,71); SSI cũng dưới MA10 và MA20, nhóm chứng khoán chưa xác nhận"
+  },
+  {
+   "duong_dan": "regime.phan_bac[0]",
+   "gia_tri": "Chỉ số rút chân 28 điểm từ mức thấp nhất phiên 1.675,08 trong vùng hỗ trợ 1.675–1.692"
+  },
+  {
+   "duong_dan": "regime.so_voi_den_nsi",
+   "gia_tri": "Đèn CAM (chốt 17/11) phù hợp trạng thái thiếu tiền, chưa có xác nhận tạo đáy."
+  },
+  {
+   "duong_dan": "nganh[0].nhan_dinh",
+   "gia_tri": "Nhóm bị khối ngoại bán ròng nhiều nhất (-402,5 tỷ trên 13 mã theo dõi), đa số cổ phiếu thủng nền hoặc quay về test đáy cũ."
+  },
+  {
+   "duong_dan": "nganh[0].ma[0].cau_truc",
+   "gia_tri": "Dưới toàn bộ MA10 đến MA200, tạo đáy 20 phiên mới tại 50,8."
+  },
+  {
+   "duong_dan": "nganh[1].ma[1].cau_truc",
+   "gia_tri": "Cách MA200 -19,4%, 4 phiên dưới MA10."
+  },
+  {
+   "duong_dan": "nganh[1].ma[2].moc_theo_doi",
+   "gia_tri": 13.9
+  },
+  {
+   "duong_dan": "nganh[1].ma[2].sl",
+   "gia_tri": null
+  },
+  {
+   "duong_dan": "nganh[1].ma[2].diem_dung_cach_pct",
+   "gia_tri": null
+  },
+  {
+   "duong_dan": "nganh[1].ma[2].thung_thi",
+   "gia_tri": "Thủng 13,9 hỗ trợ kế tiếp tại đáy cũ 12,8."
+  },
+  {
+   "duong_dan": "nganh[2].ma[1].cau_truc",
+   "gia_tri": "Dưới MA10 và MA20, cách MA200 -6,48%."
+  },
+  {
+   "duong_dan": "nganh[6].nhan_dinh",
+   "gia_tri": "Ngành giảm 1,59% cùng lúc giá dầu đi xuống, nhiều mã dò đáy mới; một phiên chưa đủ kết luận quan hệ nhân quả."
+  },
+  {
+   "duong_dan": "nganh[11].nhan_dinh",
+   "gia_tri": "Khối ngoại bán ròng tập trung ở FPT, ngành giảm 3,00%, FPT nằm dưới các đường MA."
+  },
+  {
+   "duong_dan": "nganh[11].ma[0].cau_truc",
+   "gia_tri": "19 phiên dưới MA10, ngoại bán ròng 225,7 tỷ, đóng 46,95 sát đáy mới."
+  },
+  {
+   "duong_dan": "xoay_vong",
+   "gia_tri": "Dòng tiền không xoay vòng sang nhóm phòng thủ một cách bền vững mà chỉ tập trung mang tính cá biệt tại POW, KDH, FRT. Nhóm tài chính (Ngân hàng, Chứng khoán) không xác nhận đà rút chân của chỉ số. Nhóm nền cao phân hóa: VIC giảm 1,21% còn FRT tăng 1,78%, trong khi nhóm đáy (FPT, VCB, dầu khí) tiếp tục lập đáy mới."
+  },
+  {
+   "duong_dan": "luan_diem_chinh[0]",
+   "gia_tri": "VN-Index giảm 23,71 điểm về 1.703,01, có rút chân từ 1.675,08, mức thấp nhất 250 phiên, trong vùng hỗ trợ 1.675–1.692."
+  },
+  {
+   "duong_dan": "phien_toi.xac_nhan[0]",
+   "gia_tri": "VN-Index đóng cửa lấy lại mốc 1.723,81 điểm đi kèm thanh khoản khớp lệnh vượt trung bình 20 phiên."
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "Chỉ số hôm nay có lúc rơi tự do hơn 50 điểm",
+   "thay": "Chỉ số hôm nay có lúc mất hơn 50 điểm"
+  },
+  {
+   "tim": "Cú rút chân 28 điểm cuối phiên là",
+   "thay": "Cú rút chân 28 điểm từ đáy phiên là"
+  },
+  {
+   "tim": "Nhìn ra bên ngoài để hiểu vì sao tay to lại bán quyết liệt như vậy. Đêm qua chứng khoán Mỹ giảm khá rát, Dow Jones mất hơn 1,6%, S&P 500 giảm hơn 1% do nhóm công nghệ bị bán tháo.",
+   "thay": "Nhìn ra bên ngoài để xem bối cảnh chung. Đêm qua chứng khoán Mỹ giảm khá rát, Dow Jones mất hơn 1,6%, S&P 500 giảm hơn 1%, còn Nasdaq giảm nhẹ hơn, khoảng 0,7%."
+  },
+  {
+   "tim": "Kênh truyền dẫn ở đây rất rõ: DXY neo cao thì tỷ giá trong nước căng. Sáng nay tỷ giá trung tâm Ngân hàng Nhà nước công bố lập kỷ lục mới ở mức 25.652 đồng. Tỷ giá căng thì nhà điều hành phải thận trọng, khó nới lỏng thêm thanh khoản và đó là lý do khối ngoại bán ròng miệt mài.",
+   "thay": "Kênh truyền dẫn cần theo dõi là tỷ giá. Sáng nay tỷ giá trung tâm của Ngân hàng Nhà nước lập kỷ lục mới ở mức 25.652 đồng. Nhưng cũng phải nói công bằng, USD/VND trên thị trường tính đến trưa nay lại nhích giảm khoảng 0,2%, về quanh 25.705 đồng, vẫn thấp hơn đỉnh 20 phiên 25.856 đồng. Nên tỷ giá là áp lực cần theo dõi, còn dữ liệu hôm nay chưa đủ để nói đây là nguyên nhân khối ngoại bán ròng."
+  },
+  {
+   "tim": "cho thấy áp lực bán diễn ra trên diện rộng khắp các nhóm ngành chứ không hề có hiện tượng nâng đỡ cục bộ.",
+   "thay": "cho thấy áp lực bán diễn ra trên diện rộng, dù vẫn có vài mã đi ngược như KDH, FRT, POW."
+  },
+  {
+   "tim": "Cả hai dòng tiền tổ chức lớn đều đang ở trạng thái phòng thủ và rút ròng tập trung ở nhóm vốn hóa lớn.",
+   "thay": "Khối ngoại bán tập trung ở nhóm vốn hóa lớn, còn tự doanh phiên 17/11 bán nhiều nhất ở GMD và REE, tức là cùng chiều bán ròng nhưng không cùng một nhóm mã."
+  },
+  {
+   "tim": " Đèn NSI của hệ thống phiên trước vẫn giữ màu CAM, phản ánh thị trường đang trong trạng thái rủi ro cần quản trị chặt chẽ.",
+   "thay": ""
+  },
+  {
+   "tim": "chứ không có hiện tượng ép trụ thao túng điểm số.",
+   "thay": "chứ không phải chỉ do vài mã trụ kéo điểm."
+  },
+  {
+   "tim": "Vùng này được hệ thống chấm độ mạnh rất mạnh tối đa trong dữ liệu, là nơi hội tụ tới 4 lần chạm nến trước đây.",
+   "thay": "Vùng này đã có 4 lần giá chạm vào."
+  },
+  {
+   "tim": "Hôm nay chỉ số đã phản ứng rất chuẩn xác: khi rơi về đúng biên dưới 1.675 thì lập tức xuất hiện lực cầu bắt đáy đỡ chỉ số rút chân đóng cửa tại 1.703.",
+   "thay": "Nhưng anh chị lưu ý, biên dưới 1.675 chính là đáy của phiên hôm nay, và cũng là mức thấp nhất 250 phiên. Chỉ số rút chân từ đó lên đóng cửa tại 1.703, nhưng một phiên rút chân chưa đủ để xác nhận vùng này đã giữ được."
+  },
+  {
+   "tim": "Vì đây là nơi có khối lượng giao dịch tích lũy dày đặc nhất trong vòng một tháng qua.",
+   "thay": "Vì giá đã nhiều lần phản ứng ở đây và từng có nến tăng mạnh xuất phát từ vùng này."
+  },
+  {
+   "tim": "Khi đó, độ rộng thị trường nhiều khả năng sẽ co hẹp sâu hơn, danh mục các nhóm ngành sẽ xuất hiện tình trạng bán tháo diện rộng, vì phía dưới 1.675 hoàn toàn trống vùng hỗ trợ đủ tin cậy trong suốt 60 phiên vừa qua.",
+   "thay": "Khi đó, độ rộng thị trường nhiều khả năng sẽ co hẹp sâu hơn, áp lực bán có thể lan rộng ra các nhóm ngành, vì phía dưới 1.675 chưa có vùng hỗ trợ nào trong dữ liệu 250 phiên vừa qua."
+  },
+  {
+   "tim": "Nếu giữ được vùng 30,3, mục tiêu hướng lên cản 31,5 đến 32,3",
+   "thay": "Nếu giữ được vùng 30,3, kháng cự kế tiếp là 31,5 đến 32,3"
+  },
+  {
+   "tim": "giá đang test MA200 quanh 21,0 đến 21,6, mốc theo dõi là 20,3 đến 20,8",
+   "thay": "giá đã xuống dưới MA200 quanh 21,4, đang test vùng 21,0 đến 21,6, mốc theo dõi là 20,3 đến 20,8"
+  },
+  {
+   "tim": "thủng 15,8 thì SL quanh 15,25, mục tiêu cản gần ở 16,3 và 16,55 đến 16,7",
+   "thay": "thủng 15,8 thì hỗ trợ kế tiếp quanh 15,25, kháng cự kế tiếp ở 16,3 và 16,55 đến 16,7"
+  },
+  {
+   "tim": "Dầu khí hôm nay chịu trận nặng nề theo giá dầu thế giới: GAS",
+   "thay": "Dầu khí hôm nay giảm gần 1,6% cả ngành, cùng lúc giá dầu thế giới đi xuống, nhưng một phiên chưa đủ để nói quan hệ nhân quả: GAS"
+  },
+  {
+   "tim": "nằm hoàn toàn kênh trên và trên mọi MA",
+   "thay": "nằm trên mọi đường MA"
+  },
+  {
+   "tim": "Tây xả ròng kỷ lục gần 226 tỷ",
+   "thay": "Tây xả ròng gần 226 tỷ"
+  },
+  {
+   "tim": "khối ngoại bán ròng kỷ lục gần 226 tỷ",
+   "thay": "khối ngoại bán ròng gần 226 tỷ"
+  },
+  {
+   "tim": "FPT chịu áp lực trực tiếp sau khi nhóm công nghệ Mỹ giảm mạnh đêm qua.",
+   "thay": "Đêm qua Nasdaq chỉ giảm khoảng 0,7%, nhẹ hơn Dow và S&P 500, nên chưa đủ cơ sở gắn cú giảm của FPT với cổ phiếu công nghệ Mỹ."
+  },
+  {
+   "tim": "cấu trúc giá sẽ rơi vào vùng trống hỗ trợ trong suốt 250 phiên qua, mức dừng lỗ tham chiếu đặt ngay quanh 46,8, tức chỉ cách giá đóng cửa hôm nay khoảng 0,3%.",
+   "thay": "cấu trúc giá sẽ rơi vào vùng trống hỗ trợ trong suốt 250 phiên qua, mà mốc này chỉ cách giá đóng cửa hôm nay khoảng 0,3%."
+  },
+  {
+   "tim": "Nếu trụ vững trên 20,35, mục tiêu bật lại kiểm định cản 21,1 và vùng 21,4 đến 22,0.",
+   "thay": "Nếu trụ vững trên 20,35, kháng cự kế tiếp là 21,1 và vùng 21,4 đến 22,0."
+  },
+  {
+   "tim": "thì cấu trúc ngắn hạn gãy, mức dừng lỗ tham chiếu quanh 20,35, hỗ trợ kế tiếp phải lùi về vùng 19,6 đến 20,1, cách khoảng 3% đến 4%.",
+   "thay": "thì cấu trúc ngắn hạn gãy, hỗ trợ kế tiếp phải lùi về vùng 19,6 đến 20,1, cách giá đóng cửa khoảng 2% đến 4%."
+  },
+  {
+   "tim": "Nếu duy trì được dòng tiền, mục tiêu hướng tới vùng cản cũ 13,55 đến 13,9.",
+   "thay": "Nếu duy trì được dòng tiền, kháng cự kế tiếp là vùng cản cũ 13,55 đến 13,9."
+  },
+  {
+   "tim": "thì cấu trúc bứt phá bị vô hiệu, mức dừng lỗ tham chiếu quanh 12,7, cách giá hiện tại khoảng 5,2%, hoàn toàn nằm trong chuẩn quản trị 7%.",
+   "thay": "thì cấu trúc bứt phá bị vô hiệu, mốc này cách giá hiện tại khoảng 5,2%."
+  },
+  {
+   "tim": "Tóm lại, trạng thái thị trường hiện tại đang là nhịp kiểm tra hồi phục kỹ thuật trong một xu hướng phân phối lớn, tiền khớp lệnh vẫn thiếu khi chỉ đạt 0,91 lần trung bình. Đèn hệ thống NSI tiếp tục giữ màu CAM ngày thứ năm liên tiếp.",
+   "thay": "Tóm lại, thị trường đang ở trạng thái dò đáy, chưa có xác nhận. Chỉ số vừa về mức thấp nhất 250 phiên rồi rút chân, nhưng nhóm chứng khoán chưa lấy lại MA10, MA20, và tiền khớp lệnh vẫn thiếu khi chỉ bằng 0,91 lần trung bình 20 phiên. Nên cú rút chân hôm nay mới là phản ứng kỹ thuật tại vùng hỗ trợ, chưa đủ bằng chứng là lực cầu thật sự quay lại."
+  }
+ ],
+ "slide": {
+  "cau_hoi": "Cú rút chân 28 điểm là lực cầu thật hay chỉ là phản ứng kỹ thuật?",
+  "regime": "Hồi kỹ thuật / dò đáy, chưa xác nhận",
+  "ma_dang_noi": [
+   "FPT",
+   "HPG",
+   "POW"
+  ],
+  "ly_do": {
+   "FPT": "Khối ngoại bán ròng nhiều nhất phiên, giá sát đáy 250 phiên 46,8.",
+   "HPG": "Mốc neo nhóm thép đang test đáy cũ 20,35 với thanh khoản trên trung bình.",
+   "POW": "Khối lượng gấp 3,35 lần trung bình 20 phiên, lấy lại MA200 khi thị trường giảm."
+  },
+  "tieu_de_ma": {
+   "FPT": "sát đáy 250 phiên 46,8",
+   "HPG": "test đáy cũ 20,35",
+   "POW": "lấy lại MA200, khối lượng đột biến"
+  }
+ }
+}

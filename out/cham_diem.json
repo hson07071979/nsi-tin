@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-11-18T23:17+07:00",
+ "cap_nhat": "2026-11-19T07:16+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 655,
-   "ty_le_dung": 43.7
+   "n": 672,
+   "ty_le_dung": 43.3
   },
   "phe_than_trong": {
-   "n": 423,
-   "ty_le_dung": 56.5
+   "n": 429,
+   "ty_le_dung": 56.4
   },
   "phe_vi_mo": {
-   "n": 536,
-   "ty_le_dung": 47.9
+   "n": 551,
+   "ty_le_dung": 47.5
   },
   "tab_web": {
-   "n": 774,
-   "ty_le_dung": 49.1
+   "n": 795,
+   "ty_le_dung": 48.8
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 849,
-   "ty_le_dung": 49.2
+   "n": 870,
+   "ty_le_dung": 49.0
   },
   "xac_minh_da_xac_minh": {
-   "n": 812,
-   "ty_le_dung": 49.3
+   "n": 833,
+   "ty_le_dung": 49.0
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,363 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Lợi nhuận Q3/2026 tăng 31,5%, nhóm chứng khoán sụt giảm 50%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -0.64,
-   "vuot_t4": -2.04,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Lợi nhuận Q3/2026 tăng 31,5%, nhóm chứng khoán sụt giảm 50%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VIX",
-   "du_bao": -1,
-   "vuot_t0": -1.5,
-   "vuot_t4": -2.6,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Thị trường toàn cầu thận trọng trước phiên họp lãi suất của Fed",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "GAS",
-   "du_bao": 1,
-   "vuot_t0": -1.89,
-   "vuot_t4": -1.35,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Thị trường toàn cầu thận trọng trước phiên họp lãi suất của Fed",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": -0.98,
-   "vuot_t4": -7.36,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Vingroup huy động thành công trái phiếu bằng Won Hàn Quốc lãi suất 8%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": 1.45,
-   "vuot_t4": 5.11,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Vingroup huy động thành công trái phiếu bằng Won Hàn Quốc lãi suất 8%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": -0.53,
-   "vuot_t4": 0.02,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Bộ Xây dựng siết giải ngân đầu tư công và tiến độ dự án Long Thành",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "ACV",
-   "du_bao": -1,
-   "vuot_t0": -1.34,
-   "vuot_t4": -4.42,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Bộ Xây dựng siết giải ngân đầu tư công và tiến độ dự án Long Thành",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCG",
-   "du_bao": 1,
-   "vuot_t0": 0.76,
-   "vuot_t4": 2.67,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Tự doanh CTCK xả mạnh EIB, nhân sự ngành chứng khoán thu hẹp",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "EIB",
-   "du_bao": -1,
-   "vuot_t0": -1.36,
-   "vuot_t4": -3.42,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "Tự doanh CTCK xả mạnh EIB, nhân sự ngành chứng khoán thu hẹp",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": 0.1,
-   "vuot_t4": -1.8,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "TP.HCM quyết tâm thu hút 19 tỷ USD vốn FDI năm 2026",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "BCM",
-   "du_bao": 1,
-   "vuot_t0": -1.84,
-   "vuot_t4": -7.16,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-27",
-   "tab": "web",
-   "chu_de": "TP.HCM quyết tâm thu hút 19 tỷ USD vốn FDI năm 2026",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "KBC",
-   "du_bao": 1,
-   "vuot_t0": 0.65,
-   "vuot_t4": -0.18,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-28",
-   "tab": "web",
-   "chu_de": "Hơn 20 ngân hàng giảm lãi suất, kết quả kinh doanh Q3 phân hóa mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCB",
-   "du_bao": 1,
-   "vuot_t0": 2.22,
-   "vuot_t4": -1.1,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-10-28",
-   "tab": "web",
-   "chu_de": "Hơn 20 ngân hàng giảm lãi suất, kết quả kinh doanh Q3 phân hóa mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": 0.88,
-   "vuot_t4": 2.54,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-10-28",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng 318 tỷ đồng phiên 27/10, lũy kế đạt 21.000 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -0.42,
-   "vuot_t4": -0.79,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-28",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng 318 tỷ đồng phiên 27/10, lũy kế đạt 21.000 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "ACB",
-   "du_bao": -1,
-   "vuot_t0": -0.04,
-   "vuot_t4": -1.4,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-28",
-   "tab": "web",
-   "chu_de": "VN-Index giảm phiên thứ 3 liên tiếp, giằng co dưới mốc 1.780 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": 0.06,
-   "vuot_t4": 0.95,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-28",
-   "tab": "web",
-   "chu_de": "VN-Index giảm phiên thứ 3 liên tiếp, giằng co dưới mốc 1.780 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "GAS",
-   "du_bao": -1,
-   "vuot_t0": -1.79,
-   "vuot_t4": -0.9,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-28",
-   "tab": "web",
-   "chu_de": "Dư nợ margin chứng khoán lập kỷ lục dù thanh khoản Q3 giảm 58%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "VPX",
-   "du_bao": 1,
-   "vuot_t0": -0.7,
-   "vuot_t4": -0.97,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-28",
-   "tab": "web",
-   "chu_de": "Dư nợ margin chứng khoán lập kỷ lục dù thanh khoản Q3 giảm 58%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "VIX",
-   "du_bao": -1,
-   "vuot_t0": 0.95,
-   "vuot_t4": -0.53,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-28",
-   "tab": "web",
-   "chu_de": "Thị trường quốc tế chờ quyết định của Fed, cổ phiếu AI phục hồi",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": -2.8,
-   "vuot_t4": -5.49,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
   {
    "ngay": "2026-10-28",
    "tab": "web",
@@ -5132,6 +4775,362 @@
     "lac_quan": true,
     "than_trong": null,
     "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "NHNN mở rộng bơm vốn VND dài hạn qua các kênh ngoại hối",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VCB",
+   "du_bao": 1,
+   "vuot_t0": 0.14,
+   "vuot_t4": -3.76,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "NHNN mở rộng bơm vốn VND dài hạn qua các kênh ngoại hối",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.09,
+   "vuot_t4": -1.58,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "CPI Mỹ tăng vượt dự báo làm dấy lên lo ngại Fed siết lãi suất",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": -1.96,
+   "vuot_t4": -5.25,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "VN-Index hồi phục nhẹ nhờ trụ, thanh khoản giảm xuống đáy 4 tuần",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIC",
+   "du_bao": 1,
+   "vuot_t0": -0.2,
+   "vuot_t4": 2.43,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "VN-Index hồi phục nhẹ nhờ trụ, thanh khoản giảm xuống đáy 4 tuần",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": -0.09,
+   "vuot_t4": 8.02,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Dư nợ margin toàn thị trường tiếp tục lập kỷ lục mới",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "ORS",
+   "du_bao": -1,
+   "vuot_t0": -0.68,
+   "vuot_t4": -4.38,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Khối ngoại giữ đà mua ròng nhẹ, tập trung cổ phiếu họ Vingroup",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": -0.09,
+   "vuot_t4": 8.02,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Khối ngoại giữ đà mua ròng nhẹ, tập trung cổ phiếu họ Vingroup",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 0.22,
+   "vuot_t4": -0.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Cổ phiếu SHB bứt phá mạnh cả giá và thanh khoản trong nhóm VN30",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "SHB",
+   "du_bao": 1,
+   "vuot_t0": -0.65,
+   "vuot_t4": -3.77,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Cổ phiếu SHB bứt phá mạnh cả giá và thanh khoản trong nhóm VN30",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "TPB",
+   "du_bao": 1,
+   "vuot_t0": 0.7,
+   "vuot_t4": -3.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "VPBank huy động thành công 730 triệu USD vốn hợp vốn quốc tế",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VPB",
+   "du_bao": 1,
+   "vuot_t0": -1.1,
+   "vuot_t4": -3.32,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Tổng tài sản hệ thống ngân hàng vượt mốc 30 triệu tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.09,
+   "vuot_t4": -1.58,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Tổng tài sản hệ thống ngân hàng vượt mốc 30 triệu tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.34,
+   "vuot_t4": -0.58,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Tổng tài sản hệ thống ngân hàng vượt mốc 30 triệu tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -0.38,
+   "vuot_t4": -3.8,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Trình Quốc hội Luật Giao dịch hàng hóa phái sinh chuyên biệt",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.71,
+   "vuot_t4": -1.7,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Trình Quốc hội Luật Giao dịch hàng hóa phái sinh chuyên biệt",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "DCM",
+   "du_bao": 1,
+   "vuot_t0": 2.86,
+   "vuot_t4": 2.18,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Tổng Giám đốc Novaland hoàn tất bán hơn 10,6 triệu cổ phiếu NVL",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NVL",
+   "du_bao": -1,
+   "vuot_t0": -0.73,
+   "vuot_t4": 0.62,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Điện Máy Xanh chi 2.500 tỷ cổ tức, MWG thu về gần 2.200 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MWG",
+   "du_bao": 1,
+   "vuot_t0": -0.25,
+   "vuot_t4": 1.02,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Bộ Tài chính xúc tiến phát hành trái phiếu Samurai tại Nhật Bản",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": -0.62,
+   "vuot_t4": -3.16,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "TCEX tăng vốn lên 10.000 tỷ đồng chuẩn bị thí điểm tài sản số",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": -0.68,
+   "vuot_t4": -2.52,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-12",
+   "tab": "web",
+   "chu_de": "Cổ phiếu Nvidia sụt giảm mạnh khiến vốn hóa bốc hơi 400 tỷ USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VNINDEX",
+   "du_bao": -1,
+   "vuot_t4": -2.51,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
    }
   }
  ],

@@ -1,0 +1,210 @@
+{
+ "ngay": "2026-11-20",
+ "ban_goc": "cach_1_luot",
+ "nguoi_kiem": "Claude",
+ "kiem_tra": [
+  "Bản Gemini đạt (2.688 chữ, đủ 10 phần, model dự phòng gemini-3.5-flash) → chỉ kiểm, không viết lại.",
+  "SSI: lời thoại và bảng ghi 'vượt lại MA10' nhưng giá 20,0 < MA10 20,04 (dưới MA10 5 phiên) → sửa thành vượt MA20/MA50, còn dưới MA10.",
+  "Regime: Gemini ghi 'Distribution / Bottoming process' nhưng nhóm chứng khoán chưa xác nhận (SSI dưới MA10, cả nhóm dưới MA200) → đổi 'Hồi kỹ thuật / dò đáy, chưa xác nhận'; thêm trả lời câu hỏi Hook và bằng chứng trái chiều.",
+  "Phần Thế giới viết 'nguyên nhân kích hoạt... DXY khiến lợi suất...' là nhân quả chưa kiểm chứng → đổi thành các tín hiệu xuất hiện cùng lúc; US10Y 5,052% còn dưới đỉnh 3 tháng 5,311%.",
+  "Ngưỡng 'khớp lệnh vượt 13.000 tỷ' không có căn cứ trong FACT → đổi về TB20 (~11.770 tỷ).",
+  "Bỏ 'mục tiêu', 'cắt lót/dừng vị thế', 'mốc dừng lỗ', 'đèn NSI', '5 sao/3 sao', 'CAN' khỏi lời thoại/phân tích (TCB 22,4 và STB 75,0 không phải biên vùng → dùng biên vùng thật 21,8–22,33 và 75,0 làm kháng cự kế tiếp).",
+  "HPG: bảng ghi 'vượt 21,08 bứt phá lên MA200' nhưng MA200 = 22,79 (21,08 là vùng MA50) → sửa.",
+  "FPT: bỏ đoạn 'kín room ngoại, room ngoại rớt mạnh' (không có trong FACT) và 'nến đỏ kéo dài'; bỏ 'kỷ lục' ở khối ngoại (không có trong FACT).",
+  "KOS: 2,86 là đáy mới 250 phiên, không phải 'đáy cũ' → sửa. BFC: bỏ 'vượt đỉnh 20 phiên' (không có trong FACT).",
+  "PNJ: bỏ nhân quả 'do giá vàng giảm'; giá 13,5 lệch rất xa MA50 21,56 / MA200 51,22 (−68% trong 60 phiên) → nghi dữ liệu chưa điều chỉnh quyền, Sơn kiểm tra trước khi nói PNJ.",
+  "Breadth hai nguồn lệch: 91 tăng/206 giảm (chính) và 98/217 (đối chiếu). Giữ số chính. Tự doanh mới có tới 19/11 (đã nêu rõ).",
+  "FPT P/E 8,4 lệch xa lịch sử mã; Sơn xác nhận nguồn P/E trước khi nhắc trên sóng.",
+  "Số khớp FACT: VN-Index 1.688,79; Vin +3,82, phần còn lại −4,65; khớp lệnh 10.681 tỷ = 0,91×TB20; thỏa thuận 33%; khối ngoại −841 tỷ (tháng −4.996,7; năm −126.918,8); các mã ngành chính khớp MA, đáy/đỉnh và biên vùng."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "regime.ten",
+   "gia_tri": "Hồi kỹ thuật / dò đáy, chưa xác nhận"
+  },
+  {
+   "duong_dan": "regime.so_voi_den_nsi",
+   "gia_tri": "Lệch nhẹ: đèn thị trường chốt phiên 19/11 là ĐỎ (4 phiên trước là CAM), nghiêng thận trọng hơn nhãn hồi kỹ thuật hôm nay; hai thứ khớp ở điểm thiếu tiền, khớp lệnh dưới TB20."
+  },
+  {
+   "duong_dan": "regime.ung_ho",
+   "gia_tri": [
+    "Thanh khoản khớp lệnh dưới TB20 (0,91 lần)",
+    "MA20 và MA50 của VN-Index dốc xuống",
+    "Chỉ số đứng yên nhờ trụ Vin nhưng độ rộng nghiêng về bên giảm (206 giảm/91 tăng)"
+   ]
+  },
+  {
+   "duong_dan": "regime.phan_bac",
+   "gia_tri": [
+    "VND, SSI, TCH, STB tăng khá với khối lượng trên TB20",
+    "VN-Index giữ vùng 1.665 phiên thứ 2 liên tiếp",
+    "Chưa đủ để gọi Bottoming: SSI còn dưới MA10, nhóm chứng khoán còn dưới MA200"
+   ]
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.nguon_goc",
+   "gia_tri": "Vùng hỗ trợ 1.665,36–1.689,32, giá đã chạm 5 lần, gồm đáy 20 phiên và đáy cũ."
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.neu_thung",
+   "gia_tri": "Nếu đóng cửa dưới 1.665,36 thì cấu trúc đỡ giá bị phá, hỗ trợ kế tiếp là vùng 1.650,74–1.651,2 điểm và xác suất độ rộng xấu thêm tăng."
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.xac_nhan",
+   "gia_tri": "Nến xanh đóng cửa vượt 1.695,95 điểm, khớp lệnh vượt TB20 (~11.770 tỷ)."
+  },
+  {
+   "duong_dan": "phien_toi.xac_nhan",
+   "gia_tri": [
+    "VN-Index đóng cửa xanh vượt 1.695,95 điểm, khớp lệnh vượt TB20 (~11.770 tỷ)"
+   ]
+  },
+  {
+   "duong_dan": "phien_toi.lam_yeu",
+   "gia_tri": [
+    "Trụ Vin ngừng gánh điểm làm lộ áp lực ở ngân hàng",
+    "Khớp lệnh quay lại dưới mức phiên 20/11 (~10.681 tỷ)"
+   ]
+  },
+  {
+   "duong_dan": "luan_diem_chinh[3]",
+   "gia_tri": "Vùng hỗ trợ 1.665,36–1.689,32 điểm, giá chạm lần thứ 5, là điều kiện cần của kịch bản hồi phục; thủng thì hỗ trợ kế tiếp 1.650,74–1.651,2."
+  },
+  {
+   "duong_dan": "nganh[1].nhan_dinh",
+   "gia_tri": "Nhóm chứng khoán có nhịp hồi: VND nằm trên MA10/20/50 với khối lượng 1,46 lần TB20; SSI lấy lại MA20/MA50 nhưng còn dưới MA10, cả hai còn dưới MA200."
+  },
+  {
+   "duong_dan": "nganh[1].ma[0].cau_truc",
+   "gia_tri": "Vượt lại MA20 và MA50, còn dưới MA10 (20,04); đang test vùng 19,65–20,14."
+  },
+  {
+   "duong_dan": "nganh[3].ma[0].xac_nhan",
+   "gia_tri": "Vượt 21,08 (vùng MA50) mở đường lên vùng 21,44–22,03."
+  },
+  {
+   "duong_dan": "nganh[3].ma[0].thung_thi",
+   "gia_tri": "Thủng 20,35 thì hỗ trợ kế tiếp là vùng 19,6–20,15."
+  },
+  {
+   "duong_dan": "nganh[4].nhan_dinh",
+   "gia_tri": "Áp lực bán ròng liên tục từ khối ngoại; FPT nằm dưới mọi đường MA và neo ở đáy 20 phiên."
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "Nguyên nhân kích hoạt làn sóng e ngại rủi ro ráo riết này đến từ đâu? Thứ nhất, chỉ số đo lường rủi ro VIX đã tăng dựng đứng tới 47,7% trong 20 phiên qua, vọt lên 28,73 điểm. Đây là mức VIX rất cao, phát tín hiệu trạng thái Risk-off toàn cầu đang chiếm ưu thế. Thứ hai, chỉ số sức mạnh đồng USD (DXY) neo rất cao ở mốc 103,858 điểm, sát đỉnh 3 tháng. Điều này khiến lợi suất trái phiếu chính phủ Mỹ 10 năm neo ở mốc 5,052% (số liệu ghi nhận lúc 7h sáng nay), tạo chênh lệch lãi suất lớn và đẩy tỷ giá USD/VND niêm yết ngân hàng lên 25.705 đồng. Kênh truyền dẫn vĩ mô rất rõ ràng: khi DXY và US10Y neo ở mức cao, dòng vốn ngoại FII sẽ có xu hướng rút khỏi các thị trường mới nổi để quay về giữ USD.",
+   "thay": "Em chưa dám nói nguyên nhân của đợt giảm này, chỉ nêu những gì đang xuất hiện cùng lúc. Thứ nhất, VIX tăng khoảng 47,7% trong 20 phiên, lên 28,73 điểm, tức tâm lý e ngại rủi ro toàn cầu đang cao. Thứ hai, DXY ở 103,858 điểm, sát đỉnh 3 tháng, còn lợi suất trái phiếu Mỹ 10 năm ở 5,052% (số liệu chụp lúc 7h sáng nay), thấp hơn đỉnh 3 tháng 5,311%. USD/VND ở 25.705 đồng. Kênh truyền dẫn có thể có là chênh lệch lãi suất và dòng vốn ngoại, nhưng đây mới là kênh cần theo dõi, chưa phải bằng chứng."
+  },
+  {
+   "tim": "con số kỷ lục đã lên tới hơn 126.900 tỷ đồng",
+   "thay": "con số đã lên tới hơn 126.900 tỷ đồng"
+  },
+  {
+   "tim": "Ở chiều ngược lại, họ mua ròng nhẹ POW hơn 152 tỷ",
+   "thay": "Ở chiều ngược lại, họ mua ròng POW hơn 152 tỷ"
+  },
+  {
+   "tim": "Khối ngoại vẫn giữ trạng thái rút vốn Risk-off tập trung ở nhóm VN30, còn dòng tiền nội thì thận trọng đứng ngoài quan sát.",
+   "thay": "Khối ngoại vẫn rút ròng, tập trung ở nhóm vốn hóa lớn như FPT và ngân hàng. Dòng tiền nội chưa đủ bằng chứng để kết luận, vì khớp lệnh hôm nay cao hơn phiên trước nhưng vẫn dưới trung bình 20 phiên."
+  },
+  {
+   "tim": "đây là nơi lực cầu bắt đáy từng xuất hiện 5 lần để đỡ giá",
+   "thay": "đây là nơi giá đã chạm 5 lần và từng bật lên"
+  },
+  {
+   "tim": "Vì sao thị trường nhận ra nó? Vì đây là chân nến nảy giá 5 lần trong tháng.",
+   "thay": "Vì sao thị trường nhận ra nó? Vì đây là vùng đáy cũ, giá đã quay lại gõ nhiều lần."
+  },
+  {
+   "tim": "Cấu trúc hồi phục ngắn hạn sẽ gãy hẳn, chỉ số sẽ rơi xuống vùng hỗ trợ tiếp theo là 1.650–1.651 điểm (độ mạnh khá mạnh), và khi đó độ rộng thị trường sẽ tệ hơn rất nhiều vì áp lực bán tháo lan rộng.",
+   "thay": "Cấu trúc đỡ giá bị phá, hỗ trợ kế tiếp là 1.650–1.651 điểm, và xác suất độ rộng thị trường xấu thêm sẽ tăng."
+  },
+  {
+   "tim": "đi kèm thanh khoản khớp lệnh nổ mạnh vượt 13.000 tỷ",
+   "thay": "đi kèm thanh khoản khớp lệnh vượt trung bình 20 phiên, khoảng 11.770 tỷ"
+  },
+  {
+   "tim": "Hiện tại vùng 1.665–1.689 là MỐC CẦN HÀNH ĐỘNG nghiêm ngặt.",
+   "thay": "Hiện tại vùng 1.665–1.689 là điều kiện cần của kịch bản hồi phục."
+  },
+  {
+   "tim": "vượt 21,8 thì mục tiêu 22,4.",
+   "thay": "vượt vùng kháng cự 21,8–22,33 thì nhịp hồi được củng cố."
+  },
+  {
+   "tim": "vượt 72,3 mục tiêu ngắn hạn là 75,0.",
+   "thay": "vượt vùng 72,3–74,2 thì kháng cự kế tiếp là 75,0."
+  },
+  {
+   "tim": "SSI tăng 2,3% đóng cửa 20,0, vượt lại MA10 và MA50 với thanh khoản khớp 502 tỷ. SSI đang test vùng 19,65–20,14; mốc theo dõi 19,65, nếu duy trì được thì mục tiêu kháng cự quanh 20,3–20,9.",
+   "thay": "SSI tăng 2,3% đóng cửa 20,0, vượt lại MA20 và MA50 nhưng vẫn kẹt dưới MA10 ở 20,04, thanh khoản khớp 502 tỷ. SSI đang test vùng 19,65–20,14; mốc theo dõi 19,65, nếu duy trì được thì kháng cự kế tiếp quanh 20,3–20,9."
+  },
+  {
+   "tim": "vượt qua MA50. Hỗ trợ gần của VND tại 13,9; kháng cự mục tiêu ở vùng 14,9–15,3.",
+   "thay": "nằm trên MA10, MA20 và MA50. Hỗ trợ gần của VND tại 13,9; kháng cự kế tiếp ở vùng 14,9–15,3."
+  },
+  {
+   "tim": "gõ đúng đáy cũ chưa có tín hiệu ngưng rơi",
+   "thay": "đang làm đáy mới, chưa có tín hiệu ngưng rơi"
+  },
+  {
+   "tim": "Mốc theo dõi kỷ luật là 20,35; nếu thủng 20,35 thì cắt lót/dừng vị thế quanh đó vì hỗ trợ dưới tận 19,6. Vượt 21,08 thì mục tiêu lên 21,44.",
+   "thay": "Mốc theo dõi là 20,35; nếu đóng cửa thủng 20,35 thì cấu trúc đỡ giá bị phá, hỗ trợ kế tiếp ở vùng 19,6–20,15. Vượt 21,08 thì kháng cự kế tiếp là 21,44."
+  },
+  {
+   "tim": "Mốc theo dõi CTD là 70,48 (đúng đường MA200); hỗ trợ giữ được thì mục tiêu tiến về 74,95.",
+   "thay": "Mốc theo dõi CTD là 70,48, vùng hỗ trợ có MA200 quanh 70,3; giữ được thì kháng cự kế tiếp là 74,95."
+  },
+  {
+   "tim": "kháng cự mục tiêu 16,69",
+   "thay": "kháng cự kế tiếp 16,69"
+  },
+  {
+   "tim": "PNJ tiếp tục giảm 2,17% xuống 13,5 do ảnh hưởng từ đà lao dốc của giá vàng thế giới.",
+   "thay": "PNJ giảm 2,17% xuống 13,5, cùng ngày vàng thế giới giảm 2,76%. Em chưa kết luận hai việc này liên quan nhau, và giá PNJ lệch rất xa các đường MA nên em chưa đọc kỹ thuật cho mã này."
+  },
+  {
+   "tim": "vượt đỉnh 20 phiên, mốc theo dõi 57,17, mục tiêu hướng lên 60,0.",
+   "thay": "nằm trên cả bốn đường MA, mốc theo dõi 57,17, kháng cự kế tiếp 60,0."
+  },
+  {
+   "tim": "Cấu trúc kỹ thuật của FPT rất xấu khi rơi tự do dưới tất cả đường MA, nến đỏ kéo dài. Lý do FPT quan trọng là vì đây từng là cổ phiếu quốc dân kín room ngoại, nhưng làn sóng thoái vốn FII dồn dập đã kéo room ngoại rớt mạnh. Mốc theo dõi sinh tử của FPT là 44,65. Thủng 44,65 thì cấu trúc gãy hoàn toàn. Anh chị nào nắm giữ phải tuân thủ mốc dừng lỗ kỹ thuật này.",
+   "thay": "Cấu trúc kỹ thuật của FPT đang xấu: nằm dưới tất cả đường MA và dưới MA10 đã 21 phiên liên tiếp. FPT quan trọng vì là trụ lớn của nhóm công nghệ, và khối ngoại đang là bên bán chính. Mốc theo dõi của FPT là 44,65, đáy 20 phiên. Thủng 44,65 thì FPT mất đáy 20 phiên và chưa có hỗ trợ gần phía dưới."
+  },
+  {
+   "tim": "Mốc theo dõi là 13,14 (MA200); nếu vượt hẳn vùng đỉnh 14,09–14,46 thì mục tiêu kế tiếp sẽ là 14,91.",
+   "thay": "Mốc theo dõi là 13,14, chân vùng hỗ trợ có MA200 quanh 13,06; nếu vượt hẳn vùng 14,09–14,46 thì kháng cự kế tiếp là 14,91."
+  },
+  {
+   "tim": "Đèn NSI ghi nhận trạng thái ĐỎ từ phiên 19/11. Trong môi trường thiếu tiền, ưu tiên số một của anh chị bắt buộc phải là quản trị rủi ro và tuân thủ kỷ luật mốc kỹ thuật, tuyệt đối không mua đuổi ở các nhịp kéo hưng phấn.",
+   "thay": "Mức rủi ro thị trường đang ở mức cao. Trong môi trường thiếu tiền, ưu tiên nên là quản trị rủi ro và timing, vì thị trường chưa có đủ tiền để nâng đỡ các nhịp hưng phấn. Quay lại câu hỏi đầu video: với bằng chứng hôm nay, em nghiêng về đòn gánh trụ nhiều hơn là tạo đáy, vì Vin gánh 3,8 điểm, 206 mã giảm và khớp lệnh dưới trung bình 20 phiên. Bằng chứng trái chiều là vùng 1.665 vừa được giữ và VND, SSI, TCH có khối lượng tốt, nên chưa thể kết luận là rút phích."
+  },
+  {
+   "tim": "Diễn giải của em hôm nay là 'Distribution / Bottoming process' — giằng co phân hóa ở vùng nền thấp trong điều kiện THIẾU TIỀN.",
+   "thay": "Diễn giải của em hôm nay là 'Hồi kỹ thuật / dò đáy, chưa xác nhận' — giằng co phân hóa ở vùng nền thấp trong điều kiện THIẾU TIỀN. Em chưa gọi là Bottoming vì nhóm chứng khoán mới nổ khối lượng, SSI vẫn dưới MA10 và cả nhóm còn dưới MA200."
+  },
+  {
+   "tim": "Kịch bản xác nhận tạo đáy khi index đóng nến xanh vượt 1.695 đi kèm vol khớp trên 13.000 tỷ.",
+   "thay": "Kịch bản xác nhận tạo đáy khi index đóng nến xanh vượt 1.695 đi kèm khớp lệnh trên trung bình 20 phiên, khoảng 11.770 tỷ."
+  }
+ ],
+ "slide": {
+  "ma_dang_noi": [
+   "TCH",
+   "POW",
+   "FPT"
+  ],
+  "ly_do": {
+   "TCH": "Tăng 4,9% khối lượng 1,67 lần TB20, nằm trên mọi đường MA, ngoại mua ròng",
+   "POW": "Ngoại mua ròng mạnh nhất sàn đúng vùng hỗ trợ có MA200, đang nằm trong sổ dự báo",
+   "FPT": "Ngoại bán ròng nhiều nhất, neo đáy 20 phiên 44,65, dưới MA10 21 phiên"
+  },
+  "tieu_de_ma": {
+   "TCH": "Nổ khối lượng, trên mọi đường MA",
+   "POW": "Test vùng 13,15–13,48 có MA200",
+   "FPT": "Neo đáy 20 phiên, ngoại bán ròng"
+  }
+ }
+}

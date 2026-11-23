@@ -1,0 +1,297 @@
+{
+ "ngay": "2026-11-23",
+ "ban_goc": "cach_1_luot",
+ "nguoi_kiem": "Claude",
+ "che_do": "kiem",
+ "kiem_tra": [
+  "Bản Gemini (gemini-3.6-flash, model dự phòng) đạt: 2.801 chữ, đủ 10 phần, không có cảnh báo lời thoại ngắn → chỉ kiểm, không viết lại.",
+  "Phiên Mỹ ghi là 'đêm qua' nhưng số liệu Mỹ chốt rạng sáng 21/11 (phiên thứ Sáu) → sửa mốc thời gian; bỏ câu 'lợi suất neo cao khiến khẩu vị rủi ro bị bóp nghẹt' (US10Y thực ra giảm, và là nhân quả chưa chứng minh).",
+  "Bỏ nhân quả 'DXY → khối ngoại bán', 'dầu giảm → dầu khí giảm', 'vàng → PNJ', 'tin ODA/M&A/Lạch Huyện → dòng tiền': brief không có nguồn kiểm chứng các tin này, chuyển thành giả thuyết.",
+  "Giá vàng trong lời thoại lệch nhau (3.611 và 3.500 USD/ounce) và không có trong FACT → bỏ hết số vàng.",
+  "Khối ngoại: 'VPB bán 70 tỷ' sai, FACT là VPX (-70,12 tỷ) → sửa. Bỏ chữ 'kỷ lục' (không có căn cứ).",
+  "Mục tiêu hạn 'HPG đúng hạn chốt phiên thứ 5' không khớp sổ (HPG 20,35 mới qua 3/5 phiên) → đổi thành 'đang mở', chưa chốt. Sơn kiểm lại sổ nếu id 147ac38c4d đã đến hạn.",
+  "Ngưỡng Brent 'đáy 3 tháng 87,84' không có trong FACT → thay bằng đỉnh 20 phiên 117,64.",
+  "FPT: 44,05 là đáy 250 phiên vừa tạo hôm nay (không phải 'đáy cũ') và chỉ 2 lần chạm → ghi là vùng quan sát; FPT vẫn dưới MA10/20/50/200 nên bỏ câu 'dòng tiền thông minh'. Bỏ 'mục tiêu', 'chủ động cơ cấu'.",
+  "POW: bỏ 'ngoại mua chiếm hơn nửa thanh khoản' (không có số GTGD POW), thêm bằng chứng trái chiều: tự doanh bán ròng POW 134 tỷ phiên 20/11 (số tự doanh hôm nay chưa có).",
+  "GAS: 58,99 là đáy 250 phiên chứ không phải 'đáy lịch sử'; cách -14,9% nên rộng hơn chuẩn 7%.",
+  "Điều kiện phiên tới 10.000 tỷ / 180 mã / 800 tỷ không truy được về FACT → thay bằng TB5 (9.861 tỷ), mã tăng > mã giảm, và mức bán ròng hôm nay 418,9 tỷ.",
+  "VN-Index 1.697 nằm sát trên vùng test 1.692–1.696, không phải 'trong vùng'. Bỏ lời hạ tỷ trọng và 'tuyệt đối không bắt đáy' (hô hành động).",
+  "Bỏ 'đèn NSI' khỏi sóng; mức đèn ĐỎ không có trong FACT nên không đối chiếu được. Bỏ nhãn CAN / '5 sao' khỏi phan_tich.",
+  "Hai nguồn breadth lệch: 162 tăng/127 giảm (chính) và 164/136 (đối chiếu). Giữ số chính.",
+  "Cần Sơn kiểm: PNJ 12,6 giảm 85% so với đỉnh 250 phiên (84,67) và DCM '30,55' trùng giá DGC — nghi dữ liệu giá điều chỉnh/nhập nhầm. Các mã ngoài bảng gốc (MBB, CTG, VND, FTS, SHS, KDH, DXG, TCH, NVL, HSG, NKG, KBC, GVR, VCG, HHV, BSR, PVS, PVD, MSN, VTP, DPM, HDG, CTR, CMG…) brief không có số gốc nên chưa đối chiếu được.",
+  "Regime 'Technical rebound' + thiếu tiền khớp bằng chứng; thêm trái chiều: breadth 162 > 127 nên không thể nói chỉ Vin tăng."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "doi_chieu_du_bao[0].ket_qua",
+   "gia_tri": "đang mở"
+  },
+  {
+   "duong_dan": "doi_chieu_du_bao[0].nhan_xet",
+   "gia_tri": "HPG đóng cửa 20,4, vẫn giữ mốc 20,35; dự báo còn trong thời hạn theo dõi (sổ ghi đã qua 3/5 phiên), chưa chốt đúng sai."
+  },
+  {
+   "duong_dan": "signature.co_phieu_noi_gi",
+   "gia_tri": "Độ rộng nghiêng nhẹ về bên tăng (162 mã tăng/127 mã giảm); Công nghệ, Vận tải và Điện nổi lên nhưng một phiên chưa đủ để kết luận xoay vòng."
+  },
+  {
+   "duong_dan": "the_gioi[0].he_qua_neu_vuot",
+   "gia_tri": "Nếu DXY vượt 103,9 điểm, áp lực lên tỷ giá và dòng vốn ngoại có thể tăng; đây là kênh theo dõi, chưa chứng minh là nguyên nhân khối ngoại bán."
+  },
+  {
+   "duong_dan": "the_gioi[1].nguong",
+   "gia_tri": "Đỉnh 20 phiên 117,64 USD/thùng (hiện thấp hơn khoảng 24%)"
+  },
+  {
+   "duong_dan": "the_gioi[1].he_qua_neu_vuot",
+   "gia_tri": "Nếu dầu tiếp tục giảm, nhóm dầu khí có thể chịu áp lực ngắn hạn còn ngành vận tải bớt chi phí nhiên liệu; đây là kênh truyền dẫn cần theo dõi."
+  },
+  {
+   "duong_dan": "the_gioi[2].he_qua_neu_vuot",
+   "gia_tri": "Nếu vượt 5,154%, áp lực định giá lên tài sản rủi ro tăng; hôm nay lợi suất giảm khoảng 14 điểm cơ bản so với phiên trước."
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.loai_moc",
+   "gia_tri": "Điều kiện cần"
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.nguon_goc",
+   "gia_tri": "Vùng hỗ trợ hội tụ 5 lần chạm, đáy 20 phiên và đáy cũ gần nhất."
+  },
+  {
+   "duong_dan": "regime.so_voi_den_nsi",
+   "gia_tri": "Chưa đối chiếu được với mức rủi ro hệ thống vì bản số liệu hôm nay không có dữ liệu này."
+  },
+  {
+   "duong_dan": "nganh[0].nhan_dinh",
+   "gia_tri": "Giảm nhẹ 0,16%, có phân hóa; khối ngoại bán ròng HDB, TCB, BID."
+  },
+  {
+   "duong_dan": "nganh[4].nhan_dinh",
+   "gia_tri": "IDC và GVR giữ sắc xanh; có tin M&A logistics ngoại nhưng chưa kiểm chứng, chưa xem là nguyên nhân."
+  },
+  {
+   "duong_dan": "nganh[6].nhan_dinh",
+   "gia_tri": "GAS và BSR giảm điểm, cùng chiều với giá dầu Brent giảm 3,72%."
+  },
+  {
+   "duong_dan": "nganh[6].ma[0].thung_thi",
+   "gia_tri": "Thủng 68,0 thì mốc kế tiếp là đáy 250 phiên 58,99, xa hơn chuẩn rủi ro."
+  },
+  {
+   "duong_dan": "nganh[7].nhan_dinh",
+   "gia_tri": "Biến động mạnh: PNJ giảm sàn 6,67% với thanh khoản gấp 2,1 lần TB20; chưa có số liệu giá vàng để kết luận nguyên nhân."
+  },
+  {
+   "duong_dan": "nganh[7].ma[0].thung_thi",
+   "gia_tri": "Tiếp tục dò đáy mới; chưa có vùng hỗ trợ nào trong dữ liệu."
+  },
+  {
+   "duong_dan": "nganh[8].nhan_dinh",
+   "gia_tri": "GMD và VTP tăng mạnh; có tin giao đất cảng Lạch Huyện và giá dầu giảm nhưng chưa kiểm chứng, nhân quả chưa rõ."
+  },
+  {
+   "duong_dan": "nganh[9].ma[0].cau_truc",
+   "gia_tri": "Đang test đáy 20 phiên 30,5; nằm dưới MA10, MA20, MA50, MA200."
+  },
+  {
+   "duong_dan": "nganh[9].ma[0].xac_nhan",
+   "gia_tri": "Vượt vùng 32,1–33,0."
+  },
+  {
+   "duong_dan": "nganh[11].nhan_dinh",
+   "gia_tri": "POW và HDG tăng với khối lượng lớn; có tin ODA Ô Môn 3 nhưng chưa kiểm chứng; tự doanh bán ròng POW 134 tỷ ở phiên 20/11."
+  },
+  {
+   "duong_dan": "nganh[12].nhan_dinh",
+   "gia_tri": "Nhóm tăng mạnh nhất hôm nay (+3,87%), FPT bật từ đáy 250 phiên nhưng vẫn dưới mọi đường MA."
+  },
+  {
+   "duong_dan": "nganh[12].ma[0].cau_truc",
+   "gia_tri": "Tăng +4,11%, thanh khoản x1,52 TB20; bật từ đáy 250 phiên 44,05 vừa tạo hôm nay, vẫn dưới MA10/20/50/200."
+  },
+  {
+   "duong_dan": "xoay_vong",
+   "gia_tri": "Chưa đủ bằng chứng kết luận xoay vòng từ một phiên. Công nghệ (FPT), Vận tải (GMD) và Điện (POW) có dòng tiền riêng, nhưng độ rộng hẹp và thanh khoản khớp lệnh chỉ bằng 0,75 lần TB20."
+  },
+  {
+   "duong_dan": "luan_diem_chinh[2]",
+   "gia_tri": "Khối ngoại tiếp tục bán ròng 418,9 tỷ, lớn nhất ở HDB, VPX, SSI, VIX, TCB."
+  },
+  {
+   "duong_dan": "phien_toi.cung_co",
+   "gia_tri": [
+    "Thanh khoản khớp lệnh quay lại trên TB5 khoảng 9.860 tỷ",
+    "Số mã tăng vẫn nhiều hơn số mã giảm khi nhóm Vin không còn gánh điểm"
+   ]
+  },
+  {
+   "duong_dan": "phien_toi.lam_yeu",
+   "gia_tri": [
+    "Nhóm Vin quay đầu trả điểm",
+    "Khối ngoại bán ròng sâu hơn 418,9 tỷ của hôm nay"
+   ]
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "Hôm nay là phiên thứ 5, đúng hạn chốt cho mốc theo dõi cổ phiếu HPG. Mốc em đã đưa ra là HPG phải giữ vững vùng hỗ trợ đáy cũ 20,35. Kết phiên hôm nay HPG đóng cửa tại 20,4 — như vậy mốc này đã giữ thành công đúng như dự báo.",
+   "thay": "Với HPG, mốc em đã đưa ra là giữ vững 20,35. Kết phiên hôm nay HPG đóng cửa tại 20,4, mốc này vẫn đang giữ. Nhưng theo sổ dự báo thì dự báo còn trong thời hạn theo dõi, nên em chưa chốt đúng hay sai."
+  },
+  {
+   "tim": "Đêm qua thị trường Mỹ chứng kiến một phiên bán rủi ro khá rát: Dow Jones giảm bớt gần 2%, S&P 500 giảm 3,7% còn Nasdaq rớt tới hơn 5,2%. Lý do là lợi suất trái phiếu Chính phủ Mỹ 10 năm vẫn neo cao ở mức 4,912%, khiến khẩu vị rủi ro toàn cầu bị bóp nghẹt. Tuy nhiên, chiều nay khi thị trường mình giao dịch thì hợp đồng tương lai Mỹ lại đang xanh nhẹ trở lại hơn 2,5%, giúp tâm lý trong nước không bị hoảng loạn theo phiên Mỹ đêm qua.",
+   "thay": "Phiên Mỹ gần nhất là phiên thứ Sáu 20/11, số liệu chốt rạng sáng 21/11 giờ Việt Nam, là một phiên bán rủi ro khá rát: Dow Jones giảm gần 2%, S&P 500 giảm 3,7% còn Nasdaq rớt hơn 5,2%. Lợi suất trái phiếu Chính phủ Mỹ 10 năm cùng thời điểm ở mức 4,912%, thực ra giảm so với phiên trước. Đây vẫn là biến số cần theo dõi, nhưng em chưa đủ dữ liệu để nói nó là nguyên nhân của đợt bán. Còn chiều nay, hợp đồng tương lai S&P 500 đang hồi hơn 2,5%. Đây chỉ là tín hiệu tham chiếu, chưa phải kết quả phiên Mỹ đêm nay."
+  },
+  {
+   "tim": "DXY neo cao làm áp lực tỷ giá USD/VND duy trì ở mức 25.705 đồng. Đây chính là kênh truyền dẫn trực tiếp khiến khối ngoại chưa thể dừng tay bán ròng tại Việt Nam.",
+   "thay": "Tỷ giá USD/VND lúc 10 giờ 47 ở mức 25.705 đồng, giảm nhẹ 0,16%. DXY là kênh truyền dẫn sang tỷ giá và dòng vốn ngoại cần theo dõi. Nhưng cấu trúc bán hôm nay chưa đủ để em kết luận DXY là nguyên nhân khiến khối ngoại bán ròng."
+  },
+  {
+   "tim": "Dầu giảm thì nhóm cổ phiếu dầu khí bị ép ngắn hạn, nhưng lại giúp hạ nhiệt chi phí đầu vào cho các doanh nghiệp vận tải. Đặc biệt là giá vàng thế giới rớt sát về 3.611 USD/ounce, mất gần 10% chỉ trong thời gian ngắn. Đây là cú sụt rất mạnh của kênh trú ẩn rủi ro mà lát nữa tới nhóm bán lẻ em sẽ phân tích kỹ tác động lên cổ phiếu PNJ.",
+   "thay": "Dầu giảm có thể gây áp lực ngắn hạn lên nhóm dầu khí, và giúp bớt chi phí đầu vào cho doanh nghiệp vận tải. Đó là kênh truyền dẫn cần quan sát, còn hôm nay nhóm dầu khí chỉ giảm 0,32%. Về giá vàng, bản số liệu hôm nay chưa có con số nào, nên em không nêu giá vàng và không kết luận quan hệ với cổ phiếu trang sức."
+  },
+  {
+   "tim": "Thiếu tiền thì bên mua không sẵn sàng đẩy giá lên cao, mà bên bán cũng dừng tay quan sát sau các phiên rũ mạnh.",
+   "thay": "Thiếu tiền nghĩa là bên mua chưa đủ lực để xác nhận một nhịp tăng bền."
+  },
+  {
+   "tim": "Hôm nay khối ngoại tập trung xả mạnh nhất ở nhóm Ngân hàng và Tài chính: HDB bị bán ròng gần 99 tỷ, VPB bị bán 70 tỷ,",
+   "thay": "Hôm nay khối ngoại bán ròng nhiều nhất ở các mã ngân hàng và chứng khoán: HDB bị bán ròng gần 99 tỷ, VPX bị bán 70 tỷ,"
+  },
+  {
+   "tim": "là con số kỷ lục hơn 127.300 tỷ đồng",
+   "thay": "là hơn 127.300 tỷ đồng"
+  },
+  {
+   "tim": "họ chỉ gom nhẹ POW khoảng 176 tỷ",
+   "thay": "họ mua ròng POW khoảng 176 tỷ"
+  },
+  {
+   "tim": "Điều này giải thích vì sao rất nhiều anh chị mở tài khoản ra hôm nay thấy danh mục của mình không tăng, thậm chí còn đỏ nhẹ dù Index xanh đẹp. Thị trường đang bị méo tiếng rất nặng bởi nhóm cổ phiếu trụ, và tâm lý chung của số đông vẫn là gồng chịu nhiệt chứ chưa hề có dòng tiền lan tỏa rộng rãi.",
+   "thay": "Điều này nghĩa là màu xanh của chỉ số không phản ánh đúng mức tham gia của toàn thị trường. Nhưng em cần nói công bằng: số mã tăng là 162, nhiều hơn 127 mã giảm, nên không thể nói hôm nay chỉ có mỗi nhóm Vin tăng. Chỉ số bị méo, còn độ rộng vẫn nghiêng nhẹ về bên tăng."
+  },
+  {
+   "tim": "hiện đang nằm ngay trong vùng test ngắn hạn 1.692–1.695 điểm. Đây là vùng có độ mạnh vừa được tạo bởi chân nến tăng mạnh phiên trước.",
+   "thay": "hiện đang nằm sát phía trên vùng test ngắn hạn 1.692–1.696 điểm. Đây mới chỉ là vùng quan sát nhỏ, có hai lần chạm."
+  },
+  {
+   "tim": "Đây là vùng hỗ trợ cực mạnh rất mạnh, được hợp lưu",
+   "thay": "Đây là vùng hỗ trợ đáng tin nhất trong bảng em theo dõi, được hợp lưu"
+  },
+  {
+   "tim": "Kịch bản hành động rất cụ thể:",
+   "thay": "Hai kịch bản chính:"
+  },
+  {
+   "tim": "Hôm nay sắc đỏ vẫn bao trùm do khối ngoại xả mạnh.",
+   "thay": "Hôm nay ngành giảm nhẹ 0,16% và có phân hóa: CTG tăng, còn TCB, STB, MBB kéo điểm âm; khối ngoại bán ròng HDB, TCB, BID."
+  },
+  {
+   "tim": "Mốc hỗ trợ đáy cũ em theo dõi là 49,4; thủng mốc này là gãy cấu trúc ngắn hạn.",
+   "thay": "Mốc em theo dõi là 49,4, chính là đáy 20 phiên, mới chạm một lần. Thủng mốc này thì trong dữ liệu của em chưa có vùng hỗ trợ nào phía dưới."
+  },
+  {
+   "tim": "Tuy nhiên thanh khoản khớp toàn ngành vẫn ở mức rất thấp, cho thấy đây chỉ là nhịp nảy kỹ thuật đơn lẻ chứ chưa có sóng dòng.",
+   "thay": "Dịch vụ tài chính toàn ngành giảm 0,24%. Nhóm đầu ngành như SSI chưa lấy lại MA10 và MA20, thanh khoản chỉ bằng 0,78 lần TB20, nên em chưa xem đây là tín hiệu xác nhận."
+  },
+  {
+   "tim": "Thông tin M&A logistics ngoại giúp nhóm này có phản ứng phục hồi nhẹ.",
+   "thay": "Có thông tin M&A logistics ngoại đi cùng nhịp phục hồi nhẹ này, nhưng em chưa kiểm chứng được tin đó và chưa kết luận đó là nguyên nhân."
+  },
+  {
+   "tim": "do áp lực giá dầu Brent thế giới rơi 3,7%.",
+   "thay": "cùng chiều với giá dầu Brent thế giới giảm 3,7%. GAS kéo chỉ số âm 0,6 điểm và nằm sát đáy 20 phiên 68,0. Thủng mốc này thì mốc kế tiếp trong dữ liệu là 58,99, khá xa, rủi ro rộng hơn chuẩn."
+  },
+  {
+   "tim": "Nguyên nhân trực tiếp là giá vàng thế giới rớt thảm sát 3.500 USD/ounce kéo giá vàng trong nước lao dốc.",
+   "thay": "Em chưa có số liệu giá vàng trong bản số liệu hôm nay nên chưa kết luận nguyên nhân."
+  },
+  {
+   "tim": "Nhóm này được hỗ trợ bởi tin Hải Phòng giao đất 40.000 tỷ làm cảng Lạch Huyện và giá dầu giảm giúp bớt chi phí nhiên liệu.",
+   "thay": "Có tin Hải Phòng giao đất làm cảng Lạch Huyện, và giá dầu giảm có thể giúp bớt chi phí nhiên liệu. Nhưng em chưa kiểm chứng được tin và chưa kết luận đó là nguyên nhân khiến nhóm này tăng."
+  },
+  {
+   "tim": "DCM xanh 0,49% lên 30,55. DGC giảm 1,45% về 30,55, vẫn bị kẹp dưới gap xuống.",
+   "thay": "DCM xanh 0,49%. DGC giảm 1,45% về 30,55, sát đáy 20 phiên 30,5 và nằm dưới MA10, MA20, MA50, MA200. Em chưa có giá urê nên chưa kiểm chéo được cho nhóm phân đạm."
+  },
+  {
+   "tim": "Thông tin dự án Ô Môn 3 nhận 4.500 tỷ vốn ODA Nhật Bản đang kích hoạt dòng tiền vào nhóm điện.",
+   "thay": "Có thông tin dự án Ô Môn 3 nhận vốn ODA Nhật Bản, nhưng em chưa kiểm chứng và chưa xem đó là nguyên nhân của dòng tiền vào nhóm điện. Cũng cần nhớ tự doanh đã bán ròng POW 134 tỷ ở phiên 20/11."
+  },
+  {
+   "tim": "nổ volume x1,52 trung bình 20 phiên sau khi chạm vùng đáy cũ 44,05.",
+   "thay": "nổ volume 1,52 lần trung bình 20 phiên sau khi chạm đáy 44,05 ngay trong phiên hôm nay, cũng là mức thấp nhất 250 phiên."
+  },
+  {
+   "tim": "Dòng tiền thông minh đang tìm về nhóm có tăng trưởng lợi nhuận bền vững.",
+   "thay": "Một phiên chưa đủ để nói dòng tiền đang xoay vào công nghệ, vì FPT vẫn nằm dưới MA10, MA20, MA50 và MA200."
+  },
+  {
+   "tim": "từ vùng hỗ trợ đáy 20 phiên 44,05 điểm.",
+   "thay": "từ mức thấp 44,05, cũng là đáy 250 phiên vừa tạo ngay hôm nay."
+  },
+  {
+   "tim": "Mốc em theo dõi sát với FPT là vùng hỗ trợ đáy cũ 44,05. Thủng mốc này thì cấu trúc gãy, còn nếu tiếp tục giữ được thì mục tiêu nhịp hồi kỹ thuật ngắn hạn sẽ là vùng kháng cự 50,4 điểm. Anh chị có hàng lưu ý mốc 50,4 để chủ động cơ cấu.",
+   "thay": "Mốc em theo dõi sát với FPT là 44,05, mới có hai lần chạm, nên đây là vùng quan sát chứ chưa phải mốc đã được kiểm chứng. Thủng mốc này thì nhịp giảm tiếp tục, cách giá hiện tại khoảng 6%. Nếu giữ được, kháng cự kế tiếp là vùng 50,4, gần MA20. Về định giá, P/E của FPT khoảng 8,2 lần và P/B 1,98 lần, em chưa có số so sánh với lịch sử để nói là rẻ hay đắt."
+  },
+  {
+   "tim": "Khối ngoại mua ròng tới 176,5 tỷ — chiếm tới hơn một nửa tổng thanh khoản của POW.",
+   "thay": "Khối ngoại mua ròng tới 176,5 tỷ. Nhưng tự doanh đã bán ròng 134 tỷ POW ở phiên 20/11, một tín hiệu trái chiều."
+  },
+  {
+   "tim": "mục tiêu hướng tới sẽ là vùng đỉnh cũ 14,1.",
+   "thay": "kháng cự kế tiếp là vùng 14,1."
+  },
+  {
+   "tim": "Định giá P/B của POW hiện chỉ 0,95 lần, rất thấp so với mặt bằng chung.",
+   "thay": "Định giá P/B của POW hiện 0,95 lần, P/E 6,9 lần. Em chưa có số so sánh với ngành."
+  },
+  {
+   "tim": "Giá cổ phiếu rơi thảm do giá vàng thế giới rớt sát 3.500 USD/ounce làm bốc hơi lợi nhuận mảng kinh doanh vàng miếng và nhẫn.",
+   "thay": "Em chưa có số liệu giá vàng hay tin doanh nghiệp trong bản số liệu hôm nay nên chưa kết luận nguyên nhân."
+  },
+  {
+   "tim": "Anh chị tuyệt đối không bắt đáy khi cổ phiếu đang rơi thẳng đứng kèm thanh khoản giải chấp nhé.",
+   "thay": "Với cấu trúc này, em chưa thấy tín hiệu đáy nào để quan sát. Điều kiện cần là cổ phiếu lấy lại được vùng 13,3 trước. P/B 0,52 lần cho thấy giá đã chiết khấu sâu, nhưng định giá thấp không phải là tín hiệu xác nhận."
+  },
+  {
+   "tim": "Đèn cảnh báo NSI của hệ thống hiện vẫn duy trì màu ĐỎ. ",
+   "thay": ""
+  },
+  {
+   "tim": "xoay tiền cục bộ vào một vài mã ngách",
+   "thay": "dòng tiền riêng lẻ ở một vài mã như FPT, POW, GMD"
+  },
+  {
+   "tim": "Thanh khoản khớp lệnh phải cải thiện lên trên 10.000 tỷ và số mã tăng giữ vững trên 180 mã.",
+   "thay": "Thanh khoản khớp lệnh phải cải thiện, ít nhất quay lại trên mức TB5 khoảng 9.860 tỷ, và số mã tăng vẫn nhiều hơn số mã giảm khi nhóm Vin không còn gánh điểm."
+  },
+  {
+   "tim": "Nhóm Vin quay đầu trả điểm hoặc khối ngoại gia tăng quy mô bán ròng lên trên 800 tỷ.",
+   "thay": "Nhóm Vin quay đầu trả điểm hoặc khối ngoại bán ròng sâu hơn mức 418,9 tỷ của hôm nay."
+  },
+  {
+   "tim": "Giữ được mốc này thì thị trường còn phân hóa chơi được, thủng mốc này thì phải hạ tỷ trọng quản trị rủi ro ngay.",
+   "thay": "Giữ được mốc này thì kịch bản phục hồi kỹ thuật vẫn còn. Thủng mốc này thì kịch bản đó bị vô hiệu và vùng 1.650 là mốc kế tiếp."
+  }
+ ],
+ "slide": {
+  "cau_hoi": "Dòng tiền thật sự đang ở đâu khi Vin gánh gần hết điểm tăng?",
+  "regime": "Hồi kỹ thuật, thiếu tiền",
+  "ma_dang_noi": [
+   "FPT",
+   "POW",
+   "PNJ"
+  ],
+  "ly_do": {
+   "FPT": "Bật 4% từ đáy 250 phiên, nổ volume 1,5 lần nhưng vẫn dưới mọi MA",
+   "POW": "Ngoại mua ròng 176 tỷ, vượt MA10/20/50 nhưng tự doanh bán ròng 20/11",
+   "PNJ": "Giảm sàn với volume gấp 2,1 lần TB20, chưa có vùng hỗ trợ trong dữ liệu"
+  },
+  "tieu_de_ma": {
+   "FPT": "Bật từ đáy 250 phiên, vẫn dưới MA",
+   "POW": "Ngoại mua ròng, trên MA10–50",
+   "PNJ": "Giảm sàn, chưa có hỗ trợ"
+  }
+ }
+}

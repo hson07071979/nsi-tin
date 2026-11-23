@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-11-22T08:16+07:00",
+ "cap_nhat": "2026-11-23T07:05+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 710,
-   "ty_le_dung": 42.3
+   "n": 728,
+   "ty_le_dung": 41.5
   },
   "phe_than_trong": {
-   "n": 460,
-   "ty_le_dung": 56.5
+   "n": 470,
+   "ty_le_dung": 56.8
   },
   "phe_vi_mo": {
-   "n": 588,
-   "ty_le_dung": 47.1
+   "n": 606,
+   "ty_le_dung": 46.2
   },
   "tab_web": {
-   "n": 853,
-   "ty_le_dung": 48.3
+   "n": 879,
+   "ty_le_dung": 47.8
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 928,
-   "ty_le_dung": 48.5
+   "n": 954,
+   "ty_le_dung": 48.0
   },
   "xac_minh_da_xac_minh": {
-   "n": 891,
-   "ty_le_dung": 48.5
+   "n": 917,
+   "ty_le_dung": 48.0
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,448 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-10-30",
-   "tab": "web",
-   "chu_de": "Sửa Luật Chứng khoán: Đặt trọng tâm bảo vệ quyền lợi nhà đầu tư",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "SSI",
-   "du_bao": 1,
-   "vuot_t0": -0.73,
-   "vuot_t4": 4.93,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-10-30",
-   "tab": "web",
-   "chu_de": "Sửa Luật Chứng khoán: Đặt trọng tâm bảo vệ quyền lợi nhà đầu tư",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCI",
-   "du_bao": 1,
-   "vuot_t0": -1.83,
-   "vuot_t4": 6.37,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Giá vàng thế giới và trong nước lao dốc mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PNJ",
-   "du_bao": 1,
-   "vuot_t0": 2.42,
-   "vuot_t4": -1.97,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Cổ phiếu công nghệ Mỹ bị xả hàng, chứng khoán Mỹ đỏ lửa",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": -2.97,
-   "vuot_t4": -2.67,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Giảm 30% thuế thu nhập cho doanh nghiệp doanh thu dưới 10 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MWG",
-   "du_bao": 1,
-   "vuot_t0": -0.39,
-   "vuot_t4": 0.53,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Giảm 30% thuế thu nhập cho doanh nghiệp doanh thu dưới 10 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MSN",
-   "du_bao": 1,
-   "vuot_t0": 0.92,
-   "vuot_t4": 5.22,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Lợi nhuận 797 doanh nghiệp niêm yết quý 3 tăng trưởng 35,8%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -1.08,
-   "vuot_t4": 1.89,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Lợi nhuận 797 doanh nghiệp niêm yết quý 3 tăng trưởng 35,8%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MWG",
-   "du_bao": 1,
-   "vuot_t0": -0.39,
-   "vuot_t4": 0.53,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Lợi nhuận 797 doanh nghiệp niêm yết quý 3 tăng trưởng 35,8%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VCB",
-   "du_bao": -1,
-   "vuot_t0": -3.02,
-   "vuot_t4": -3.86,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Nhóm doanh nghiệp ngành xăng dầu báo lợi nhuận tăng vọt",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "BSR",
-   "du_bao": 1,
-   "vuot_t0": -0.04,
-   "vuot_t4": -3.96,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Nhóm doanh nghiệp ngành xăng dầu báo lợi nhuận tăng vọt",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "OIL",
-   "du_bao": 1,
-   "vuot_t0": -0.53,
-   "vuot_t4": -0.6,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Nhóm doanh nghiệp ngành xăng dầu báo lợi nhuận tăng vọt",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "PLX",
-   "du_bao": 1,
-   "vuot_t0": -1.17,
-   "vuot_t4": -0.98,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "TP.HCM thông qua Quy hoạch tổng thể tầm nhìn 100 năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "BCM",
-   "du_bao": 1,
-   "vuot_t0": -1.48,
-   "vuot_t4": 0.02,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "TP.HCM thông qua Quy hoạch tổng thể tầm nhìn 100 năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": -2.02,
-   "vuot_t4": 1.12,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "TP.HCM thông qua Quy hoạch tổng thể tầm nhìn 100 năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": 0.38,
-   "vuot_t4": 3.73,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "HDBank công bố lợi nhuận 9 tháng đạt 18.379 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HDB",
-   "du_bao": 1,
-   "vuot_t0": -0.46,
-   "vuot_t4": 1.38,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Tổng Giám đốc Khoáng sản TKV (KSV) bị khởi tố",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "KSV",
-   "du_bao": -1,
-   "vuot_t0": -6.9,
-   "vuot_t4": -5.92,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-01",
-   "tab": "web",
-   "chu_de": "Đấu giá gần 80 triệu cổ phiếu Seaprodex không thành công",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "SEA",
-   "du_bao": -1,
-   "vuot_t0": 4.57,
-   "vuot_t4": 0.93,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-02",
-   "tab": "web",
-   "chu_de": "Chính phủ giảm thuế xăng 0% và giảm giá điện kiềm chế lạm phát",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -1.08,
-   "vuot_t4": 1.89,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-02",
-   "tab": "web",
-   "chu_de": "Chính phủ giảm thuế xăng 0% và giảm giá điện kiềm chế lạm phát",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "NKG",
-   "du_bao": 1,
-   "vuot_t0": 0.09,
-   "vuot_t4": 3.03,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-02",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng kỷ lục 23.700 tỷ đồng trong tháng 10",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": -0.56,
-   "vuot_t4": 6.63,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-02",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng kỷ lục 23.700 tỷ đồng trong tháng 10",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "LPB",
-   "du_bao": -1,
-   "vuot_t0": -2.66,
-   "vuot_t4": -0.73,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-02",
-   "tab": "web",
-   "chu_de": "Ngân hàng hạ lãi suất tiết kiệm, tín dụng tăng 11,94%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -1.08,
-   "vuot_t4": 0.67,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-02",
-   "tab": "web",
-   "chu_de": "Ngân hàng hạ lãi suất tiết kiệm, tín dụng tăng 11,94%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VPB",
-   "du_bao": 1,
-   "vuot_t0": -4.33,
-   "vuot_t4": -2.99,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-02",
-   "tab": "web",
-   "chu_de": "Vietcombank trích lập dự phòng đột biến 5.000 tỷ đồng quý 3",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VCB",
-   "du_bao": 1,
-   "vuot_t0": -3.02,
-   "vuot_t4": -3.86,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-02",
-   "tab": "web",
-   "chu_de": "Vietcombank trích lập dự phòng đột biến 5.000 tỷ đồng quý 3",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -0.04,
-   "vuot_t4": 6.05,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
   {
    "ngay": "2026-11-02",
    "tab": "web",
@@ -5133,6 +4691,448 @@
     "lac_quan": true,
     "than_trong": true,
     "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "NHNN linh hoạt công cụ thanh khoản cuối năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.9,
+   "vuot_t4": -2.04,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "NHNN linh hoạt công cụ thanh khoản cuối năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -1.07,
+   "vuot_t4": -1.78,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Lãi suất trái phiếu ngân hàng neo cao sát 9%",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "VPB",
+   "du_bao": -1,
+   "vuot_t0": -1.92,
+   "vuot_t4": -4.58,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Lãi suất trái phiếu ngân hàng neo cao sát 9%",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "TPB",
+   "du_bao": -1,
+   "vuot_t0": -2.43,
+   "vuot_t4": -1.97,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Ngân hàng Việt đẩy mạnh huy động vốn ngoại",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VPB",
+   "du_bao": 1,
+   "vuot_t0": -1.92,
+   "vuot_t4": -4.58,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Ngân hàng Việt đẩy mạnh huy động vốn ngoại",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": -2.63,
+   "vuot_t4": -0.32,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Ngân hàng Việt đẩy mạnh huy động vốn ngoại",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -0.74,
+   "vuot_t4": -2.99,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "VN-Index tích lũy quanh MA10-MA20, thanh khoản sụt giảm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": -1.51,
+   "vuot_t4": -7.52,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Quan chức Fed cảnh báo chưa hoàn thành mục tiêu lạm phát",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": 0.37,
+   "vuot_t4": -0.23,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Quan chức Fed cảnh báo chưa hoàn thành mục tiêu lạm phát",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "MSN",
+   "du_bao": -1,
+   "vuot_t0": 0.31,
+   "vuot_t4": 0.83,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Chính phủ tháo gỡ vướng mắc Luật BĐS và Nhà ở",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 0.37,
+   "vuot_t4": -0.23,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Chính phủ tháo gỡ vướng mắc Luật BĐS và Nhà ở",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "TCH",
+   "du_bao": 1,
+   "vuot_t0": -3.45,
+   "vuot_t4": 5.62,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Áp lực dòng tiền kinh doanh âm tại ngành bán lẻ",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "MWG",
+   "du_bao": -1,
+   "vuot_t0": -0.39,
+   "vuot_t4": 0.88,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Áp lực dòng tiền kinh doanh âm tại ngành bán lẻ",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "FRT",
+   "du_bao": -1,
+   "vuot_t0": -0.11,
+   "vuot_t4": 3.34,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Xuất nhập khẩu 10 tháng bứt phá, Hà Nội đẩy mạnh đầu tư công",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": -3.2,
+   "vuot_t4": -6.43,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Xuất nhập khẩu 10 tháng bứt phá, Hà Nội đẩy mạnh đầu tư công",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.11,
+   "vuot_t4": -0.19,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Xuất nhập khẩu 10 tháng bứt phá, Hà Nội đẩy mạnh đầu tư công",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": -0.95,
+   "vuot_t4": -1.51,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Con gái Chủ tịch Thép Nam Kim đăng ký mua 5 triệu cổ phiếu",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NKG",
+   "du_bao": 1,
+   "vuot_t0": -0.92,
+   "vuot_t4": 1.04,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Con gái Chủ tịch Thép Nam Kim đăng ký mua 5 triệu cổ phiếu",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.11,
+   "vuot_t4": -0.19,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Cao su Phước Hòa báo lãi ròng tăng nhưng kinh doanh cốt lõi giảm",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PHR",
+   "du_bao": -1,
+   "vuot_t0": -1.3,
+   "vuot_t4": -3.8,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Giá vàng thế giới dưới 3.900 USD/ounce, dự báo chịu áp lực giảm",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "PNJ",
+   "du_bao": -1,
+   "vuot_t0": -3.46,
+   "vuot_t4": -7.04,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Chiến lược đầu tư năm 2027 từ đại diện MBS",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.11,
+   "vuot_t4": -0.19,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Danh mục đầu tư cổ phiếu 262.600 tỷ đồng của Viettel",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.9,
+   "vuot_t4": -2.04,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Danh mục đầu tư cổ phiếu 262.600 tỷ đồng của Viettel",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "CTR",
+   "du_bao": 1,
+   "vuot_t0": -1.9,
+   "vuot_t4": -3.34,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Lịch chốt quyền cổ tức tiền mặt tuần 16-20/11",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PAN",
+   "du_bao": 1,
+   "vuot_t0": -1.0,
+   "vuot_t4": -2.65,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-16",
+   "tab": "web",
+   "chu_de": "Lịch chốt quyền cổ tức tiền mặt tuần 16-20/11",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VLB",
+   "du_bao": 1,
+   "vuot_t0": -0.49,
+   "vuot_t4": -1.38,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
    }
   }
  ],

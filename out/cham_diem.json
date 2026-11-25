@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-11-25T08:16+07:00",
+ "cap_nhat": "2026-11-25T15:24+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 746,
-   "ty_le_dung": 41.7
+   "n": 754,
+   "ty_le_dung": 41.5
   },
   "phe_than_trong": {
-   "n": 487,
-   "ty_le_dung": 55.9
+   "n": 493,
+   "ty_le_dung": 56.2
   },
   "phe_vi_mo": {
-   "n": 622,
-   "ty_le_dung": 45.7
+   "n": 629,
+   "ty_le_dung": 45.6
   },
   "tab_web": {
-   "n": 905,
-   "ty_le_dung": 47.3
+   "n": 917,
+   "ty_le_dung": 47.1
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 980,
-   "ty_le_dung": 47.6
+   "n": 992,
+   "ty_le_dung": 47.4
   },
   "xac_minh_da_xac_minh": {
-   "n": 943,
-   "ty_le_dung": 47.5
+   "n": 955,
+   "ty_le_dung": 47.3
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,210 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-03",
-   "tab": "web",
-   "chu_de": "Tỷ giá VND giữ vững vị thế top đầu châu Á so với USD",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VJC",
-   "du_bao": 1,
-   "vuot_t0": 0.57,
-   "vuot_t4": 1.45,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-03",
-   "tab": "web",
-   "chu_de": "Lợi nhuận ngành chứng khoán quý III sụt giảm mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": 2.24,
-   "vuot_t4": 5.36,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-03",
-   "tab": "web",
-   "chu_de": "Lợi nhuận ngành chứng khoán quý III sụt giảm mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "VND",
-   "du_bao": -1,
-   "vuot_t0": 0.27,
-   "vuot_t4": 10.09,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-03",
-   "tab": "web",
-   "chu_de": "Giá vàng miếng SJC neo cao ở mốc 140 triệu đồng/lượng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "PNJ",
-   "du_bao": 1,
-   "vuot_t0": -4.8,
-   "vuot_t4": -9.18,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-04",
-   "tab": "web",
-   "chu_de": "Cổ phiếu ngành thép bứt phá ngược dòng hút dòng tiền",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": 0.15,
-   "vuot_t4": -2.56,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-04",
-   "tab": "web",
-   "chu_de": "Cổ phiếu ngành thép bứt phá ngược dòng hút dòng tiền",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HSG",
-   "du_bao": 1,
-   "vuot_t0": 1.77,
-   "vuot_t4": -0.69,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-04",
-   "tab": "web",
-   "chu_de": "Cổ phiếu ngành thép bứt phá ngược dòng hút dòng tiền",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "NKG",
-   "du_bao": 1,
-   "vuot_t0": 1.34,
-   "vuot_t4": -2.56,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-04",
-   "tab": "web",
-   "chu_de": "Sacombank tung gói tín dụng ưu đãi lãi suất 7,9%/năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "STB",
-   "du_bao": 1,
-   "vuot_t0": -0.31,
-   "vuot_t4": 2.1,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-04",
-   "tab": "web",
-   "chu_de": "Ngân hàng MSB được chấp thuận tăng vốn lên tối đa 46.800 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MSB",
-   "du_bao": 1,
-   "vuot_t0": -0.42,
-   "vuot_t4": -1.63,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-04",
-   "tab": "web",
-   "chu_de": "FPT vận hành nhà máy kiểm thử và đóng gói chip bán dẫn",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": 4.98,
-   "vuot_t4": -1.56,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-04",
-   "tab": "web",
-   "chu_de": "Dự thảo quy định cơ chế thử nghiệm sandbox trong chứng khoán",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "SSI",
-   "du_bao": 1,
-   "vuot_t0": 4.56,
-   "vuot_t4": 5.28,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-04",
-   "tab": "web",
-   "chu_de": "Dự thảo quy định cơ chế thử nghiệm sandbox trong chứng khoán",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCI",
-   "du_bao": 1,
-   "vuot_t0": 4.9,
-   "vuot_t4": 2.98,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
   {
    "ngay": "2026-11-04",
    "tab": "web",
@@ -5134,6 +4930,210 @@
     "lac_quan": false,
     "than_trong": null,
     "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Tỷ giá trung tâm lập kỷ lục mới, NHNN tăng 5 phiên",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "DGC",
+   "du_bao": 1,
+   "vuot_t0": -0.33,
+   "vuot_t4": -2.05,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Tỷ giá trung tâm lập kỷ lục mới, NHNN tăng 5 phiên",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": 2.29,
+   "vuot_t4": 1.66,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Định giá VN-Index hấp dẫn khi loại nhóm Vingroup",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -1.25,
+   "vuot_t4": -2.25,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Định giá VN-Index hấp dẫn khi loại nhóm Vingroup",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": 0.58,
+   "vuot_t4": -2.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Chứng khoán Mỹ giảm mạnh do cổ phiếu công nghệ bị xả",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": -1.82,
+   "vuot_t4": -2.78,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Novaland được gia hạn thời gian chào bán cổ phiếu đến 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NVL",
+   "du_bao": -1,
+   "vuot_t0": 0.89,
+   "vuot_t4": -6.38,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "HDBank tự tin hướng tới mục tiêu lợi nhuận 30.100 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HDB",
+   "du_bao": 1,
+   "vuot_t0": 0.7,
+   "vuot_t4": -0.85,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Tín dụng nền kinh tế đạt 20,8 triệu tỷ đồng tính đến 26/10",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MWG",
+   "du_bao": 1,
+   "vuot_t0": 0.83,
+   "vuot_t4": -1.97,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Tín dụng nền kinh tế đạt 20,8 triệu tỷ đồng tính đến 26/10",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -1.25,
+   "vuot_t4": -2.25,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Việt Nam cần hơn 136 tỷ USD phát triển nguồn và lưới điện",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "GEE",
+   "du_bao": 1,
+   "vuot_t0": -2.09,
+   "vuot_t4": 1.28,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Việt Nam cần hơn 136 tỷ USD phát triển nguồn và lưới điện",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": 2.51,
+   "vuot_t4": 2.65,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-18",
+   "tab": "web",
+   "chu_de": "Vĩnh Hoàn chốt quyền chi trả cổ tức tiền mặt 30%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VHC",
+   "du_bao": 1,
+   "vuot_t0": 0.59,
+   "vuot_t4": -0.45,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
    }
   }
  ],

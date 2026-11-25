@@ -1,0 +1,163 @@
+{
+ "ngay": "2026-11-25",
+ "ban_goc": "cach_1_luot",
+ "kiem_tra": [
+  "Số liệu chính (VN-Index, breadth, thanh khoản, khối ngoại, Vin) khớp FACT; mọi mốc theo dõi của 31 mã truy được về vùng/MA/đáy trong brief, trừ FPT 48,3 (đổi thành MA10 47,9) và PVS đáy 23,5 (bỏ).",
+  "Bản Gemini ĐẠT: 3.290 chữ, đủ 10 phần, model gemini-3.8-flash, không cảnh báo.",
+  "Gỡ 'KOSPI -6%' (không có trong FACT; thay bằng Thượng Hải -2,03%); gỡ 'Brent thấp nhất 3 tháng' (FACT chỉ có đỉnh 20 phiên 117,64).",
+  "Gỡ 'bán ròng kỷ lục' (không có dữ liệu so sánh lịch sử); SAB KL gấp 3,68 lần (không phải 3,6); đổi 'mục tiêu' thành 'kháng cự kế tiếp'.",
+  "Gỡ nhân quả DXY/US10Y -> khối ngoại, dầu -> dầu khí, và kết luận xoay ngành từ một phiên (SAB); bỏ câu 'đèn NSI', bỏ 'hạ tỷ trọng ngay', 'SL quanh 49,4'.",
+  "Regime 'Phân phối' không khớp (chỉ số dưới cả MA200, sát đáy 5 sao) nên đổi thành dò đáy chưa xác nhận.",
+  "Lệch nguồn: breadth 84/227 (bảng) và 87/241 (đếm đối chiếu); lời thoại dùng 84/227.",
+  "Thiếu dữ liệu: tự doanh phiên hôm nay (mới tới 23/11)."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "regime.ten",
+   "gia_tri": "Dò đáy, chưa xác nhận (thiếu tiền)"
+  },
+  {
+   "duong_dan": "the_gioi[0].nguong",
+   "gia_tri": "Đỉnh 20 phiên 117,64 USD/thùng; hiện 87,17 (-4,63%)"
+  },
+  {
+   "duong_dan": "dong_tien",
+   "gia_tri": "Khối ngoại bán ròng rất mạnh 5.674 tỷ đồng trên HOSE, tuy nhiên bán ròng đột biến tập trung tại VIC (-4.701 tỷ đồng), tiếp theo là MSN (-123 tỷ), VIX (-59,5 tỷ). Lũy kế tháng 11 khối ngoại bán ròng 11.090 tỷ đồng. Tự doanh chưa có dữ liệu phiên hôm nay (phiên gần nhất 23/11 mua ròng 357,5 tỷ đồng). Đánh giá tổng thể dòng tiền ngoại đang ở trạng thái risk-off kết hợp bán tập trung."
+  },
+  {
+   "duong_dan": "nganh[6].ma[1].thung_thi",
+   "gia_tri": null
+  },
+  {
+   "duong_dan": "nganh[12].ma[0].muc_tieu",
+   "gia_tri": 47.9
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "Đây chính là mức thấp nhất trong 3 tháng qua.",
+   "thay": "Mức này thấp hơn rất xa đỉnh 20 phiên là 117,64 USD."
+  },
+  {
+   "tim": "Kênh truyền dẫn ở đây rất rõ ràng: chừng nào DXY còn neo cao và lợi suất Mỹ chưa chịu hạ nhiệt, chênh lệch lãi suất vẫn gây sức ép lên tỷ giá trong nước, và đó là lý do dòng vốn ngoại chưa thể quay lại mua ròng mạnh mẽ.",
+   "thay": "Kênh truyền dẫn ở đây rất rõ ràng: chừng nào DXY còn neo cao và lợi suất Mỹ chưa chịu hạ nhiệt, chênh lệch lãi suất vẫn gây sức ép lên tỷ giá trong nước. Đây là một áp lực cần theo dõi, còn cấu trúc bán hôm nay chưa đủ để chứng minh DXY hay lợi suất Mỹ là nguyên nhân khiến khối ngoại bán."
+  },
+  {
+   "tim": "Nhìn sang thị trường châu Á phiên chiều nay, KOSPI Hàn Quốc rơi hơn 6%, Nikkei 225 giảm gần 2,8%, Hang Seng mất hơn 1%.",
+   "thay": "Nhìn sang thị trường châu Á phiên chiều nay, Thượng Hải giảm hơn 2%, Nikkei 225 giảm gần 2,8%, Hang Seng mất hơn 1%."
+  },
+  {
+   "tim": "Về dòng tiền khối ngoại, bảng thống kê ghi nhận họ bán ròng kỷ lục 5.674 tỷ đồng.",
+   "thay": "Về dòng tiền khối ngoại, bảng thống kê ghi nhận họ bán ròng rất mạnh 5.674 tỷ đồng."
+  },
+  {
+   "tim": "Điều này chứng minh phiên giảm hôm nay phản ánh đúng thực chất suy yếu của đa số cổ phiếu trên bảng điện, chứ không phải hiện tượng méo mó do một vài cổ phiếu lớn gây ra.",
+   "thay": "Điều này cho thấy phiên giảm hôm nay phản ánh đúng thực chất suy yếu của đa số cổ phiếu trên bảng điện, chứ không phải hiện tượng méo mó do một vài cổ phiếu lớn gây ra."
+  },
+  {
+   "tim": "Mốc theo dõi của VCB là 49,4; nếu thủng 49,4 thì cấu trúc gãy hoàn toàn, cổ phiếu sẽ rơi vào vùng đáy lịch sử mới, anh chị nào cầm phải SL quanh 49,4 ngay.",
+   "thay": "Mốc theo dõi của VCB là 49,4; nếu thủng 49,4 thì cấu trúc gãy hoàn toàn, cổ phiếu sẽ rơi vào vùng đáy lịch sử mới."
+  },
+  {
+   "tim": "Mốc theo dõi của CTG là 29,3, thủng 29,3 thì về 28,85, mục tiêu hồi phục là vùng cản 30,66.",
+   "thay": "Mốc theo dõi của CTG là 29,3, thủng 29,3 thì về 28,85, kháng cự kế tiếp là 30,66."
+  },
+  {
+   "tim": "TCB đóng 20,7, đang test vùng hỗ trợ 20,4–20,93; mốc theo dõi là 20,4, thủng 20,4 thì lui về 19,7, mục tiêu hướng tới cản 21,07.",
+   "thay": "TCB đóng 20,7, đang test vùng hỗ trợ 20,4–20,93; mốc theo dõi là 20,4, thủng 20,4 thì lui về 19,7, kháng cự kế tiếp là 21,07."
+  },
+  {
+   "tim": "STB là mã giữ nền cao trên MA200, đóng 69,3, đang test vùng 68,3–70,2; thủng 68,3 thì hỗ trợ nằm ở 64,8, mục tiêu là 72,3.",
+   "thay": "STB là mã giữ nền cao trên MA200, đóng 69,3, đang test vùng 68,3–70,2; thủng 68,3 thì hỗ trợ nằm ở 64,8, kháng cự kế tiếp là 72,3."
+  },
+  {
+   "tim": "Mốc theo dõi của SSI là đáy cũ 19,2; nếu thủng 19,2 thì sẽ trượt về đáy 20 phiên tại 18,5, mục tiêu hồi phục gần nhất là 19,65.",
+   "thay": "Mốc theo dõi của SSI là đáy cũ 19,2; nếu thủng 19,2 thì sẽ trượt về đáy 20 phiên tại 18,5, kháng cự kế tiếp là 19,65."
+  },
+  {
+   "tim": "VND giảm 3,11% về 14,0, đang chạm mép dưới vùng hỗ trợ 13,9–14,1; nếu thủng 13,9 thì hỗ trợ tiếp theo tận 12,8, tức là cách tới hơn 8%, rộng hơn chuẩn 7% của chúng ta, nên anh chị phải quản trị chặt nếu thủng 13,9.",
+   "thay": "VND giảm 3,11% về 14,0, đang chạm mép dưới vùng hỗ trợ 13,9–14,1; nếu thủng 13,9 thì hỗ trợ tiếp theo tận 12,8, tức là cách tới hơn 8%, rộng hơn chuẩn 7% của chúng ta, nên rủi ro lớn hơn nếu thủng 13,9."
+  },
+  {
+   "tim": "Nhóm vốn hóa lớn như VIC đóng 245,4 chỉ giảm nhẹ 0,12%, vẫn giữ trên MA50 và MA200, đang test vùng 242,8–246,5; mốc theo dõi của VIC là 242,8, thủng mốc này thì về 235,6, mục tiêu là 251,0.",
+   "thay": "Nhóm vốn hóa lớn như VIC đóng 245,4 chỉ giảm nhẹ 0,12%, vẫn giữ trên MA50 và MA200, đang test vùng 242,8–246,5; mốc theo dõi của VIC là 242,8, thủng mốc này thì về 235,6, kháng cự kế tiếp là 251,0."
+  },
+  {
+   "tim": "IDC là điểm sáng hiếm hoi khi tăng 0,57% lên 35,0 nhờ khối ngoại mua ròng gần 26 tỷ, cổ phiếu nằm trên MA50, mốc theo dõi là 34,0, mục tiêu là 35,13.",
+   "thay": "IDC là điểm sáng hiếm hoi khi tăng 0,57% lên 35,0 nhờ khối ngoại mua ròng gần 26 tỷ, cổ phiếu nằm trên MA50, mốc theo dõi là 34,0, kháng cự kế tiếp là 35,13."
+  },
+  {
+   "tim": "Nhóm Dầu khí là nhóm giảm sâu nhất hôm nay, mất hơn 2% điểm số ngành do giá dầu thế giới lao dốc.",
+   "thay": "Nhóm Dầu khí là nhóm giảm sâu nhất hôm nay, mất hơn 2% điểm số ngành trong lúc giá dầu thế giới giảm mạnh."
+  },
+  {
+   "tim": "SAB bùng nổ tăng 2,44% lên 44,05 với khối lượng gấp gần 3,7 lần trung bình 20 phiên, khối ngoại mua ròng gần 29 tỷ, cổ phiếu vượt lên trên MA200; mốc theo dõi là 43,01, mục tiêu là 44,35.",
+   "thay": "SAB bùng nổ tăng 2,44% lên 44,05 với khối lượng gấp gần 3,7 lần trung bình 20 phiên, khối ngoại mua ròng gần 29 tỷ, cổ phiếu vượt lên trên MA200; mốc theo dõi là 43,01, kháng cự kế tiếp là 44,35."
+  },
+  {
+   "tim": "Nhóm Vận tải cảng biển giao dịch tích cực hơn thị trường chung: GMD tăng 1,16% lên 52,5, nằm trên MA200, đang test cản 52,14–53,45, mốc theo dõi là 52,14, mục tiêu 53,74; HAH giữ sắc xanh nhẹ ở 46,25.",
+   "thay": "Nhóm Vận tải cảng biển giao dịch tích cực hơn thị trường chung: GMD tăng 1,16% lên 52,5, nằm trên MA200, đang test cản 52,14–53,45, mốc theo dõi là 52,14, kháng cự kế tiếp 53,74; HAH giữ sắc xanh nhẹ ở 46,25."
+  },
+  {
+   "tim": "Nhóm Phân bón hóa chất có BFC tăng mạnh 1,69% lên 60,0 với thanh khoản gấp 4,7 lần trung bình, dẫn đầu sức mạnh ngành; mốc theo dõi của BFC là 58,9, mục tiêu là 61,0.",
+   "thay": "Nhóm Phân bón hóa chất có BFC tăng mạnh 1,69% lên 60,0 với thanh khoản gấp 4,7 lần trung bình, dẫn đầu sức mạnh ngành; mốc theo dõi của BFC là 58,9, kháng cự kế tiếp là 61,0."
+  },
+  {
+   "tim": "Mốc theo dõi của FPT là 44,05; nếu thủng 44,05 thì cấu trúc trung hạn gãy hoàn toàn, mục tiêu hồi phục ngắn nhất là 48,3.",
+   "thay": "Mốc theo dõi của FPT là 44,05; nếu thủng 44,05 thì cấu trúc trung hạn gãy hoàn toàn, kháng cự gần nhất là MA10 quanh 47,9."
+  },
+  {
+   "tim": "Khi một mã trụ cột có tính thị trường cao như HPG mà không giữ được đáy thì áp lực điều chỉnh lên chỉ số chung sẽ còn kéo dài.",
+   "thay": "Khi một mã trụ cột có tính thị trường cao như HPG mà không giữ được đáy thì áp lực điều chỉnh lên chỉ số chung có thể còn kéo dài."
+  },
+  {
+   "tim": "Mốc tiếp theo cần theo dõi của HPG là 19,6, thủng 19,6 thì anh chị phải dứt khoát quản trị rủi ro.",
+   "thay": "Mốc tiếp theo cần theo dõi của HPG là 19,6, thủng 19,6 thì rủi ro của mã này tăng rõ."
+  },
+  {
+   "tim": "Cổ phiếu này trước đó có nhịp tăng khá tốt trên MA50, nhưng chỉ một phiên bán dồn dập đã xóa sạch thành quả và rơi thẳng về hỗ trợ 11,8.",
+   "thay": "Cổ phiếu này trước đó có nhịp tăng khá tốt trên MA50, nhưng chỉ một phiên bán dồn dập đã mất một phần đáng kể thành quả và rơi thẳng về hỗ trợ 11,8."
+  },
+  {
+   "tim": "SAB hôm nay tăng 2,44% lên 44,05, khối lượng đạt hơn 3,6 lần trung bình 20 phiên, khối ngoại mua ròng gần 29 tỷ.",
+   "thay": "SAB hôm nay tăng 2,44% lên 44,05, khối lượng đạt gần 3,7 lần trung bình 20 phiên, khối ngoại mua ròng gần 29 tỷ."
+  },
+  {
+   "tim": "SAB vượt lên trên cả MA50 lẫn MA200, cho thấy dòng tiền thông minh đang tìm nơi trú ẩn ở những mã phòng thủ, định giá rẻ với P/E 11,9 và có câu chuyện riêng.",
+   "thay": "SAB vượt lên trên cả MA50 lẫn MA200, nhưng mới là một phiên nên chưa đủ để kết luận dòng tiền xoay sang nhóm phòng thủ; định giá ở mức P/E 11,9 và có câu chuyện riêng."
+  },
+  {
+   "tim": "Tổng hợp lại, thị trường hiện tại đang ở chế độ Phân phối và Dò đáy trong trạng thái thiếu tiền.",
+   "thay": "Tổng hợp lại, thị trường hiện tại đang ở chế độ dò đáy, chưa xác nhận, trong trạng thái thiếu tiền."
+  },
+  {
+   "tim": "Kịch bản củng cố là chỉ số tiếp tục giữ vững trên 1.665 điểm và khối ngoại hạ nhiệt áp lực bán sau khi cơ cấu xong VIC.",
+   "thay": "Kịch bản củng cố là chỉ số tiếp tục giữ vững trên 1.665 điểm và khối ngoại hạ nhiệt áp lực bán sau phiên bán tập trung ở VIC."
+  },
+  {
+   "tim": "Nếu thủng dứt khoát 1.665 điểm, anh chị hạ tỷ trọng ngay lập tức để chờ đợi vùng cân bằng mới.",
+   "thay": "Nếu thủng dứt khoát 1.665 điểm, rủi ro thị trường tăng lên và cần chờ thêm tín hiệu về vùng cân bằng mới."
+  },
+  {
+   "tim": "Hệ thống đèn NSI tiếp tục duy trì màu ĐỎ từ ngày 19 tháng 11 đến nay, hoàn toàn khớp với diễn biến thận trọng trên bảng điện. ",
+   "thay": ""
+  }
+ ],
+ "slide": {
+  "ma_dang_noi": [
+   "HPG",
+   "SAB",
+   "HDC"
+  ],
+  "ly_do": {
+   "HPG": "Đóng cửa 20,05, dưới đáy cũ 20,35 nên dự báo giữ đáy sai; mốc kế tiếp 19,6.",
+   "SAB": "Tăng 2,44%, khối lượng gấp ~3,7 lần TB20, vượt MA200, khối ngoại mua ròng ~29 tỷ.",
+   "HDC": "Giảm sàn 6,64% về 11,95 khi thanh khoản thị trường thấp, mốc 11,8."
+  },
+  "tieu_de_ma": {
+   "HPG": "Gãy đáy cũ 20,35",
+   "SAB": "Điểm sáng nổ volume",
+   "HDC": "Giảm sàn, mốc 11,8"
+  }
+ }
+}

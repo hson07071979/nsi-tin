@@ -1,0 +1,220 @@
+{
+ "ngay": "2026-11-26",
+ "ban_goc": "cach_1_luot",
+ "che_do": "kiem",
+ "kiem_tra": [
+  "Bản Gemini đạt: 2.881 chữ, đủ 10 phần; model dự phòng gemini-3.5-flash-lite, chỉ kiểm.",
+  "Regime lệch: phan_tich ghi Distribution, lời thoại ghi phân phối + Capitulation; thống nhất Capitulation (chưa xác nhận kết thúc) vì chỉ số đã ở đáy 20 phiên, thủng MA200 8,55%, không còn ở vùng đỉnh.",
+  "co_tien ghi 'thiếu tiền' nhưng khớp lệnh 1,19 lần TB20: sửa thành có tiền, nghiêng về lực bán.",
+  "Breadth hai nguồn lệch: 40/273 và 47/291; đã ghi rõ trong lời thoại.",
+  "Brent giảm 23% so với đỉnh 20 phiên (không phải 21%); bỏ câu nhân quả DXY/lãi suất sang khối ngoại và dầu sang dầu khí.",
+  "VIC: bản Gemini ghi trên MA50 nhưng 230 < MA50 233,52; sửa. sl VIC 211,5 xa hơn 7% nên đổi 219,1. HPG sl 18,2 không có căn cứ trong FACT, bỏ. TCB mốc theo dõi thống nhất với lời thoại 18,87–19,43 (sl 18,51).",
+  "Bỏ 'mức dừng', 'mục tiêu', 'chuẩn 7%', 'mốc cắt lỗ', 'đèn NSI' khỏi lời thoại; bỏ kết luận trú ẩn phòng thủ từ một phiên POW, thêm bằng chứng trái chiều (tự doanh bán ròng POW 135 tỷ ngày 23/11).",
+  "Bản Gemini gắn thông tin đáo hạn trái phiếu vào VIC: không có căn cứ, bỏ. Thêm ghi chú chưa có giá urê.",
+  "Các mốc/giá của mã trong Quét ngành đã đối chiếu dữ liệu từng mã: khớp.",
+  "Sổ dự báo POW 13,15, FPT 44,05, HPG 19,6 chưa đến hạn; hôm nay POW và FPT đóng trên mốc, HPG đóng đúng 19,6."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "signature.co_phieu_noi_gi",
+   "gia_tri": "Nhiều cổ phiếu lớn về sát đáy 20–250 phiên (VCB, BID, HPG, TCB); thanh khoản khớp lệnh 1,19 lần TB20."
+  },
+  {
+   "duong_dan": "signature.dong_tien_noi_gi",
+   "gia_tri": "Khối ngoại bán ròng 186,9 tỷ, phiên thứ sáu liên tiếp; tự doanh chưa có số phiên hôm nay (mới tới 23/11)."
+  },
+  {
+   "duong_dan": "suc_khoe_vn",
+   "gia_tri": "VN-Index giảm 57,77 điểm (-3,42%) về 1.629,68. Breadth HOSE 40 tăng/273 giảm (bảng đối chiếu 47/291, lệch nhẹ, cùng chiều), 7 trần, 18 sàn."
+  },
+  {
+   "duong_dan": "thanh_khoan",
+   "gia_tri": "Tổng 16.043,7 tỷ, thỏa thuận 2.564,6 tỷ (16%), khớp 13.479 tỷ: gấp 1,6 lần phiên trước (8.446,3), 1,19 lần TB20; nhiều khả năng phản ánh lực bán chủ động."
+  },
+  {
+   "duong_dan": "regime.ten",
+   "gia_tri": "Capitulation (chưa xác nhận kết thúc)"
+  },
+  {
+   "duong_dan": "regime.co_tien",
+   "gia_tri": "có tiền (khớp lệnh 1,19 lần TB20, nghiêng về lực bán)"
+  },
+  {
+   "duong_dan": "regime.ung_ho",
+   "gia_tri": [
+    "Giảm 3,42%, 273 mã giảm, 18 mã sàn",
+    "Nhiều mã lớn về đáy 250 phiên (VCB, BID, HPG)",
+    "Khớp lệnh cao hơn TB20 khoảng 19%"
+   ]
+  },
+  {
+   "duong_dan": "regime.phan_bac",
+   "gia_tri": [
+    "Khớp lệnh chỉ 1,19 lần TB20, chưa bùng nổ",
+    "VN-Index chưa thủng đáy 250 phiên 1.582",
+    "VNM, MSB, POW đứng vững; chưa có xác nhận kết thúc bán tháo"
+   ]
+  },
+  {
+   "duong_dan": "regime.so_voi_den_nsi",
+   "gia_tri": "Đèn ĐỎ khớp với regime bán tháo; đèn là FACT, regime là diễn giải."
+  },
+  {
+   "duong_dan": "nganh[0].ma[0].moc_theo_doi",
+   "gia_tri": 19.43
+  },
+  {
+   "duong_dan": "nganh[0].ma[0].sl",
+   "gia_tri": 18.51
+  },
+  {
+   "duong_dan": "nganh[0].ma[0].diem_dung_cach_pct",
+   "gia_tri": 1.1
+  },
+  {
+   "duong_dan": "nganh[2].nhan_dinh",
+   "gia_tri": "Nhóm giảm mạnh nhất thị trường (-5,35%), VIC góp phần lớn; khối ngoại bán ròng VIC 191 tỷ."
+  },
+  {
+   "duong_dan": "nganh[2].ma[0].cau_truc",
+   "gia_tri": "Dưới MA10, MA20 và MA50; trên MA200"
+  },
+  {
+   "duong_dan": "nganh[2].ma[0].sl",
+   "gia_tri": 219.1
+  },
+  {
+   "duong_dan": "nganh[2].ma[0].diem_dung_cach_pct",
+   "gia_tri": 1.3
+  },
+  {
+   "duong_dan": "nganh[3].ma[0].sl",
+   "gia_tri": null
+  },
+  {
+   "duong_dan": "nganh[6].nhan_dinh",
+   "gia_tri": "Giảm cùng lúc giá dầu thế giới lùi; chưa đủ dữ liệu để nói giá dầu là nguyên nhân."
+  },
+  {
+   "duong_dan": "nganh[7].nhan_dinh",
+   "gia_tri": "Giảm sâu 3,01%, MWG và FRT chịu áp lực bán mạnh."
+  },
+  {
+   "duong_dan": "xoay_vong",
+   "gia_tri": "Chưa đủ dữ liệu để kết luận xoay vòng từ một phiên; chưa thấy nhóm dẫn dắt thay thế rõ ràng, chỉ có điểm lẻ như VNM, MSB, POW."
+  },
+  {
+   "duong_dan": "luan_diem_chinh[0]",
+   "gia_tri": "VN-Index giảm 57,77 điểm (-3,42%) về 1.629,68, trong đó nhóm Vin góp -29,67 điểm, phần còn lại -28,1 điểm."
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "Khi DXY neo cao thì áp lực tỷ giá trong nước luôn hiện hữu.",
+   "thay": "DXY chưa vượt ngưỡng này, nhưng vẫn là biến em theo dõi vì kênh tỷ giá."
+  },
+  {
+   "tim": "vẫn đang ở vùng rất cao nếu so với mức thấp 3 tháng là 4,639%",
+   "thay": "vẫn cao hơn mức thấp 3 tháng là 4,639% và thấp hơn đỉnh 3 tháng là 5,311%"
+  },
+  {
+   "tim": "Chênh lệch lãi suất USD và VND vẫn rộng, khiến dòng vốn ngoại khó quay lại mua ròng mạnh mẽ trong ngắn hạn.",
+   "thay": "Đây là kênh lãi suất và dòng vốn ngoại em để ý, nhưng hôm nay chưa đủ dữ liệu để nói nó là nguyên nhân khối ngoại bán."
+  },
+  {
+   "tim": "VIX trên vùng này phản ánh tâm lý ngại rủi ro đang bao trùm thị trường quốc tế",
+   "thay": "VIX vẫn trên 28, nghĩa là khẩu vị rủi ro bên ngoài chưa ổn định"
+  },
+  {
+   "tim": "dầu Brent đã giảm hơn 21%",
+   "thay": "dầu Brent đã giảm khoảng 23%"
+  },
+  {
+   "tim": "Dầu giảm giúp hạ nhiệt áp lực lạm phát và chi phí vận tải, nhưng lại là áp lực ngắn hạn lên nhóm dầu khí thượng nguồn.",
+   "thay": "Dầu giảm là kênh chi phí đầu vào em theo dõi; còn tác động lên nhóm dầu khí trong nước thì chưa đủ dữ liệu để kết luận."
+  },
+  {
+   "tim": "áp đảo so với chỉ 40 mã tăng và 7 mã trần.",
+   "thay": "áp đảo so với chỉ 40 mã tăng và 7 mã trần. Bảng đối chiếu ghi 47 mã tăng, 291 mã giảm, lệch nhẹ nhưng cùng một bức tranh."
+  },
+  {
+   "tim": "khớp lệnh hôm nay tăng tới 59%",
+   "thay": "khớp lệnh hôm nay tăng gần 60%"
+  },
+  {
+   "tim": "là biểu hiện của áp lực bán chủ động gia tăng khi các mốc kỹ thuật bị xâm phạm.",
+   "thay": "nhiều khả năng phản ánh lực bán chủ động, nhưng mức 1,19 lần chưa phải bùng nổ cực đoan."
+  },
+  {
+   "tim": "số mã chạm đáy mới và hiện tượng ép bán chéo có thể khiến độ rộng xấu hơn nữa.",
+   "thay": "nhiều mã đang sát đáy như VCB, BID, HPG có thể thủng đáy, và độ rộng có thể xấu hơn nữa."
+  },
+  {
+   "tim": "dưới đáy cũ này cấu trúc rất yếu",
+   "thay": "dưới cả MA10, MA20, MA50 và MA200, cấu trúc rất yếu"
+  },
+  {
+   "tim": "hỗ trợ mạnh rất mạnh 29,3",
+   "thay": "hỗ trợ rất mạnh 29,3"
+  },
+  {
+   "tim": "VIX giảm 3,25% về 11,9",
+   "thay": "cổ phiếu VIX giảm 3,25% về 11,9"
+  },
+  {
+   "tim": "Nhóm dầu khí chịu áp lực giá dầu thế giới giảm:",
+   "thay": "Nhóm dầu khí giảm cùng lúc giá dầu thế giới lùi, nhưng em chưa đủ dữ liệu để nói đó là nguyên nhân:"
+  },
+  {
+   "tim": "riêng BFC giữ tham chiếu 60,0.",
+   "thay": "riêng BFC giữ tham chiếu 60,0. Giá urê chưa có nguồn nên em chưa kết luận gì về nhóm phân đạm."
+  },
+  {
+   "tim": "mức dừng kỹ thuật tham chiếu là vùng 12,7, tương đương mức giảm khoảng 3,8% từ giá đóng cửa hôm nay, hoàn toàn nằm trong chuẩn quản trị rủi ro 7%",
+   "thay": "hỗ trợ kế tiếp là vùng 12,7, cách giá đóng cửa hôm nay khoảng 3,8%"
+  },
+  {
+   "tim": "mục tiêu kỹ thuật gần nhất của POW sẽ là vùng đỉnh cũ",
+   "thay": "kháng cự kế tiếp của POW là vùng đỉnh cũ"
+  },
+  {
+   "tim": "Sự vững vàng của POW hôm nay là tín hiệu của dòng tiền tìm nơi trú ẩn vào nhóm tiện ích phòng thủ, nhưng anh chị cần nhớ nếu chỉ số chung tiếp tục gãy mâu thuẫn lớn thì áp lực bán bù vẫn có thể xuất hiện.",
+   "thay": "Một phiên POW đứng vững chưa đủ để kết luận dòng tiền đang xoay sang nhóm phòng thủ. Điểm trái chiều là tự doanh còn bán ròng POW 135 tỷ ở phiên 23/11, nên câu chuyện giữ giá này vẫn cần thêm xác nhận."
+  },
+  {
+   "tim": "nghiêng rõ về pha phân phối mạnh kết hợp áp lực bán tháo gia tăng (Capitulation)",
+   "thay": "nghiêng về pha bán tháo, tức Capitulation, nhưng chưa xác nhận là pha kết thúc"
+  },
+  {
+   "tim": "thanh khoản khớp lệnh tăng vọt 19% so với trung bình 20 phiên",
+   "thay": "thanh khoản khớp lệnh cao hơn trung bình 20 phiên khoảng 19%"
+  },
+  {
+   "tim": "Đèn NSI phiên hôm nay duy trì màu ĐỎ, hoàn toàn đồng thuận với diễn biến tiêu cực của thị trường.",
+   "thay": "Cũng cần nói điều trái chiều: mức 1,19 lần chưa phải bùng nổ cực đoan, chỉ số chưa thủng đáy 250 phiên ở 1.582, và VNM, MSB, POW vẫn đứng vững. Quay lại câu hỏi đầu video: bỏ nhóm Vin ra, chỉ số vẫn mất khoảng 28 điểm và 273 mã giảm, nên không thể nói chỉ có trụ kéo, phần còn lại cũng yếu thật."
+  },
+  {
+   "tim": "Trong bối cảnh thiếu vắng lực cầu đỡ giá và thị trường thiếu tiền mua lên, ưu tiên số một lúc này là quản trị rủi ro và tuân thủ các mốc cắt lỗ kỷ luật thay vì vội vàng bắt đáy.",
+   "thay": "Bên mua chưa cho thấy lực cầu đỡ rõ ràng, nên điều em quan tâm là chỉ số phản ứng thế nào quanh vùng 1.622, chứ chưa phải việc dự đoán đáy."
+  }
+ ],
+ "slide": {
+  "cau_hoi": "Vin lấy gần 30 điểm: phần còn lại của thị trường có đang gồng theo trụ không?",
+  "regime": "Capitulation, chưa xác nhận kết thúc",
+  "ma_dang_noi": [
+   "POW",
+   "VIC",
+   "HPG"
+  ],
+  "ly_do": {
+   "POW": "Giữ giá giữa phiên bán rộng, nhưng tự doanh còn bán ròng ngày 23/11",
+   "VIC": "Một mã góp 24,6 điểm giảm, khối ngoại bán ròng 191 tỷ",
+   "HPG": "Mã neo ngành thép về đúng đáy 250 phiên 19,6"
+  },
+  "tieu_de_ma": {
+   "POW": "Giữ trên 13,15",
+   "VIC": "Test vùng 227–232",
+   "HPG": "Đứng ở đáy 250 phiên"
+  }
+ }
+}

@@ -1352,9 +1352,12 @@
   "han_phien": 5,
   "loai_moc": "CAN",
   "noi_dung": "POW sẽ duy trì đóng cửa trên mốc hỗ trợ 13,15 trong 5 phiên tới.",
-  "trang_thai": "mo",
-  "phien_da_qua": 4,
-  "ngay_cham_cuoi": "2026-11-26"
+  "trang_thai": "dong",
+  "phien_da_qua": 5,
+  "ngay_cham_cuoi": "2026-11-27",
+  "ket_qua": "ĐÚNG",
+  "ngay_dong": "2026-11-27",
+  "gia_luc_dong": 13.2
  },
  {
   "id": "815215d974",
@@ -1418,8 +1421,8 @@
   "loai_moc": "CAN",
   "noi_dung": "POW sẽ duy trì đóng cửa trên mốc hỗ trợ 13,15 trong 5 phiên tới.",
   "trang_thai": "mo",
-  "phien_da_qua": 2,
-  "ngay_cham_cuoi": "2026-11-26"
+  "phien_da_qua": 3,
+  "ngay_cham_cuoi": "2026-11-27"
  },
  {
   "id": "7f4ea921cf",
@@ -1432,8 +1435,8 @@
   "loai_moc": "CAN",
   "noi_dung": "FPT sẽ duy trì đóng cửa trên mốc hỗ trợ 44,05 trong 5 phiên tới.",
   "trang_thai": "mo",
-  "phien_da_qua": 2,
-  "ngay_cham_cuoi": "2026-11-26"
+  "phien_da_qua": 3,
+  "ngay_cham_cuoi": "2026-11-27"
  },
  {
   "id": "99a5c0d412",
@@ -1463,8 +1466,8 @@
   "loai_moc": "CAN",
   "noi_dung": "HPG sẽ duy trì đóng cửa trên vùng đáy cũ 19,6 trong 5 phiên tới.",
   "trang_thai": "mo",
-  "phien_da_qua": 1,
-  "ngay_cham_cuoi": "2026-11-26"
+  "phien_da_qua": 2,
+  "ngay_cham_cuoi": "2026-11-27"
  },
  {
   "id": "0a6051a2e0",
@@ -1477,8 +1480,8 @@
   "loai_moc": "CAN",
   "noi_dung": "POW sẽ duy trì đóng cửa trên mốc hỗ trợ 13,15 trong 5 phiên tới.",
   "trang_thai": "mo",
-  "phien_da_qua": 1,
-  "ngay_cham_cuoi": "2026-11-26"
+  "phien_da_qua": 2,
+  "ngay_cham_cuoi": "2026-11-27"
  },
  {
   "id": "85db344879",
@@ -1490,6 +1493,59 @@
   "han_phien": 5,
   "loai_moc": "CAN",
   "noi_dung": "VN-Index sẽ duy trì đóng cửa trên vùng hỗ trợ 1.622,08 điểm trong 5 phiên tới.",
+  "trang_thai": "mo",
+  "phien_da_qua": 1,
+  "ngay_cham_cuoi": "2026-11-27"
+ },
+ {
+  "id": "086f689f93",
+  "ngay_ghi": "2026-11-27",
+  "ban": "cach_1_luot",
+  "doi_tuong": "VNINDEX",
+  "loai": "giu",
+  "moc": 1622.08,
+  "han_phien": 5,
+  "loai_moc": "CAN",
+  "noi_dung": "VN-Index sẽ duy trì đóng cửa trên vùng hỗ trợ 1.622,08 điểm trong 5 phiên tới.",
+  "trang_thai": "mo",
+  "phien_da_qua": 0
+ },
+ {
+  "id": "91bdcf308c",
+  "ngay_ghi": "2026-11-27",
+  "ban": "cach_1_luot",
+  "doi_tuong": "FPT",
+  "loai": "giu",
+  "moc": 43.06,
+  "han_phien": 5,
+  "loai_moc": "CAN",
+  "noi_dung": "FPT sẽ duy trì đóng cửa trên mốc đáy cũ 43,06 trong 5 phiên tới.",
+  "trang_thai": "mo",
+  "phien_da_qua": 0
+ },
+ {
+  "id": "b3b46db04d",
+  "ngay_ghi": "2026-11-27",
+  "ban": "cach_1_luot",
+  "doi_tuong": "HPG",
+  "loai": "giu",
+  "moc": 19.6,
+  "han_phien": 5,
+  "loai_moc": "CAN",
+  "noi_dung": "HPG sẽ duy trì đóng cửa trên vùng hỗ trợ 19,6 trong 5 phiên tới.",
+  "trang_thai": "mo",
+  "phien_da_qua": 0
+ },
+ {
+  "id": "48724dc642",
+  "ngay_ghi": "2026-11-27",
+  "ban": "cach_1_luot",
+  "doi_tuong": "GAS",
+  "loai": "giu",
+  "moc": 68.0,
+  "han_phien": 5,
+  "loai_moc": "CAN",
+  "noi_dung": "GAS sẽ duy trì đóng cửa trên mốc đáy 68,0 trong 5 phiên tới.",
   "trang_thai": "mo",
   "phien_da_qua": 0
  }

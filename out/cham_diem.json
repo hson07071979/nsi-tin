@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-11-27T08:15+07:00",
+ "cap_nhat": "2026-11-27T15:20+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 771,
-   "ty_le_dung": 41.8
+   "n": 789,
+   "ty_le_dung": 41.4
   },
   "phe_than_trong": {
-   "n": 510,
-   "ty_le_dung": 56.1
+   "n": 521,
+   "ty_le_dung": 56.0
   },
   "phe_vi_mo": {
-   "n": 641,
-   "ty_le_dung": 45.7
+   "n": 659,
+   "ty_le_dung": 45.5
   },
   "tab_web": {
-   "n": 940,
-   "ty_le_dung": 47.3
+   "n": 965,
+   "ty_le_dung": 46.7
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1015,
-   "ty_le_dung": 47.6
+   "n": 1040,
+   "ty_le_dung": 47.0
   },
   "xac_minh_da_xac_minh": {
-   "n": 978,
-   "ty_le_dung": 47.5
+   "n": 1003,
+   "ty_le_dung": 47.0
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,431 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Kết quả bầu cử Mỹ khiến USD hạ nhiệt, giá dầu giảm mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "HAH",
-   "du_bao": 1,
-   "vuot_t0": -0.86,
-   "vuot_t4": -1.09,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Kết quả bầu cử Mỹ khiến USD hạ nhiệt, giá dầu giảm mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "GAS",
-   "du_bao": -1,
-   "vuot_t0": 0.21,
-   "vuot_t4": -1.53,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Kết quả bầu cử Mỹ khiến USD hạ nhiệt, giá dầu giảm mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PVS",
-   "du_bao": -1,
-   "vuot_t0": -0.46,
-   "vuot_t4": -4.03,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Lợi nhuận toàn thị trường Q3 tăng 45% nhưng ghi nhận sự phân hóa lớn",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": -0.59,
-   "vuot_t4": 2.44,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Lợi nhuận toàn thị trường Q3 tăng 45% nhưng ghi nhận sự phân hóa lớn",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": -1.01,
-   "vuot_t4": -1.39,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Giá vàng trong nước tăng vọt theo đà bùng nổ của vàng thế giới",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "PNJ",
-   "du_bao": 1,
-   "vuot_t0": 0.22,
-   "vuot_t4": -0.98,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Số lượng tài khoản chứng khoán cá nhân tăng thêm hơn 250.000 trong tháng 10",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": 0.88,
-   "vuot_t4": -0.39,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Novaland thông báo chuyển đổi đợt trái phiếu quốc tế trị giá 2,37 triệu USD",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NVL",
-   "du_bao": -1,
-   "vuot_t0": -0.55,
-   "vuot_t4": -0.13,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Cổ phiếu KOS và PNJ ghi nhận áp lực giải chấp lớn từ lãnh đạo và người liên quan",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": 0.22,
-   "vuot_t4": -0.98,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Cổ phiếu KOS và PNJ ghi nhận áp lực giải chấp lớn từ lãnh đạo và người liên quan",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "KOS",
-   "du_bao": -1,
-   "vuot_t0": -5.95,
-   "vuot_t4": -10.04,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "SIP thông báo tạm ứng cổ tức tiền mặt tỷ lệ 45%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "SIP",
-   "du_bao": 1,
-   "vuot_t0": 0.09,
-   "vuot_t4": -0.05,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "SIP thông báo tạm ứng cổ tức tiền mặt tỷ lệ 45%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NTC",
-   "du_bao": 1,
-   "vuot_t0": 0.42,
-   "vuot_t4": -0.51,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-06",
-   "tab": "web",
-   "chu_de": "Gia tộc sáng lập Tập đoàn Thiên Long đồng loạt rút khỏi Hội đồng quản trị",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TLG",
-   "du_bao": 1,
-   "vuot_t0": 1.25,
-   "vuot_t4": -0.95,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Khối ngoại đảo chiều mua ròng hơn 435 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "KDH",
-   "du_bao": 1,
-   "vuot_t0": 0.31,
-   "vuot_t4": 3.42,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Khối ngoại đảo chiều mua ròng hơn 435 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VND",
-   "du_bao": 1,
-   "vuot_t0": -2.7,
-   "vuot_t4": -3.56,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Khối ngoại đảo chiều mua ròng hơn 435 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 1.03,
-   "vuot_t4": -1.93,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Chứng khoán Mỹ giảm mạnh do nhóm AI",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 1.03,
-   "vuot_t4": -1.93,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Chứng khoán Mỹ giảm mạnh do nhóm AI",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "CMG",
-   "du_bao": -1,
-   "vuot_t0": 0.36,
-   "vuot_t4": -0.55,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "VN-Index chìm trong sắc đỏ, giảm hơn 15 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "KDH",
-   "du_bao": 1,
-   "vuot_t0": 0.31,
-   "vuot_t4": 3.42,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "VN-Index chìm trong sắc đỏ, giảm hơn 15 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "DXG",
-   "du_bao": 1,
-   "vuot_t0": 0.19,
-   "vuot_t4": 0.35,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "VN-Index chìm trong sắc đỏ, giảm hơn 15 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 1.03,
-   "vuot_t4": -1.93,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Tỷ giá USD ngân hàng giảm 2,8% sau 3 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "STB",
-   "du_bao": 1,
-   "vuot_t0": -1.5,
-   "vuot_t4": 1.16,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Tỷ giá USD ngân hàng giảm 2,8% sau 3 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "MSN",
-   "du_bao": 1,
-   "vuot_t0": -1.41,
-   "vuot_t4": -3.02,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Thúc tiến độ cơ chế CCP cho năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "SSI",
-   "du_bao": 1,
-   "vuot_t0": -1.81,
-   "vuot_t4": -1.54,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Thúc tiến độ cơ chế CCP cho năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "HCM",
-   "du_bao": 1,
-   "vuot_t0": -0.63,
-   "vuot_t4": -3.1,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-11-07",
    "tab": "web",
@@ -5136,6 +4711,431 @@
     "lac_quan": false,
     "than_trong": null,
     "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "VN-Index thủng mốc 1.700 điểm, khối ngoại bán ròng kỷ lục",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIC",
+   "du_bao": -1,
+   "vuot_t0": 0.84,
+   "vuot_t4": 0.03,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "VN-Index thủng mốc 1.700 điểm, khối ngoại bán ròng kỷ lục",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": -1.48,
+   "vuot_t4": 1.95,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "VN-Index thủng mốc 1.700 điểm, khối ngoại bán ròng kỷ lục",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "SHS",
+   "du_bao": 1,
+   "vuot_t0": 0.05,
+   "vuot_t4": -3.95,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "USD duy trì đỉnh 19 tháng, tỷ giá ép biên lợi nhuận",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HPG",
+   "du_bao": -1,
+   "vuot_t0": 0.05,
+   "vuot_t4": -0.58,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "USD duy trì đỉnh 19 tháng, tỷ giá ép biên lợi nhuận",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "TNG",
+   "du_bao": 1,
+   "vuot_t0": -1.14,
+   "vuot_t4": -4.43,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "NHNN bơm 50.000 tỷ qua FX Swap, mặt bằng lãi suất khó giảm sâu",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VIB",
+   "du_bao": 1,
+   "vuot_t0": -1.06,
+   "vuot_t4": -1.22,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "NHNN bơm 50.000 tỷ qua FX Swap, mặt bằng lãi suất khó giảm sâu",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -1.59,
+   "vuot_t4": -1.81,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "NHNN bơm 50.000 tỷ qua FX Swap, mặt bằng lãi suất khó giảm sâu",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "TCB",
+   "du_bao": -1,
+   "vuot_t0": 2.96,
+   "vuot_t4": -0.07,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Quốc hội biểu quyết thông qua các luật thuế quan trọng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "PAN",
+   "du_bao": 1,
+   "vuot_t0": -2.09,
+   "vuot_t4": -6.12,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Quốc hội biểu quyết thông qua các luật thuế quan trọng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": -2.29,
+   "vuot_t4": -1.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Cổ phiếu FPT lao dốc, bán ròng rát, hé lộ chiến lược AI",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": -1.48,
+   "vuot_t4": 1.95,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Thủ tướng: Thị trường chứng khoán là kênh dẫn vốn trung dài hạn",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 0.05,
+   "vuot_t4": -0.04,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Thủ tướng: Thị trường chứng khoán là kênh dẫn vốn trung dài hạn",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": 0.05,
+   "vuot_t4": -0.58,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "VAFI kiến nghị giảm 50% thuế giao dịch chứng khoán",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": -1.8,
+   "vuot_t4": -0.47,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Vingroup khởi công dự án NOXH 192 ha lớn nhất cả nước",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 0.05,
+   "vuot_t4": -0.04,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Vingroup khởi công dự án NOXH 192 ha lớn nhất cả nước",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": 0.05,
+   "vuot_t4": -0.58,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "VietinBank chuyển nhượng VietinBank Tower cho Sun Group",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": 0.38,
+   "vuot_t4": 0.45,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Giá vàng thế giới và trong nước lao dốc sụt 11%",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": 0.05,
+   "vuot_t4": 0.91,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Giá vàng thế giới và trong nước lao dốc sụt 11%",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "NAB",
+   "du_bao": -1,
+   "vuot_t0": 0.82,
+   "vuot_t4": -0.21,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Anthropic IPO kỷ lục 81 tỷ USD nhưng chứng khoán Mỹ vẫn giảm",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": -1.48,
+   "vuot_t4": 1.95,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Nâng cấp NMLD Dung Quất giá trúng thầu tiết kiệm 200 triệu USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "BSR",
+   "du_bao": 1,
+   "vuot_t0": 0.47,
+   "vuot_t4": 4.67,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Hà Nội thông qua cơ chế đặc thù cho 253,5km đường sắt đô thị",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": -1.03,
+   "vuot_t4": -3.16,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Hà Nội thông qua cơ chế đặc thù cho 253,5km đường sắt đô thị",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": 0.05,
+   "vuot_t4": -0.58,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Nhà máy Samsung Thái Nguyên lãi 41.800 tỷ trong 9 tháng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": -2.29,
+   "vuot_t4": -1.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-20",
+   "tab": "web",
+   "chu_de": "Chủ tịch Tập đoàn Kosy bị hoãn xuất cảnh do nợ thuế",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "KOS",
+   "du_bao": -1,
+   "vuot_t0": -6.79,
+   "vuot_t4": -18.08,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
    }
   }
  ],

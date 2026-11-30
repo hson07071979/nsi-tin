@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-11-29T07:07+07:00",
+ "cap_nhat": "2026-12-01T03:42+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 789,
-   "ty_le_dung": 41.4
+   "n": 822,
+   "ty_le_dung": 41.8
   },
   "phe_than_trong": {
-   "n": 521,
-   "ty_le_dung": 56.0
+   "n": 556,
+   "ty_le_dung": 55.4
   },
   "phe_vi_mo": {
-   "n": 659,
-   "ty_le_dung": 45.5
+   "n": 691,
+   "ty_le_dung": 45.6
   },
   "tab_web": {
-   "n": 965,
-   "ty_le_dung": 46.7
+   "n": 1018,
+   "ty_le_dung": 46.9
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1040,
-   "ty_le_dung": 47.0
+   "n": 1093,
+   "ty_le_dung": 47.1
   },
   "xac_minh_da_xac_minh": {
-   "n": 1003,
-   "ty_le_dung": 47.0
+   "n": 1056,
+   "ty_le_dung": 47.1
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,907 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Thúc tiến độ cơ chế CCP cho năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VIX",
-   "du_bao": 1,
-   "vuot_t0": -1.98,
-   "vuot_t4": -2.8,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "SSI dự báo lợi nhuận ngân hàng Q3 tăng 18,9%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": 0.01,
-   "vuot_t4": -1.65,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "SSI dự báo lợi nhuận ngân hàng Q3 tăng 18,9%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "TPB",
-   "du_bao": 1,
-   "vuot_t0": -0.54,
-   "vuot_t4": 1.41,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "SSI dự báo lợi nhuận ngân hàng Q3 tăng 18,9%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": 0.41,
-   "vuot_t4": 0.37,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "SSI dự báo lợi nhuận ngân hàng Q3 tăng 18,9%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "STB",
-   "du_bao": -1,
-   "vuot_t0": -1.5,
-   "vuot_t4": 1.16,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Dư nợ cho vay ngoại tệ TPHCM tăng 42%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VHC",
-   "du_bao": 1,
-   "vuot_t0": 0.13,
-   "vuot_t4": 3.83,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Dư nợ cho vay ngoại tệ TPHCM tăng 42%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "STB",
-   "du_bao": 1,
-   "vuot_t0": -1.5,
-   "vuot_t4": 1.16,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "BSR báo lãi 9 tháng đạt gần 25.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BSR",
-   "du_bao": 1,
-   "vuot_t0": -0.5,
-   "vuot_t4": -3.98,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "BSR báo lãi 9 tháng đạt gần 25.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PVS",
-   "du_bao": 1,
-   "vuot_t0": -0.04,
-   "vuot_t4": -2.6,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "P/E VN-Index về mức 11,05 lần",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "SSI",
-   "du_bao": 1,
-   "vuot_t0": -1.81,
-   "vuot_t4": -1.54,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Kokuyo nắm giữ gần 47% vốn Thiên Long",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TLG",
-   "du_bao": 1,
-   "vuot_t0": 0.09,
-   "vuot_t4": -2.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Giá vàng SJC giảm 3,5 triệu đồng/lượng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": -5.01,
-   "vuot_t4": -1.22,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Đại Quang Minh giao đất Thủ Thiêm và Đà Nẵng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.78,
-   "vuot_t4": -1.26,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "VPBankS thưởng hơn 843 triệu cổ phiếu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VPX",
-   "du_bao": 1,
-   "vuot_t0": -1.07,
-   "vuot_t4": -0.13,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "VPBankS thưởng hơn 843 triệu cổ phiếu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VPB",
-   "du_bao": 1,
-   "vuot_t0": 1.55,
-   "vuot_t4": -0.33,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Bắt tạm giam Phó TGĐ Thủy điện A Vương",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "AVC",
-   "du_bao": -1,
-   "vuot_t0": 1.19,
-   "vuot_t4": 1.11,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Bắt tạm giam Phó TGĐ Thủy điện A Vương",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PGV",
-   "du_bao": -1,
-   "vuot_t0": 0.64,
-   "vuot_t4": 3.87,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Lãnh đạo Vietcap đầu tư vào BVBank",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BVB",
-   "du_bao": 1,
-   "vuot_t0": 0.64,
-   "vuot_t4": -0.07,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-07",
-   "tab": "web",
-   "chu_de": "Lãnh đạo Vietcap đầu tư vào BVBank",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VCI",
-   "du_bao": 1,
-   "vuot_t0": -1.84,
-   "vuot_t4": -3.28,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "NHNN hút ròng 27.000 tỷ, áp lực tỷ giá hạ nhiệt",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCB",
-   "du_bao": 1,
-   "vuot_t0": 0.64,
-   "vuot_t4": -0.18,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "NHNN hút ròng 27.000 tỷ, áp lực tỷ giá hạ nhiệt",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MSN",
-   "du_bao": 1,
-   "vuot_t0": -1.41,
-   "vuot_t4": -3.02,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Quốc hội giao mục tiêu GDP 2027 tăng từ 10%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.78,
-   "vuot_t4": -1.26,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Quốc hội giao mục tiêu GDP 2027 tăng từ 10%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "KBC",
-   "du_bao": 1,
-   "vuot_t0": 0.64,
-   "vuot_t4": -1.11,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Khối ngoại hãm đà bán ròng, tâm điểm rút VCB, MBB, ACB",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIX",
-   "du_bao": 1,
-   "vuot_t0": -1.98,
-   "vuot_t4": -2.8,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Khối ngoại hãm đà bán ròng, tâm điểm rút VCB, MBB, ACB",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "MBB",
-   "du_bao": -1,
-   "vuot_t0": 0.9,
-   "vuot_t4": -1.07,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Khối ngoại hãm đà bán ròng, tâm điểm rút VCB, MBB, ACB",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VCB",
-   "du_bao": -1,
-   "vuot_t0": 0.64,
-   "vuot_t4": -0.18,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Báo cáo việc làm Mỹ mạnh, Fed cân nhắc tăng lãi suất",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": -2.1,
-   "vuot_t4": -0.39,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Báo cáo việc làm Mỹ mạnh, Fed cân nhắc tăng lãi suất",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "MSN",
-   "du_bao": -1,
-   "vuot_t0": -1.41,
-   "vuot_t4": -3.02,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "SSI dự báo chứng khoán có thể tạo đáy tháng 11",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HDG",
-   "du_bao": 1,
-   "vuot_t0": 1.26,
-   "vuot_t4": 1.31,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "SSI dự báo chứng khoán có thể tạo đáy tháng 11",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "MWG",
-   "du_bao": 1,
-   "vuot_t0": -1.26,
-   "vuot_t4": -1.5,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "SSI dự báo chứng khoán có thể tạo đáy tháng 11",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.78,
-   "vuot_t4": -1.26,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Trái phiếu doanh nghiệp chững lại, áp lực đáo hạn gia tăng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "OCB",
-   "du_bao": -1,
-   "vuot_t0": 0.64,
-   "vuot_t4": 0.38,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Hơn 16,7 tỷ cổ phiếu ngân hàng gia nhập thị trường",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "TCB",
-   "du_bao": -1,
-   "vuot_t0": 0.41,
-   "vuot_t4": 0.37,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Hơn 16,7 tỷ cổ phiếu ngân hàng gia nhập thị trường",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "VPB",
-   "du_bao": -1,
-   "vuot_t0": 1.55,
-   "vuot_t4": -0.33,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "BSR điều chỉnh kế hoạch lợi nhuận lên 18.579 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BSR",
-   "du_bao": 1,
-   "vuot_t0": -0.5,
-   "vuot_t4": -3.98,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Chính phủ đề xuất 3 dự án cao tốc 162.000 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": 0.01,
-   "vuot_t4": -0.24,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Chính phủ đề xuất 3 dự án cao tốc 162.000 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.78,
-   "vuot_t4": -1.26,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Chính phủ đề xuất 3 dự án cao tốc 162.000 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "VCG",
-   "du_bao": 1,
-   "vuot_t0": -2.27,
-   "vuot_t4": -2.82,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Novaland đặt mục tiêu doanh thu hơn 516.800 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NVL",
-   "du_bao": -1,
-   "vuot_t0": 2.58,
-   "vuot_t4": 0.42,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Tập đoàn Kokuyo Nhật Bản mua chi phối Tập đoàn Thiên Long",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TLG",
-   "du_bao": 1,
-   "vuot_t0": 0.09,
-   "vuot_t4": -2.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-08",
-   "tab": "web",
-   "chu_de": "Xử phạt 1,5 tỷ đồng hành vi thao túng cổ phiếu BCE",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "BCE",
-   "du_bao": -1,
-   "vuot_t0": -2.99,
-   "vuot_t4": -9.07,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "Lãi suất huy động dự báo giảm thêm, áp lực tỷ giá USD/VND hạ nhiệt",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "SSI",
-   "du_bao": 1,
-   "vuot_t0": -1.81,
-   "vuot_t4": -1.54,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "Lãi suất huy động dự báo giảm thêm, áp lực tỷ giá USD/VND hạ nhiệt",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "KDH",
-   "du_bao": 1,
-   "vuot_t0": 0.31,
-   "vuot_t4": 3.42,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "VN-Index giữ vùng 1.700 điểm, dòng tiền chờ tín hiệu xác nhận đáy",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": 0.41,
-   "vuot_t4": 0.37,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "VN-Index giữ vùng 1.700 điểm, dòng tiền chờ tín hiệu xác nhận đáy",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 1.03,
-   "vuot_t4": -1.93,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "Fed giữ lãi suất 3.75-4%, Phố Wall thận trọng định giá lại nhóm AI",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 1.03,
-   "vuot_t4": -1.93,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "BSR điều chỉnh tăng mạnh kế hoạch lợi nhuận 2026 lên gần 18.600 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BSR",
-   "du_bao": 1,
-   "vuot_t0": -0.5,
-   "vuot_t4": -3.98,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "POW báo lãi 9 tháng vượt 6 lần kế hoạch năm 2026 nhờ sản lượng điện",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": 2.26,
-   "vuot_t4": 5.11,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "9 ngân hàng thương mại xúc tiến kế hoạch mở ngân hàng con tại VIFC",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "VCB",
-   "du_bao": 1,
-   "vuot_t0": 0.64,
-   "vuot_t4": -0.18,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "9 ngân hàng thương mại xúc tiến kế hoạch mở ngân hàng con tại VIFC",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": 0.9,
-   "vuot_t4": -1.07,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "9 ngân hàng thương mại xúc tiến kế hoạch mở ngân hàng con tại VIFC",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": 0.41,
-   "vuot_t4": 0.37,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "Quỹ PYN Elite báo hiệu suất âm 14,68% do tỷ trọng FPT và STB",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "STB",
-   "du_bao": -1,
-   "vuot_t0": -1.5,
-   "vuot_t4": 1.16,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "Quỹ PYN Elite báo hiệu suất âm 14,68% do tỷ trọng FPT và STB",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 1.03,
-   "vuot_t4": -1.93,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
   {
    "ngay": "2026-11-09",
    "tab": "web",
@@ -5136,6 +4235,905 @@
     "lac_quan": true,
     "than_trong": true,
     "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Tỷ giá trung tâm lập đỉnh mới do DXY duy trì đà tăng",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 3.31,
+   "vuot_t4": 0.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Tỷ giá trung tâm lập đỉnh mới do DXY duy trì đà tăng",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "POW",
+   "du_bao": -1,
+   "vuot_t0": 2.51,
+   "vuot_t4": 2.14,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "VN-Index lùi về sát đáy 7 tháng, khối ngoại bán ròng 895 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCH",
+   "du_bao": 1,
+   "vuot_t0": -4.81,
+   "vuot_t4": -7.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "VN-Index lùi về sát đáy 7 tháng, khối ngoại bán ròng 895 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": 3.62,
+   "vuot_t4": 7.4,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Các quỹ đầu tư đồng loạt xả mạnh cổ phiếu ngân hàng, tăng giữ tiền mặt",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCH",
+   "du_bao": 1,
+   "vuot_t0": -4.81,
+   "vuot_t4": -7.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Các quỹ đầu tư đồng loạt xả mạnh cổ phiếu ngân hàng, tăng giữ tiền mặt",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VPB",
+   "du_bao": -1,
+   "vuot_t0": -0.74,
+   "vuot_t4": 1.9,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Chứng khoán Mỹ bị bán tháo trước quan điểm cứng rắn từ các quan chức Fed",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": 3.62,
+   "vuot_t4": 7.4,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Chứng khoán Mỹ bị bán tháo trước quan điểm cứng rắn từ các quan chức Fed",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "GAS",
+   "du_bao": 1,
+   "vuot_t0": -2.2,
+   "vuot_t4": 3.7,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Quốc hội thông qua áp thuế 0,2% đối với đất bỏ hoang từ 1/7/2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 1.33,
+   "vuot_t4": -1.5,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Quốc hội thông qua áp thuế 0,2% đối với đất bỏ hoang từ 1/7/2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "TCH",
+   "du_bao": 1,
+   "vuot_t0": -4.81,
+   "vuot_t4": -7.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Vinhomes huy động 3.000 tỷ trái phiếu, liên danh Vingroup trúng gói thầu 34 tỷ USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": 1.33,
+   "vuot_t4": -1.5,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Giá vàng thế giới và trong nước lao dốc mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VNINDEX",
+   "du_bao": -1,
+   "vuot_t4": -2.14,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Cảnh báo giá than mỡ leo cao gây áp lực lên biên lợi nhuận ngành thép",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "HPG",
+   "du_bao": -1,
+   "vuot_t0": -0.74,
+   "vuot_t4": 0.18,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "Xuất khẩu rau quả 11 tháng đạt hơn 9,2 tỷ USD, vượt kỷ lục năm trước",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "PAN",
+   "du_bao": 1,
+   "vuot_t0": -1.74,
+   "vuot_t4": -2.22,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "PNJ thay máu bộ máy lãnh đạo sau biến cố, 4 giám đốc cao cấp nghỉ việc",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PNJ",
+   "du_bao": -1,
+   "vuot_t0": -7.16,
+   "vuot_t4": -6.38,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "BIDV dành 500.000 tỷ đồng tín dụng ưu đãi, dư nợ BĐS chiếm 24,1%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -0.33,
+   "vuot_t4": 2.64,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-21",
+   "tab": "web",
+   "chu_de": "BIDV dành 500.000 tỷ đồng tín dụng ưu đãi, dư nợ BĐS chiếm 24,1%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 1.33,
+   "vuot_t4": -1.5,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng kỷ lục gần 127.000 tỷ đồng tại HOSE",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": 3.62,
+   "vuot_t4": 7.4,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng kỷ lục gần 127.000 tỷ đồng tại HOSE",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": 2.51,
+   "vuot_t4": 2.14,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Chất lượng tài sản toàn ngành ngân hàng suy giảm, nợ xấu lên 2,3%",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": -1.1,
+   "vuot_t4": -0.28,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Chất lượng tài sản toàn ngành ngân hàng suy giảm, nợ xấu lên 2,3%",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "TPB",
+   "du_bao": -1,
+   "vuot_t0": -0.49,
+   "vuot_t4": 0.93,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Chất lượng tài sản toàn ngành ngân hàng suy giảm, nợ xấu lên 2,3%",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": -2.62,
+   "vuot_t4": -1.87,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Quốc hội chính thức thông qua 3 luật sửa đổi về Bất động sản",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 1.33,
+   "vuot_t4": -1.5,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Quốc hội chính thức thông qua 3 luật sửa đổi về Bất động sản",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "TCH",
+   "du_bao": -1,
+   "vuot_t0": -4.81,
+   "vuot_t4": -7.21,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Cổ phiếu Mỹ và nhóm công nghệ AI bị bán tháo mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": 3.62,
+   "vuot_t4": 7.4,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Quốc hội thông qua 3 cao tốc mới 162.400 tỷ đồng và giá điện theo giờ",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": -0.28,
+   "vuot_t4": 0.07,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Quốc hội thông qua 3 cao tốc mới 162.400 tỷ đồng và giá điện theo giờ",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": 2.51,
+   "vuot_t4": 2.14,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Quốc hội thông qua 3 cao tốc mới 162.400 tỷ đồng và giá điện theo giờ",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "NT2",
+   "du_bao": 1,
+   "vuot_t0": -0.7,
+   "vuot_t4": 0.67,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Thủ tướng chỉ thị kích cầu tiêu dùng cuối năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MWG",
+   "du_bao": 1,
+   "vuot_t0": -1.61,
+   "vuot_t4": -0.65,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Thủ tướng chỉ thị kích cầu tiêu dùng cuối năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MSN",
+   "du_bao": 1,
+   "vuot_t0": -1.64,
+   "vuot_t4": -1.01,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "PNJ rơi vào tình trạng tài chính khẩn cấp, thay đổi chính sách thu đổi",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PNJ",
+   "du_bao": -1,
+   "vuot_t0": -7.16,
+   "vuot_t4": -6.38,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Novaland gặp khó trong đợt phát hành cổ phiếu cho cổ đông",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NVL",
+   "du_bao": -1,
+   "vuot_t0": -1.4,
+   "vuot_t4": 1.24,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Chính phủ yêu cầu cảnh báo sớm rủi ro nhóm hàng xuất siêu lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 3.31,
+   "vuot_t4": 0.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Chính phủ yêu cầu cảnh báo sớm rủi ro nhóm hàng xuất siêu lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HPG",
+   "du_bao": -1,
+   "vuot_t0": -0.74,
+   "vuot_t4": 0.18,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Ngành tôm Việt Nam đặt mục tiêu xuất khẩu 4,7 tỷ USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "PAN",
+   "du_bao": 1,
+   "vuot_t0": -1.74,
+   "vuot_t4": -2.22,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "HDBank ký kết hợp tác mở rộng thị trường vốn với MUFG",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HDB",
+   "du_bao": 1,
+   "vuot_t0": -0.49,
+   "vuot_t4": 0.31,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Thanh tra Chính phủ phát hiện vi phạm khai thác tại TKV",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "TVD",
+   "du_bao": -1,
+   "vuot_t0": -0.49,
+   "vuot_t4": -0.08,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Thanh tra Chính phủ phát hiện vi phạm khai thác tại TKV",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NBC",
+   "du_bao": -1,
+   "vuot_t0": 0.76,
+   "vuot_t4": -1.61,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "AgriS (SBT) chào bán 1.000 tỷ đồng trái phiếu lãi suất 11,8%/năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "SBT",
+   "du_bao": -1,
+   "vuot_t0": -0.26,
+   "vuot_t4": 3.09,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "AgriS (SBT) chào bán 1.000 tỷ đồng trái phiếu lãi suất 11,8%/năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -1.32,
+   "vuot_t4": 2.41,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Giá vàng thế giới và trong nước đồng loạt lao dốc mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "PNJ",
+   "du_bao": -1,
+   "vuot_t0": -7.16,
+   "vuot_t4": -6.38,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Lịch chốt quyền cổ tức tuần 23-27/11, FPT chi 1.900 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 3.62,
+   "vuot_t4": 7.4,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-22",
+   "tab": "web",
+   "chu_de": "Lịch chốt quyền cổ tức tuần 23-27/11, FPT chi 1.900 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MSH",
+   "du_bao": 1,
+   "vuot_t0": -1.07,
+   "vuot_t4": 0.03,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "Lãi suất trái phiếu chính phủ 10 năm lần đầu giảm trong năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 1.33,
+   "vuot_t4": -1.5,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "Khối ngoại xả kỷ lục, riêng nhóm ngân hàng bị bán hơn 47.000 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "ACB",
+   "du_bao": -1,
+   "vuot_t0": 0.27,
+   "vuot_t4": 2.14,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "Khối ngoại xả kỷ lục, riêng nhóm ngân hàng bị bán hơn 47.000 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VCB",
+   "du_bao": -1,
+   "vuot_t0": -0.3,
+   "vuot_t4": 1.14,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "Thanh khoản sụt giảm, doanh nghiệp gặp khó khi phát hành tăng vốn",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "NVL",
+   "du_bao": -1,
+   "vuot_t0": -1.4,
+   "vuot_t4": 1.24,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "Thanh khoản sụt giảm, doanh nghiệp gặp khó khi phát hành tăng vốn",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HPG",
+   "du_bao": -1,
+   "vuot_t0": -0.74,
+   "vuot_t4": 0.18,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "BIDV đặt mục tiêu tăng trưởng tín dụng 16% năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -0.33,
+   "vuot_t4": 2.64,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "Dự án Ô Môn 3 nhận 4.500 tỷ vốn ODA Nhật Bản",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": 2.51,
+   "vuot_t4": 2.14,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "Dự án Ô Môn 3 nhận 4.500 tỷ vốn ODA Nhật Bản",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "GAS",
+   "du_bao": 1,
+   "vuot_t0": -2.2,
+   "vuot_t4": 3.7,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "Hải Phòng giao đất đầu tư 6 bến cảng Lạch Huyện gần 40.000 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 3.31,
+   "vuot_t4": 0.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-23",
+   "tab": "web",
+   "chu_de": "Giá vàng thế giới và trong nước lao dốc mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VNINDEX",
+   "du_bao": -1,
+   "vuot_t4": -2.14,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
    }
   }
  ],

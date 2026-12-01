@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-01T08:15+07:00",
+ "cap_nhat": "2026-12-01T22:59+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 822,
-   "ty_le_dung": 41.8
+   "n": 839,
+   "ty_le_dung": 42.3
   },
   "phe_than_trong": {
-   "n": 556,
-   "ty_le_dung": 55.4
+   "n": 575,
+   "ty_le_dung": 56.0
   },
   "phe_vi_mo": {
-   "n": 691,
-   "ty_le_dung": 45.6
+   "n": 710,
+   "ty_le_dung": 46.3
   },
   "tab_web": {
-   "n": 1018,
-   "ty_le_dung": 46.9
+   "n": 1046,
+   "ty_le_dung": 47.3
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1093,
-   "ty_le_dung": 47.1
+   "n": 1121,
+   "ty_le_dung": 47.5
   },
   "xac_minh_da_xac_minh": {
-   "n": 1056,
-   "ty_le_dung": 47.1
+   "n": 1084,
+   "ty_le_dung": 47.5
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,482 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "Quỹ PYN Elite báo hiệu suất âm 14,68% do tỷ trọng FPT và STB",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.78,
-   "vuot_t4": -1.26,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "Chính phủ trình Quốc hội đầu tư 3 dự án cao tốc tổng vốn 162.393 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": 0.01,
-   "vuot_t4": -0.24,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "Chính phủ trình Quốc hội đầu tư 3 dự án cao tốc tổng vốn 162.393 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VCG",
-   "du_bao": 1,
-   "vuot_t0": -2.27,
-   "vuot_t4": -2.82,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "Chính phủ trình Quốc hội đầu tư 3 dự án cao tốc tổng vốn 162.393 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.78,
-   "vuot_t4": -1.26,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "VinCons tuyển dụng quy mô lớn, Vinmec mở rộng cơ sở thứ 12",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": -2.1,
-   "vuot_t4": -0.39,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "VinCons tuyển dụng quy mô lớn, Vinmec mở rộng cơ sở thứ 12",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": 0.6,
-   "vuot_t4": 3.07,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-09",
-   "tab": "web",
-   "chu_de": "UBCKNN phạt 1,5 tỷ đồng cá nhân thao túng giá cổ phiếu",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "BCE",
-   "du_bao": -1,
-   "vuot_t0": -2.99,
-   "vuot_t4": -9.07,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "NHNN mua ngoại tệ giao ngay, mở kênh bơm VND cho hệ thống",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "SSI",
-   "du_bao": 1,
-   "vuot_t0": 2.09,
-   "vuot_t4": -1.57,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "NHNN mua ngoại tệ giao ngay, mở kênh bơm VND cho hệ thống",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCB",
-   "du_bao": 1,
-   "vuot_t0": -1.3,
-   "vuot_t4": -2.06,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Chính phủ yêu cầu xử lý nghiêm vi phạm lãi suất, siết BĐS",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "NVL",
-   "du_bao": -1,
-   "vuot_t0": 1.66,
-   "vuot_t4": -2.75,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Chính phủ yêu cầu xử lý nghiêm vi phạm lãi suất, siết BĐS",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.0,
-   "vuot_t4": -0.6,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Áp lực đáo hạn trái phiếu 12 tháng tới lên 235.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "NVL",
-   "du_bao": -1,
-   "vuot_t0": 1.66,
-   "vuot_t4": -2.75,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Áp lực đáo hạn trái phiếu 12 tháng tới lên 235.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIX",
-   "du_bao": -1,
-   "vuot_t0": 1.4,
-   "vuot_t4": -2.86,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "VN-Index điều chỉnh phiên 9/11, khối ngoại bán ròng 820 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HPG",
-   "du_bao": -1,
-   "vuot_t0": -0.0,
-   "vuot_t4": -0.6,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "VN-Index điều chỉnh phiên 9/11, khối ngoại bán ròng 820 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": 2.09,
-   "vuot_t4": -1.57,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Tự doanh CTCK giảm 5.000 tỷ đồng danh mục trong quý 3",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIX",
-   "du_bao": -1,
-   "vuot_t0": 1.4,
-   "vuot_t4": -2.86,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Tự doanh CTCK giảm 5.000 tỷ đồng danh mục trong quý 3",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": 2.09,
-   "vuot_t4": -1.57,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Tỷ giá USD ngân hàng hạ nhiệt về sát mốc 25.700 VND",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.0,
-   "vuot_t4": -0.6,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Tỷ giá USD ngân hàng hạ nhiệt về sát mốc 25.700 VND",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": -2.08,
-   "vuot_t4": 1.07,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Xuất siêu tháng 10 đạt 7,31 tỷ USD, xuất khẩu tăng 51,4%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.0,
-   "vuot_t4": -0.6,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Xuất siêu tháng 10 đạt 7,31 tỷ USD, xuất khẩu tăng 51,4%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": -0.16,
-   "vuot_t4": -0.18,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Xuất siêu tháng 10 đạt 7,31 tỷ USD, xuất khẩu tăng 51,4%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "KBC",
-   "du_bao": 1,
-   "vuot_t0": -0.75,
-   "vuot_t4": -1.87,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Quan chức Fed phát biểu thận trọng trước công bố dữ liệu CPI Mỹ",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": 2.09,
-   "vuot_t4": -1.57,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Quan chức Fed phát biểu thận trọng trước công bố dữ liệu CPI Mỹ",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": 0.97,
-   "vuot_t4": 2.16,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Sojitz dự kiến đầu tư 125 triệu USD vào Masan High-Tech Materials",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MSN",
-   "du_bao": 1,
-   "vuot_t0": -0.14,
-   "vuot_t4": -1.32,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "Sojitz dự kiến đầu tư 125 triệu USD vào Masan High-Tech Materials",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MSR",
-   "du_bao": 1,
-   "vuot_t0": -4.58,
-   "vuot_t4": -7.93,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "HDBank được chấp thuận tăng vốn điều lệ lên 65.068 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HDB",
-   "du_bao": 1,
-   "vuot_t0": -0.33,
-   "vuot_t4": -0.87,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-10",
-   "tab": "web",
-   "chu_de": "VietinBank chào bán thành công gần 12.000 tỷ đồng trái phiếu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -0.89,
-   "vuot_t4": -2.74,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-11-10",
    "tab": "web",
@@ -5134,6 +4658,482 @@
     "lac_quan": false,
     "than_trong": true,
     "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Tỷ giá trung tâm lập kỷ lục, USD ngân hàng vượt 26.000 VND",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 1.73,
+   "vuot_t4": -5.12,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Tỷ giá trung tâm lập kỷ lục, USD ngân hàng vượt 26.000 VND",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -1.71,
+   "vuot_t4": -1.29,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Tỷ giá trung tâm lập kỷ lục, USD ngân hàng vượt 26.000 VND",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -0.08,
+   "vuot_t4": -2.82,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Chỉ số DXY lập đỉnh 20 tháng, Fed phát tín hiệu diều hâu",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": -1.14,
+   "vuot_t4": 0.81,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Chỉ số DXY lập đỉnh 20 tháng, Fed phát tín hiệu diều hâu",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": -0.64,
+   "vuot_t4": 0.63,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Cổ phiếu PNJ giảm sàn sau phát ngôn tài chính khẩn cấp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PNJ",
+   "du_bao": -1,
+   "vuot_t0": 2.16,
+   "vuot_t4": -0.74,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Cổ phiếu PNJ giảm sàn sau phát ngôn tài chính khẩn cấp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MWG",
+   "du_bao": -1,
+   "vuot_t0": -0.84,
+   "vuot_t4": -1.02,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Cổ phiếu PNJ giảm sàn sau phát ngôn tài chính khẩn cấp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DGW",
+   "du_bao": -1,
+   "vuot_t0": 0.96,
+   "vuot_t4": -0.56,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Khối ngoại tiếp tục bán ròng, tập trung nhóm ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": -2.35,
+   "vuot_t4": -2.04,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Khối ngoại tiếp tục bán ròng, tập trung nhóm ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HDB",
+   "du_bao": -1,
+   "vuot_t0": 0.11,
+   "vuot_t4": -0.82,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Khối ngoại tiếp tục bán ròng, tập trung nhóm ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -1.71,
+   "vuot_t4": -1.29,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Thaco phát hành 3.000 tỷ trái phiếu lãi suất 12.5%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HHV",
+   "du_bao": -1,
+   "vuot_t0": -0.62,
+   "vuot_t4": -1.04,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Thaco phát hành 3.000 tỷ trái phiếu lãi suất 12.5%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PAN",
+   "du_bao": -1,
+   "vuot_t0": -2.27,
+   "vuot_t4": -3.17,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Toàn bộ cổ phiếu niêm yết sẽ chuyển về HOSE",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 1.73,
+   "vuot_t4": -5.12,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Giá vàng phục hồi mạnh áp sát mốc 3.700 USD/oz",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": -0.64,
+   "vuot_t4": 0.63,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Giá vàng phục hồi mạnh áp sát mốc 3.700 USD/oz",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -1.71,
+   "vuot_t4": -1.29,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Dự báo tăng trưởng lợi nhuận 2027 có thể giảm mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "GAS",
+   "du_bao": -1,
+   "vuot_t0": 0.86,
+   "vuot_t4": 5.14,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Dự báo tăng trưởng lợi nhuận 2027 có thể giảm mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "POW",
+   "du_bao": -1,
+   "vuot_t0": -2.35,
+   "vuot_t4": -2.04,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Dự báo tăng trưởng lợi nhuận 2027 có thể giảm mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCH",
+   "du_bao": -1,
+   "vuot_t0": -2.81,
+   "vuot_t4": -5.9,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Khởi công cảng biển 25.000 tỷ đồng tại Hải Phòng",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 1.73,
+   "vuot_t4": -5.12,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Chốt trao gói thầu 10.243 tỷ đường sắt tốc độ cao",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -1.14,
+   "vuot_t4": 0.75,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Chốt trao gói thầu 10.243 tỷ đường sắt tốc độ cao",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": -0.62,
+   "vuot_t4": -1.04,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Làn sóng chốt quyền cổ tức tiền mặt cao nhất 40%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MSH",
+   "du_bao": 1,
+   "vuot_t0": -0.0,
+   "vuot_t4": -2.1,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Làn sóng chốt quyền cổ tức tiền mặt cao nhất 40%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": -1.14,
+   "vuot_t4": 0.81,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Biến động nhân sự cấp cao tại LPBank và SCB",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "LPB",
+   "du_bao": 1,
+   "vuot_t0": -0.01,
+   "vuot_t4": 2.85,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Châu Á triển khai hỗ trợ thị trường chứng khoán",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": -1.14,
+   "vuot_t4": 0.81,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Dự án LNG Cà Ná và Nghi Sơn xúc tiến vốn đầu tư lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "GAS",
+   "du_bao": 1,
+   "vuot_t0": 0.86,
+   "vuot_t4": 5.14,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-24",
+   "tab": "web",
+   "chu_de": "Novaland thoái toàn bộ vốn tại hai công ty con",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NVL",
+   "du_bao": -1,
+   "vuot_t0": -3.37,
+   "vuot_t4": 2.35,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
    }
   }
  ],

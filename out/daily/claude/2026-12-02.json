@@ -1,0 +1,141 @@
+{
+ "ngay": "2026-12-02",
+ "ban_goc": "cach_1_luot",
+ "nguoi_kiem": "Claude",
+ "kiem_tra": [
+  "Bản Gemini gemini-3.6-flash (model dự phòng), 2.512 chữ, đủ 10 phần → coi là ĐẠT, chỉ kiểm, không viết lại.",
+  "Số chính khớp brief: VN-Index 1.669,74 (−6,33), breadth 115/189/9 sàn, khớp 9.214,9 tỷ (0,86x TB20), thỏa thuận 4.512 tỷ (32,9%), ngoại −1.510 tỷ, Vin +1,16 và phần còn lại −7,49.",
+  "'Kỷ lục' (ngoại bán 1.510 tỷ, HDB −853 tỷ) không có dữ liệu so sánh lịch sử trong brief → đổi thành 'rất mạnh'.",
+  "US10Y 5,054% chưa chạm đỉnh 20 phiên (5,154%) → bỏ câu 'chạm vùng đỉnh 20 phiên'.",
+  "Câu 'chênh lệch lãi suất đẩy tỷ giá, kích hoạt rút vốn' biến tương quan thành nhân quả → viết lại thành áp lực cần theo dõi, nêu rõ chưa đủ dữ liệu.",
+  "'Đèn NSI báo ĐỎ 5 phiên liên tiếp' không có trong FACT brief và không được nói trên sóng → bỏ.",
+  "Regime 'Distribution + Technical rebound dở dang' lẫn hai nhãn, chưa có bằng chứng hồi kỹ thuật → chọn Distribution, thiếu tiền, chưa xác nhận hồi.",
+  "Hai câu dùng 'mục tiêu' (DGC, ACB) → đổi 'kháng cự kế tiếp'. Bỏ ký hiệu sao và 'CAN' ở mốc chính VN-Index.",
+  "Hai nguồn lệch: breadth giảm 189 (chính) vs 198 (đếm đối chiếu); giá lúc đóng sổ dự báo POW 13,1 và FPT 45,25 vs brief 13,0 và 45,1. Kết quả POW SAI, FPT ĐÚNG không đổi. Sơn chọn có nêu hai số trên sóng không.",
+  "Mọi mốc hỗ trợ/kháng cự của 38 mã trong bảng đều truy được về biên vùng, đáy/đỉnh hoặc MA trong FACT. FPT kháng cự 53,37 cách −15,5%, rất xa, chỉ nên coi là vùng quan sát.",
+  "Tự doanh chỉ có tới phiên 01/12, lời thoại đã ghi đúng. Sửa lỗi chính tả 'dữ tố', 'rã dã'."
+ ],
+ "sua_phan_tich": [
+  {
+   "duong_dan": "signature.dong_tien_noi_gi",
+   "gia_tri": "Thanh khoản khớp lệnh HOSE tụt xuống 9.214,9 tỷ đồng, chỉ bằng 0,86 lần trung bình 20 phiên, thể hiện trạng thái thiếu tiền và lực cầu giá cao đứng ngoài trong bối cảnh khối ngoại bán ròng rất mạnh 1.510 tỷ đồng."
+  },
+  {
+   "duong_dan": "regime.ung_ho[0]",
+   "gia_tri": "Khối ngoại bán ròng rất mạnh 1.510 tỷ"
+  },
+  {
+   "duong_dan": "luan_diem_chinh[2]",
+   "gia_tri": "Khối ngoại xả rất mạnh 1.510 tỷ đồng trên HOSE, tập trung xả mạnh HDB (-853 tỷ) và STB (-126 tỷ)."
+  },
+  {
+   "duong_dan": "regime.ten",
+   "gia_tri": "Distribution, thiếu tiền, chưa xác nhận hồi kỹ thuật"
+  },
+  {
+   "duong_dan": "regime.so_voi_den_nsi",
+   "gia_tri": ""
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.moc_chinh",
+   "gia_tri": "Vùng 1.665,36–1.689,32 điểm"
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.loai_moc",
+   "gia_tri": ""
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.ho_tro_ke_tiep",
+   "gia_tri": "1.650,74–1.651,2 điểm"
+  },
+  {
+   "duong_dan": "ky_thuat_chi_so.neu_thung",
+   "gia_tri": "Thủng vùng này thì về hỗ trợ 1.650,74–1.651,2 điểm, sâu hơn là đáy 20 phiên 1.622,08–1.629,37 điểm."
+  },
+  {
+   "duong_dan": "the_gioi[0].kenh_truyen_dan",
+   "gia_tri": "Lãi suất Mỹ cao là áp lực cần theo dõi với tỷ giá và dòng vốn ngoại; chưa đủ dữ liệu để kết luận đó là nguyên nhân bán hôm nay."
+  },
+  {
+   "duong_dan": "the_gioi[0].nguong",
+   "gia_tri": "Đỉnh 20 phiên 5,154%"
+  }
+ ],
+ "sua_loi_thoai": [
+  {
+   "tim": "khi khối ngoại xả kỷ lục hơn 1.500 tỷ đồng",
+   "thay": "khi khối ngoại bán ròng mạnh hơn 1.500 tỷ đồng"
+  },
+  {
+   "tim": "bán ròng kỷ lục tới 1.510 tỷ đồng",
+   "thay": "bán ròng rất mạnh, tới 1.510 tỷ đồng"
+  },
+  {
+   "tim": "HDB bị ngoại xả kỷ lục hơn 853 tỷ",
+   "thay": "HDB bị ngoại bán ròng hơn 853 tỷ"
+  },
+  {
+   "tim": "HDB bị khối ngoại xả kỷ lục hơn 853 tỷ đồng",
+   "thay": "HDB bị khối ngoại bán ròng hơn 853 tỷ đồng"
+  },
+  {
+   "tim": "chạm vùng đỉnh 20 phiên",
+   "thay": "vẫn thấp hơn đỉnh 20 phiên ở 5,15%"
+  },
+  {
+   "tim": "Chênh lệch lãi suất USD-VND nới rộng đã đẩy tỷ giá USD/VND lên mức 25.985 đồng. Điều này tạo áp lực trực tiếp lên chi phí vốn của hệ thống ngân hàng nội và kích hoạt đà rút vốn của các quỹ ngoại khỏi các thị trường mới nổi như Việt Nam.",
+   "thay": "Tỷ giá USD/VND lúc 10h44 ở 25.985 đồng, đúng đỉnh 20 phiên. Lãi suất Mỹ cao và đô la mạnh là áp lực cần theo dõi với tỷ giá và dòng vốn ngoại, nhưng hôm nay em chưa đủ dữ liệu để nói đó là lý do khối ngoại bán."
+  },
+  {
+   "tim": "kênh truyền dẫn vĩ mô là rất rõ ràng",
+   "thay": "kênh truyền dẫn có thể là tỷ giá và dòng vốn ngoại"
+  },
+  {
+   "tim": "thanh khoản kiệt quệ",
+   "thay": "thanh khoản thấp hơn trung bình 20 phiên"
+  },
+  {
+   "tim": "mục tiêu ngắn hạn là vùng đỉnh cũ 33,74",
+   "thay": "kháng cự kế tiếp là vùng đỉnh cũ 33,74"
+  },
+  {
+   "tim": "thì mục tiêu hướng tới là vùng 21,65",
+   "thay": "thì kháng cự kế tiếp là vùng 21,65"
+  },
+  {
+   "tim": "Tổng hợp lại các dữ tố",
+   "thay": "Tổng hợp lại các dữ kiện"
+  },
+  {
+   "tim": "em xếp vào nhóm Distribution kết hợp với Technical rebound dở dang",
+   "thay": "em xếp vào nhóm Distribution, thiếu tiền, chưa có tín hiệu hồi kỹ thuật nào được xác nhận"
+  },
+  {
+   "tim": "bán ròng rã dã từ khối ngoại",
+   "thay": "bán ròng mạnh từ khối ngoại"
+  },
+  {
+   "tim": " Điều này hoàn toàn trùng khớp với tín hiệu Đèn NSI đang báo ĐỎ 5 phiên liên tiếp.",
+   "thay": ""
+  }
+ ],
+ "slide": {
+  "cau_hoi": "VN-Index đang tích lũy hay sắp thủng vùng 1.665?",
+  "regime": "Distribution, thiếu tiền, chưa xác nhận hồi",
+  "ma_dang_noi": [
+   "ACB",
+   "HDB",
+   "DGC"
+  ],
+  "ly_do": {
+   "ACB": "Tăng 2,78% với khối lượng gấp 2,7 lần TB20, đi ngược nhóm ngân hàng",
+   "HDB": "Khối ngoại bán ròng 853 tỷ, đang test vùng 20,61–21,23",
+   "DGC": "Tăng 6,94% lên 33,15, đang test lại MA50"
+  },
+  "tieu_de_ma": {
+   "ACB": "Tăng ngược dòng, giữ trên MA10",
+   "HDB": "Ngoại bán mạnh, test vùng hỗ trợ",
+   "DGC": "Bật mạnh về MA50"
+  }
+ }
+}

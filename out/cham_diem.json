@@ -1,20 +1,20 @@
 {
- "cap_nhat": "2026-12-02T11:08+07:00",
+ "cap_nhat": "2026-12-03T04:48+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 856,
+   "n": 865,
    "ty_le_dung": 42.8
   },
   "phe_than_trong": {
-   "n": 588,
-   "ty_le_dung": 55.6
+   "n": 592,
+   "ty_le_dung": 55.7
   },
   "phe_vi_mo": {
-   "n": 721,
-   "ty_le_dung": 46.6
+   "n": 728,
+   "ty_le_dung": 46.7
   },
   "tab_web": {
-   "n": 1066,
+   "n": 1078,
    "ty_le_dung": 47.4
   },
   "tab_zalo": {
@@ -22,11 +22,11 @@
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1141,
+   "n": 1153,
    "ty_le_dung": 47.6
   },
   "xac_minh_da_xac_minh": {
-   "n": 1104,
+   "n": 1116,
    "ty_le_dung": 47.6
   },
   "xac_minh_mot_nguon": {
@@ -39,210 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-11",
-   "tab": "web",
-   "chu_de": "HOSE tạm ngừng kết nối giao dịch với Chứng khoán Hòa Bình",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HBS",
-   "du_bao": -1,
-   "vuot_t0": -0.22,
-   "vuot_t4": 0.94,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-11",
-   "tab": "web",
-   "chu_de": "HOSE tạm ngừng kết nối giao dịch với Chứng khoán Hòa Bình",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "SSI",
-   "du_bao": 1,
-   "vuot_t0": -0.7,
-   "vuot_t4": -2.94,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-11",
-   "tab": "web",
-   "chu_de": "Địa ốc Đại Quang Minh báo lãi 6 tháng đạt hơn 1.043 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BCM",
-   "du_bao": 1,
-   "vuot_t0": 0.04,
-   "vuot_t4": -3.23,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-11",
-   "tab": "web",
-   "chu_de": "Địa ốc Đại Quang Minh báo lãi 6 tháng đạt hơn 1.043 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "KBC",
-   "du_bao": 1,
-   "vuot_t0": -0.22,
-   "vuot_t4": -0.9,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-11",
-   "tab": "web",
-   "chu_de": "Con gái Chủ tịch Nguyễn Đăng Quang muốn thoái toàn bộ vốn tại Masan",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MSN",
-   "du_bao": 1,
-   "vuot_t0": -1.32,
-   "vuot_t4": -0.3,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-11",
-   "tab": "web",
-   "chu_de": "CEO Novaland bán xong hơn 10,6 triệu cổ phiếu NVL",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NVL",
-   "du_bao": 1,
-   "vuot_t0": -2.98,
-   "vuot_t4": -3.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-11",
-   "tab": "web",
-   "chu_de": "CEO Novaland bán xong hơn 10,6 triệu cổ phiếu NVL",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PDR",
-   "du_bao": 1,
-   "vuot_t0": -1.06,
-   "vuot_t4": -3.26,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-11",
-   "tab": "web",
-   "chu_de": "Dược Hậu Giang tạm ứng cổ tức tiền mặt tỷ lệ 60%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "DHG",
-   "du_bao": 1,
-   "vuot_t0": 0.13,
-   "vuot_t4": 1.41,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-12",
-   "tab": "web",
-   "chu_de": "NHNN mở rộng bơm vốn VND dài hạn qua các kênh ngoại hối",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCB",
-   "du_bao": 1,
-   "vuot_t0": 0.14,
-   "vuot_t4": -3.76,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-12",
-   "tab": "web",
-   "chu_de": "NHNN mở rộng bơm vốn VND dài hạn qua các kênh ngoại hối",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -0.09,
-   "vuot_t4": -1.58,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-12",
-   "tab": "web",
-   "chu_de": "CPI Mỹ tăng vượt dự báo làm dấy lên lo ngại Fed siết lãi suất",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": -1.96,
-   "vuot_t4": -5.25,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-12",
-   "tab": "web",
-   "chu_de": "VN-Index hồi phục nhẹ nhờ trụ, thanh khoản giảm xuống đáy 4 tuần",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": -0.2,
-   "vuot_t4": 2.43,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
   {
    "ngay": "2026-11-12",
    "tab": "web",
@@ -5134,6 +4930,210 @@
     "lac_quan": null,
     "than_trong": false,
     "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "Chuyển toàn bộ cổ phiếu HNX sang giao dịch tại HoSE từ 28/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "SSI",
+   "du_bao": 1,
+   "vuot_t0": 1.35,
+   "vuot_t4": -0.76,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "Giá vàng thế giới và trong nước lao dốc mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "PNJ",
+   "du_bao": -1,
+   "vuot_t0": -2.05,
+   "vuot_t4": -2.08,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "Masan vượt kịch bản lợi nhuận 2026, MSR tăng kịch trần",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MSN",
+   "du_bao": 1,
+   "vuot_t0": 2.26,
+   "vuot_t4": 0.18,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "Masan vượt kịch bản lợi nhuận 2026, MSR tăng kịch trần",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MSR",
+   "du_bao": 1,
+   "vuot_t0": 2.52,
+   "vuot_t4": 4.66,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "PV Power ước doanh thu 10 tháng đạt 56.091 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": 2.67,
+   "vuot_t4": -1.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "PV Power ước doanh thu 10 tháng đạt 56.091 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NT2",
+   "du_bao": 1,
+   "vuot_t0": 1.13,
+   "vuot_t4": -3.13,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "Tập đoàn công nghệ AI rót 700 triệu USD vào Việt Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": -3.53,
+   "vuot_t4": -6.66,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "Mở rộng 18 đoạn cao tốc Bắc - Nam với vốn 178.335 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": 1.18,
+   "vuot_t4": 1.05,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "Mở rộng 18 đoạn cao tốc Bắc - Nam với vốn 178.335 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": -0.09,
+   "vuot_t4": -0.16,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "Cổ phiếu TIG bị bán giải chấp, giảm sàn 6 phiên liên tiếp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "TIG",
+   "du_bao": -1,
+   "vuot_t0": -3.72,
+   "vuot_t4": -9.66,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "VN-Index kiệt quệ thanh khoản, thất bại mốc 1.700 điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "MSN",
+   "du_bao": -1,
+   "vuot_t0": 2.26,
+   "vuot_t4": 0.18,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-11-26",
+   "tab": "web",
+   "chu_de": "VN-Index kiệt quệ thanh khoản, thất bại mốc 1.700 điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -0.01,
+   "vuot_t4": -2.39,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
    }
   }
  ],

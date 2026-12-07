@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-07T14:59+07:00",
+ "cap_nhat": "2026-12-08T03:44+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 906,
-   "ty_le_dung": 43.3
+   "n": 922,
+   "ty_le_dung": 43.4
   },
   "phe_than_trong": {
-   "n": 615,
-   "ty_le_dung": 56.1
+   "n": 629,
+   "ty_le_dung": 55.8
   },
   "phe_vi_mo": {
-   "n": 762,
-   "ty_le_dung": 47.6
+   "n": 778,
+   "ty_le_dung": 47.7
   },
   "tab_web": {
-   "n": 1131,
-   "ty_le_dung": 48.1
+   "n": 1154,
+   "ty_le_dung": 48.2
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1206,
+   "n": 1229,
    "ty_le_dung": 48.3
   },
   "xac_minh_da_xac_minh": {
-   "n": 1169,
-   "ty_le_dung": 48.2
+   "n": 1192,
+   "ty_le_dung": 48.3
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,397 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Phạt vi phạm công bố thông tin trái phiếu, áp lực đáo hạn",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": 0.37,
-   "vuot_t4": -0.23,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Phạt vi phạm công bố thông tin trái phiếu, áp lực đáo hạn",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "ORS",
-   "du_bao": -1,
-   "vuot_t0": -2.55,
-   "vuot_t4": -3.61,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Tỷ lệ sở hữu gia đình Chủ tịch PNJ giảm còn 7,62%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": -3.46,
-   "vuot_t4": -7.04,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Tỷ lệ sở hữu gia đình Chủ tịch PNJ giảm còn 7,62%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MWG",
-   "du_bao": 1,
-   "vuot_t0": -0.39,
-   "vuot_t4": 0.88,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Giao dịch thỏa thuận đột biến hơn 8.350 tỷ cổ phiếu LPB",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "LPB",
-   "du_bao": 1,
-   "vuot_t0": 2.37,
-   "vuot_t4": -2.86,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Giao dịch thỏa thuận đột biến hơn 8.350 tỷ cổ phiếu LPB",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "SHB",
-   "du_bao": 1,
-   "vuot_t0": -1.03,
-   "vuot_t4": -1.47,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Mỹ - Trung thảo luận cắt giảm thuế quan trước thượng đỉnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": -3.2,
-   "vuot_t4": -6.43,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Vietcombank dự kiến chi 700 tỷ mua thêm cổ phiếu MB",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.9,
-   "vuot_t4": -2.04,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Dragon Capital và VinaCapital tăng sở hữu KDH, DXG",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "KDH",
-   "du_bao": 1,
-   "vuot_t0": -3.93,
-   "vuot_t4": 0.75,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Dragon Capital và VinaCapital tăng sở hữu KDH, DXG",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "DXG",
-   "du_bao": 1,
-   "vuot_t0": -1.46,
-   "vuot_t4": 1.31,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Hòa Phát chi 650 tỷ thành lập công ty năng lượng tái tạo",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.11,
-   "vuot_t4": -0.19,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Thị trường dầu hoàn tất tuần giảm do lo ngại thừa cung",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "GAS",
-   "du_bao": -1,
-   "vuot_t0": -0.11,
-   "vuot_t4": -0.37,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Thị trường dầu hoàn tất tuần giảm do lo ngại thừa cung",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PLX",
-   "du_bao": -1,
-   "vuot_t0": -2.35,
-   "vuot_t4": -4.95,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Thị trường dầu hoàn tất tuần giảm do lo ngại thừa cung",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": -1.65,
-   "vuot_t4": 4.58,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Zhongce Rubber chi 500 triệu USD xây nhà máy lốp xe",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "IDC",
-   "du_bao": 1,
-   "vuot_t0": -1.26,
-   "vuot_t4": 0.37,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Zhongce Rubber chi 500 triệu USD xây nhà máy lốp xe",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": -3.2,
-   "vuot_t4": -6.43,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "VCBS dự báo giá thép Việt Nam tăng trong quý 4",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.11,
-   "vuot_t4": -0.19,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "VCBS dự báo giá thép Việt Nam tăng trong quý 4",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": -0.95,
-   "vuot_t4": -1.51,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Chính phủ cho EVN dùng lợi nhuận xử lý chi phí đầu tư",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": -1.65,
-   "vuot_t4": 4.58,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Chính phủ cho EVN dùng lợi nhuận xử lý chi phí đầu tư",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "NT2",
-   "du_bao": 1,
-   "vuot_t0": 0.31,
-   "vuot_t4": 3.72,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "TPBank sắp chào bán 3.000 tỷ đồng trái phiếu đợt 1",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TPB",
-   "du_bao": 1,
-   "vuot_t0": -2.43,
-   "vuot_t4": -1.97,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-15",
-   "tab": "web",
-   "chu_de": "Cổ phiếu TIG giảm sàn 5 phiên liên tiếp trên HNX",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TIG",
-   "du_bao": -1,
-   "vuot_t0": 7.29,
-   "vuot_t4": -4.75,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "NHNN linh hoạt công cụ thanh khoản cuối năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.9,
-   "vuot_t4": -2.04,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-11-16",
    "tab": "web",
@@ -2648,7 +2257,7 @@
    "doi_tuong": "MSB",
    "du_bao": -1,
    "vuot_t0": -1.1,
-   "vuot_t4": -0.28,
+   "vuot_t4": -0.27,
    "dung": true,
    "phe": {
     "lac_quan": null,
@@ -3293,7 +2902,7 @@
    "doi_tuong": "MSB",
    "du_bao": -1,
    "vuot_t0": -0.64,
-   "vuot_t4": 0.63,
+   "vuot_t4": 0.64,
    "dung": false,
    "phe": {
     "lac_quan": null,
@@ -3463,7 +3072,7 @@
    "doi_tuong": "MSB",
    "du_bao": -1,
    "vuot_t0": -0.64,
-   "vuot_t4": 0.63,
+   "vuot_t4": 0.64,
    "dung": false,
    "phe": {
     "lac_quan": false,
@@ -3718,7 +3327,7 @@
    "doi_tuong": "MSB",
    "du_bao": 1,
    "vuot_t0": -0.64,
-   "vuot_t4": 0.63,
+   "vuot_t4": 0.64,
    "dung": true,
    "phe": {
     "lac_quan": true,
@@ -3769,7 +3378,7 @@
    "doi_tuong": "MSB",
    "du_bao": -1,
    "vuot_t0": -0.64,
-   "vuot_t4": 0.63,
+   "vuot_t4": 0.64,
    "dung": false,
    "phe": {
     "lac_quan": true,
@@ -5135,6 +4744,395 @@
     "lac_quan": false,
     "than_trong": null,
     "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "NHNN bơm ròng hơn 120.000 tỷ qua thị trường mở",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.25,
+   "vuot_t4": 0.36,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "NHNN bơm ròng hơn 120.000 tỷ qua thị trường mở",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": 0.77,
+   "vuot_t4": 0.51,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Tỷ giá tự do tăng gấp 10 lần ngân hàng tháng 11",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "VHC",
+   "du_bao": 1,
+   "vuot_t0": -1.31,
+   "vuot_t4": 2.49,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Tỷ giá tự do tăng gấp 10 lần ngân hàng tháng 11",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "MSN",
+   "du_bao": -1,
+   "vuot_t0": 1.24,
+   "vuot_t4": -0.76,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Thủ tướng chỉ đạo tiếp tục giảm lãi suất cho vay",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.17,
+   "vuot_t4": -0.06,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Thủ tướng chỉ đạo tiếp tục giảm lãi suất cho vay",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VPB",
+   "du_bao": -1,
+   "vuot_t0": -0.2,
+   "vuot_t4": -1.78,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng 650 tỷ phiên 30/11, tập trung cổ phiếu lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VPB",
+   "du_bao": 1,
+   "vuot_t0": -0.2,
+   "vuot_t4": -1.78,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng 650 tỷ phiên 30/11, tập trung cổ phiếu lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIC",
+   "du_bao": -1,
+   "vuot_t0": 1.63,
+   "vuot_t4": 2.95,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Thanh khoản HoSE chạm đáy 19 tháng, VN-Index giằng co quanh 1.650",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": -2.93,
+   "vuot_t4": 1.74,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Thanh khoản HoSE chạm đáy 19 tháng, VN-Index giằng co quanh 1.650",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIC",
+   "du_bao": -1,
+   "vuot_t0": 1.63,
+   "vuot_t4": 2.95,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Moody's nâng xếp hạng tín nhiệm loạt ngân hàng Việt Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VCB",
+   "du_bao": 1,
+   "vuot_t0": -0.21,
+   "vuot_t4": -0.41,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Moody's nâng xếp hạng tín nhiệm loạt ngân hàng Việt Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.25,
+   "vuot_t4": 0.36,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Moody's nâng xếp hạng tín nhiệm loạt ngân hàng Việt Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -1.42,
+   "vuot_t4": -3.13,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Toàn bộ cổ phiếu HNX chuẩn bị chuyển sang sàn HOSE",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "IDC",
+   "du_bao": 1,
+   "vuot_t0": -1.13,
+   "vuot_t4": 1.67,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "USD mạnh nhất từ 2025, vàng thế giới bốc hơi 6,3% tháng 11",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VNINDEX",
+   "du_bao": -1,
+   "vuot_t4": 0.31,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "VinFast chi 370 triệu USD mua nhà máy ô tô tại Mexico",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": -0.04,
+   "vuot_t4": -9.42,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Novaland bảo lãnh cho hai công ty con vay 2.177 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "TPB",
+   "du_bao": 1,
+   "vuot_t0": 0.63,
+   "vuot_t4": 0.51,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Xếp dỡ Hải An muốn vay hợp vốn quốc tế 121 triệu USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": -2.64,
+   "vuot_t4": -0.62,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Tập đoàn Geleximco khánh thành nhà máy ô tô 319 triệu USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "IDC",
+   "du_bao": 1,
+   "vuot_t0": -1.13,
+   "vuot_t4": 1.67,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Tập đoàn Geleximco khánh thành nhà máy ô tô 319 triệu USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.17,
+   "vuot_t4": -0.06,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Hàng trăm cổ phiếu giảm sâu từ đầu năm, IPO gây thất vọng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -0.63,
+   "vuot_t4": -2.93,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Ngân hàng Mỹ khẩn cấp rút 65 tỷ USD từ cửa sổ Repo Fed",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VNINDEX",
+   "du_bao": -1,
+   "vuot_t4": 0.31,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-01",
+   "tab": "web",
+   "chu_de": "Chao đảo thị trường bia Sabeco trước rào cản thuế TTĐB",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "SAB",
+   "du_bao": -1,
+   "vuot_t0": -2.31,
+   "vuot_t4": -1.76,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
    }
   }
  ],

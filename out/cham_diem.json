@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-08T17:52+07:00",
+ "cap_nhat": "2026-12-09T02:34+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 922,
-   "ty_le_dung": 43.4
+   "n": 946,
+   "ty_le_dung": 43.2
   },
   "phe_than_trong": {
-   "n": 629,
-   "ty_le_dung": 55.8
+   "n": 634,
+   "ty_le_dung": 56.0
   },
   "phe_vi_mo": {
-   "n": 778,
-   "ty_le_dung": 47.7
+   "n": 797,
+   "ty_le_dung": 47.8
   },
   "tab_web": {
-   "n": 1154,
-   "ty_le_dung": 48.2
+   "n": 1179,
+   "ty_le_dung": 48.1
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1229,
-   "ty_le_dung": 48.3
+   "n": 1254,
+   "ty_le_dung": 48.2
   },
   "xac_minh_da_xac_minh": {
-   "n": 1192,
-   "ty_le_dung": 48.3
+   "n": 1217,
+   "ty_le_dung": 48.2
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,431 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "NHNN linh hoạt công cụ thanh khoản cuối năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -1.07,
-   "vuot_t4": -1.78,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Lãi suất trái phiếu ngân hàng neo cao sát 9%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VPB",
-   "du_bao": -1,
-   "vuot_t0": -1.92,
-   "vuot_t4": -4.58,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Lãi suất trái phiếu ngân hàng neo cao sát 9%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "TPB",
-   "du_bao": -1,
-   "vuot_t0": -2.43,
-   "vuot_t4": -1.97,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Ngân hàng Việt đẩy mạnh huy động vốn ngoại",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VPB",
-   "du_bao": 1,
-   "vuot_t0": -1.92,
-   "vuot_t4": -4.58,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Ngân hàng Việt đẩy mạnh huy động vốn ngoại",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -2.63,
-   "vuot_t4": -0.32,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Ngân hàng Việt đẩy mạnh huy động vốn ngoại",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BID",
-   "du_bao": 1,
-   "vuot_t0": -0.74,
-   "vuot_t4": -2.99,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "VN-Index tích lũy quanh MA10-MA20, thanh khoản sụt giảm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": -1.51,
-   "vuot_t4": -7.52,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Quan chức Fed cảnh báo chưa hoàn thành mục tiêu lạm phát",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": 0.37,
-   "vuot_t4": -0.23,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Quan chức Fed cảnh báo chưa hoàn thành mục tiêu lạm phát",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "MSN",
-   "du_bao": -1,
-   "vuot_t0": 0.31,
-   "vuot_t4": 0.83,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Chính phủ tháo gỡ vướng mắc Luật BĐS và Nhà ở",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": 0.37,
-   "vuot_t4": -0.23,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Chính phủ tháo gỡ vướng mắc Luật BĐS và Nhà ở",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "TCH",
-   "du_bao": 1,
-   "vuot_t0": -3.45,
-   "vuot_t4": 5.62,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Áp lực dòng tiền kinh doanh âm tại ngành bán lẻ",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "MWG",
-   "du_bao": -1,
-   "vuot_t0": -0.39,
-   "vuot_t4": 0.88,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Áp lực dòng tiền kinh doanh âm tại ngành bán lẻ",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "FRT",
-   "du_bao": -1,
-   "vuot_t0": -0.11,
-   "vuot_t4": 3.34,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Xuất nhập khẩu 10 tháng bứt phá, Hà Nội đẩy mạnh đầu tư công",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": -3.2,
-   "vuot_t4": -6.43,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Xuất nhập khẩu 10 tháng bứt phá, Hà Nội đẩy mạnh đầu tư công",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.11,
-   "vuot_t4": -0.19,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Xuất nhập khẩu 10 tháng bứt phá, Hà Nội đẩy mạnh đầu tư công",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": -0.95,
-   "vuot_t4": -1.51,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Con gái Chủ tịch Thép Nam Kim đăng ký mua 5 triệu cổ phiếu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NKG",
-   "du_bao": 1,
-   "vuot_t0": -0.92,
-   "vuot_t4": 1.04,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Con gái Chủ tịch Thép Nam Kim đăng ký mua 5 triệu cổ phiếu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.11,
-   "vuot_t4": -0.19,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Cao su Phước Hòa báo lãi ròng tăng nhưng kinh doanh cốt lõi giảm",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PHR",
-   "du_bao": -1,
-   "vuot_t0": -1.3,
-   "vuot_t4": -3.8,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Giá vàng thế giới dưới 3.900 USD/ounce, dự báo chịu áp lực giảm",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": -3.46,
-   "vuot_t4": -7.04,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Chiến lược đầu tư năm 2027 từ đại diện MBS",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.11,
-   "vuot_t4": -0.19,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Danh mục đầu tư cổ phiếu 262.600 tỷ đồng của Viettel",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.9,
-   "vuot_t4": -2.04,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Danh mục đầu tư cổ phiếu 262.600 tỷ đồng của Viettel",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "CTR",
-   "du_bao": 1,
-   "vuot_t0": -1.9,
-   "vuot_t4": -3.34,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Lịch chốt quyền cổ tức tiền mặt tuần 16-20/11",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PAN",
-   "du_bao": 1,
-   "vuot_t0": -1.0,
-   "vuot_t4": -2.65,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-16",
-   "tab": "web",
-   "chu_de": "Lịch chốt quyền cổ tức tiền mặt tuần 16-20/11",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VLB",
-   "du_bao": 1,
-   "vuot_t0": -0.49,
-   "vuot_t4": -1.38,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-11-17",
    "tab": "web",
@@ -1101,7 +676,7 @@
    "loai": "doanh_nghiep",
    "doi_tuong": "VHC",
    "du_bao": 1,
-   "vuot_t0": 0.59,
+   "vuot_t0": 0.6,
    "vuot_t4": -0.45,
    "dung": false,
    "phe": {
@@ -5133,6 +4708,431 @@
     "lac_quan": null,
     "than_trong": true,
     "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Thông tư 50/2026/TT-NHNN chính thức có hiệu lực, mở dư địa nguồn vốn ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": -1.47,
+   "vuot_t4": -1.5,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Thông tư 50/2026/TT-NHNN chính thức có hiệu lực, mở dư địa nguồn vốn ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.42,
+   "vuot_t4": 0.64,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Thông tư 50/2026/TT-NHNN chính thức có hiệu lực, mở dư địa nguồn vốn ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "ACB",
+   "du_bao": 1,
+   "vuot_t0": 3.16,
+   "vuot_t4": 2.99,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Moody’s đồng loạt nâng xếp hạng tín nhiệm 8 ngân hàng Việt Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": -1.47,
+   "vuot_t4": -1.5,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Moody’s đồng loạt nâng xếp hạng tín nhiệm 8 ngân hàng Việt Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "ACB",
+   "du_bao": 1,
+   "vuot_t0": 3.16,
+   "vuot_t4": 2.99,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Moody’s đồng loạt nâng xếp hạng tín nhiệm 8 ngân hàng Việt Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "SSB",
+   "du_bao": 1,
+   "vuot_t0": -1.16,
+   "vuot_t4": -8.79,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Lợi suất trái phiếu Mỹ 10 năm vượt 5%, USD chạm đỉnh 21 tháng",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "PVS",
+   "du_bao": 1,
+   "vuot_t0": 0.38,
+   "vuot_t4": -0.94,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "VN-Index phục hồi hơn 23 điểm phiên 1/12 nhờ nhóm Ngân hàng và VinGroup",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": -1.47,
+   "vuot_t4": -1.5,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "VN-Index phục hồi hơn 23 điểm phiên 1/12 nhờ nhóm Ngân hàng và VinGroup",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIC",
+   "du_bao": 1,
+   "vuot_t0": 0.67,
+   "vuot_t4": 2.61,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "VN-Index phục hồi hơn 23 điểm phiên 1/12 nhờ nhóm Ngân hàng và VinGroup",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": 0.38,
+   "vuot_t4": -9.89,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Khối ngoại đảo chiều mua ròng nhẹ 41,7 tỷ đồng phiên 1/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": -1.47,
+   "vuot_t4": -1.5,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Khối ngoại đảo chiều mua ròng nhẹ 41,7 tỷ đồng phiên 1/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.42,
+   "vuot_t4": 0.64,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Khối ngoại đảo chiều mua ròng nhẹ 41,7 tỷ đồng phiên 1/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VPB",
+   "du_bao": -1,
+   "vuot_t0": -2.52,
+   "vuot_t4": -2.86,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Định giá P/E VN-Index về vùng đáy lịch sử, chi phí vốn khó giảm nhanh",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": 0.38,
+   "vuot_t4": -9.89,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Định giá P/E VN-Index về vùng đáy lịch sử, chi phí vốn khó giảm nhanh",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": -1.47,
+   "vuot_t4": -1.5,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "PMI ngành sản xuất Việt Nam tháng 11 tiếp tục duy trì đà tăng trưởng",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.85,
+   "vuot_t4": -0.98,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "PMI ngành sản xuất Việt Nam tháng 11 tiếp tục duy trì đà tăng trưởng",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "DCM",
+   "du_bao": 1,
+   "vuot_t0": 1.52,
+   "vuot_t4": -4.73,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "PMI ngành sản xuất Việt Nam tháng 11 tiếp tục duy trì đà tăng trưởng",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 0.07,
+   "vuot_t4": 1.77,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Bộ Công Thương chuẩn bị điều chỉnh Quy hoạch điện VIII và bổ sung điện mặt trời",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": -1.51,
+   "vuot_t4": -0.67,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Bộ Công Thương chuẩn bị điều chỉnh Quy hoạch điện VIII và bổ sung điện mặt trời",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "NT2",
+   "du_bao": 1,
+   "vuot_t0": -1.12,
+   "vuot_t4": 2.4,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "4 doanh nghiệp Việt tham gia gói thầu 400 triệu USD đường sắt Bắc - Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "TED",
+   "du_bao": 1,
+   "vuot_t0": 0.38,
+   "vuot_t4": 1.98,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "4 doanh nghiệp Việt tham gia gói thầu 400 triệu USD đường sắt Bắc - Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": 0.27,
+   "vuot_t4": -0.8,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "4 doanh nghiệp Việt tham gia gói thầu 400 triệu USD đường sắt Bắc - Nam",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DPG",
+   "du_bao": 1,
+   "vuot_t0": -0.29,
+   "vuot_t4": -3.01,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Foxconn chi hơn 2.000 tỷ đồng mua 48 ha đất mở rộng tại Bắc Ninh",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "IDC",
+   "du_bao": 1,
+   "vuot_t0": 0.1,
+   "vuot_t4": 3.67,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-02",
+   "tab": "web",
+   "chu_de": "Foxconn chi hơn 2.000 tỷ đồng mua 48 ha đất mở rộng tại Bắc Ninh",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": -1.51,
+   "vuot_t4": -0.67,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
    }
   }
  ],

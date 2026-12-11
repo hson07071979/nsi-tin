@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-10T21:23+07:00",
+ "cap_nhat": "2026-12-11T06:58+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 959,
-   "ty_le_dung": 43.3
+   "n": 970,
+   "ty_le_dung": 43.2
   },
   "phe_than_trong": {
-   "n": 644,
-   "ty_le_dung": 56.2
+   "n": 655,
+   "ty_le_dung": 56.8
   },
   "phe_vi_mo": {
-   "n": 808,
-   "ty_le_dung": 47.8
+   "n": 823,
+   "ty_le_dung": 48.2
   },
   "tab_web": {
-   "n": 1195,
-   "ty_le_dung": 48.0
+   "n": 1215,
+   "ty_le_dung": 48.1
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1270,
-   "ty_le_dung": 48.2
+   "n": 1290,
+   "ty_le_dung": 48.3
   },
   "xac_minh_da_xac_minh": {
-   "n": 1233,
-   "ty_le_dung": 48.2
+   "n": 1253,
+   "ty_le_dung": 48.3
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,346 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "Petrolimex dự báo lãi kỷ lục gần 4.500 tỷ đồng năm 2026",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PLX",
-   "du_bao": 1,
-   "vuot_t0": -2.93,
-   "vuot_t4": -3.97,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "Petrolimex dự báo lãi kỷ lục gần 4.500 tỷ đồng năm 2026",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "GAS",
-   "du_bao": 1,
-   "vuot_t0": -3.13,
-   "vuot_t4": -2.39,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "Khang Điền dự báo lãi ròng 1.540 tỷ dù doanh thu thuần giảm 83%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "KDH",
-   "du_bao": -1,
-   "vuot_t0": 4.23,
-   "vuot_t4": 3.94,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "Khang Điền dự báo lãi ròng 1.540 tỷ dù doanh thu thuần giảm 83%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "SJS",
-   "du_bao": -1,
-   "vuot_t0": 0.02,
-   "vuot_t4": 0.4,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "Cảng Gemalink đóng góp gần 40% lợi nhuận cho Gemadept",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": -2.04,
-   "vuot_t4": -0.34,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "HOSE bổ sung GDA và SGN vào danh sách cắt margin",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "SGN",
-   "du_bao": -1,
-   "vuot_t0": -2.76,
-   "vuot_t4": -3.56,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "HOSE bổ sung GDA và SGN vào danh sách cắt margin",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "GDA",
-   "du_bao": -1,
-   "vuot_t0": -1.66,
-   "vuot_t4": -4.07,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "ABBank phát hành gần 193 triệu cổ phiếu thưởng tăng vốn",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "ABB",
-   "du_bao": 1,
-   "vuot_t0": 1.19,
-   "vuot_t4": 6.53,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "Áp dụng Thông tư 53 về an toàn AI trong ngành Ngân hàng",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": 0.32,
-   "vuot_t4": -2.45,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-17",
-   "tab": "web",
-   "chu_de": "Áp dụng Thông tư 53 về an toàn AI trong ngành Ngân hàng",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "TPB",
-   "du_bao": 1,
-   "vuot_t0": 0.59,
-   "vuot_t4": -0.08,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "Tỷ giá trung tâm lập kỷ lục mới, NHNN tăng 5 phiên",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "DGC",
-   "du_bao": 1,
-   "vuot_t0": -0.33,
-   "vuot_t4": -2.05,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "Tỷ giá trung tâm lập kỷ lục mới, NHNN tăng 5 phiên",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MSB",
-   "du_bao": -1,
-   "vuot_t0": 2.29,
-   "vuot_t4": 1.66,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "Định giá VN-Index hấp dẫn khi loại nhóm Vingroup",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -1.25,
-   "vuot_t4": -2.25,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "Định giá VN-Index hấp dẫn khi loại nhóm Vingroup",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": 0.58,
-   "vuot_t4": -2.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "Chứng khoán Mỹ giảm mạnh do cổ phiếu công nghệ bị xả",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": -1.82,
-   "vuot_t4": -2.78,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "Novaland được gia hạn thời gian chào bán cổ phiếu đến 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NVL",
-   "du_bao": -1,
-   "vuot_t0": 0.89,
-   "vuot_t4": -6.38,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "HDBank tự tin hướng tới mục tiêu lợi nhuận 30.100 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HDB",
-   "du_bao": 1,
-   "vuot_t0": 0.7,
-   "vuot_t4": -0.85,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "Tín dụng nền kinh tế đạt 20,8 triệu tỷ đồng tính đến 26/10",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MWG",
-   "du_bao": 1,
-   "vuot_t0": 0.83,
-   "vuot_t4": -1.97,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "Tín dụng nền kinh tế đạt 20,8 triệu tỷ đồng tính đến 26/10",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -1.25,
-   "vuot_t4": -2.25,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-18",
-   "tab": "web",
-   "chu_de": "Việt Nam cần hơn 136 tỷ USD phát triển nguồn và lưới điện",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "GEE",
-   "du_bao": 1,
-   "vuot_t0": -2.09,
-   "vuot_t4": 1.28,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
   {
    "ngay": "2026-11-18",
    "tab": "web",
@@ -5129,6 +4789,346 @@
    "dung": false,
    "phe": {
     "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "NHNN bơm ròng 152.000 tỷ đồng hỗ trợ thanh khoản",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": 1.31,
+   "vuot_t4": -1.11,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "NHNN bơm ròng 152.000 tỷ đồng hỗ trợ thanh khoản",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.43,
+   "vuot_t4": -2.52,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Tỷ giá USD ngân hàng tăng kỷ lục, thu hẹp chênh lệch lãi suất",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -0.59,
+   "vuot_t4": -1.35,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Tỷ giá USD ngân hàng tăng kỷ lục, thu hẹp chênh lệch lãi suất",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "POW",
+   "du_bao": -1,
+   "vuot_t0": 0.58,
+   "vuot_t4": -1.35,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Tỷ giá USD ngân hàng tăng kỷ lục, thu hẹp chênh lệch lãi suất",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "NKG",
+   "du_bao": 1,
+   "vuot_t0": -1.47,
+   "vuot_t4": -6.18,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "VN-Index mất 20 điểm, khối ngoại bán ròng gần 1.000 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -0.59,
+   "vuot_t4": -1.35,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "VN-Index mất 20 điểm, khối ngoại bán ròng gần 1.000 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 2.04,
+   "vuot_t4": 4.57,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "VN-Index mất 20 điểm, khối ngoại bán ròng gần 1.000 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": 1.31,
+   "vuot_t4": -1.11,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "CPI tháng 11 giảm 1.41% nhờ giá xăng dầu hạ nhiệt",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 0.98,
+   "vuot_t4": 1.37,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "CPI tháng 11 giảm 1.41% nhờ giá xăng dầu hạ nhiệt",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "MWG",
+   "du_bao": 1,
+   "vuot_t0": 1.78,
+   "vuot_t4": 3.39,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Nhóm BĐS bị áp đảo: Vinhomes phản pháo tin đồn giãn tiến độ",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -0.59,
+   "vuot_t4": -1.35,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Nhóm BĐS bị áp đảo: Vinhomes phản pháo tin đồn giãn tiến độ",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "KDH",
+   "du_bao": -1,
+   "vuot_t0": 4.27,
+   "vuot_t4": -1.73,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Kinh tế trưởng VinaCapital dự báo lãi suất giảm từ giữa 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -1.09,
+   "vuot_t4": -0.85,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Kinh tế trưởng VinaCapital dự báo lãi suất giảm từ giữa 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": 0.08,
+   "vuot_t4": -0.9,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Đề xuất áp thuế 35% từ Mỹ rủi ro kéo giảm tăng trưởng GDP",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -0.59,
+   "vuot_t4": -1.35,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Đề xuất áp thuế 35% từ Mỹ rủi ro kéo giảm tăng trưởng GDP",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "TCB",
+   "du_bao": -1,
+   "vuot_t0": 1.31,
+   "vuot_t4": -1.11,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Techcombank huy động thành công 1.45 tỷ USD hợp vốn quốc tế",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": 1.31,
+   "vuot_t4": -1.11,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Nhiệt điện được huy động cao, lợi nhuận Q3 ngành điện tăng gấp đôi",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": 0.58,
+   "vuot_t4": -1.35,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Nhiệt điện được huy động cao, lợi nhuận Q3 ngành điện tăng gấp đôi",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "NT2",
+   "du_bao": 1,
+   "vuot_t0": 1.84,
+   "vuot_t4": -0.02,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-04",
+   "tab": "web",
+   "chu_de": "Hàng trăm cổ phiếu tạm ngừng giao dịch hai ngày 24-25/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "SHB",
+   "du_bao": -1,
+   "vuot_t0": -1.57,
+   "vuot_t4": -2.32,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
     "than_trong": true,
     "vi_mo": null
    }

@@ -1,32 +1,32 @@
 {
- "cap_nhat": "2026-12-13T08:15+07:00",
+ "cap_nhat": "2026-12-14T07:05+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1010,
-   "ty_le_dung": 42.9
+   "n": 1029,
+   "ty_le_dung": 42.6
   },
   "phe_than_trong": {
-   "n": 676,
-   "ty_le_dung": 57.2
+   "n": 690,
+   "ty_le_dung": 57.5
   },
   "phe_vi_mo": {
-   "n": 856,
-   "ty_le_dung": 48.2
+   "n": 873,
+   "ty_le_dung": 48.3
   },
   "tab_web": {
-   "n": 1268,
-   "ty_le_dung": 47.6
+   "n": 1290,
+   "ty_le_dung": 47.7
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1343,
+   "n": 1365,
    "ty_le_dung": 47.8
   },
   "xac_minh_da_xac_minh": {
-   "n": 1306,
+   "n": 1328,
    "ty_le_dung": 47.8
   },
   "xac_minh_mot_nguon": {
@@ -39,379 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "VN-Index lùi về sát đáy 7 tháng, khối ngoại bán ròng 895 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 3.62,
-   "vuot_t4": 7.4,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Các quỹ đầu tư đồng loạt xả mạnh cổ phiếu ngân hàng, tăng giữ tiền mặt",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCH",
-   "du_bao": 1,
-   "vuot_t0": -4.81,
-   "vuot_t4": -7.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Các quỹ đầu tư đồng loạt xả mạnh cổ phiếu ngân hàng, tăng giữ tiền mặt",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VPB",
-   "du_bao": -1,
-   "vuot_t0": -0.74,
-   "vuot_t4": 1.9,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Chứng khoán Mỹ bị bán tháo trước quan điểm cứng rắn từ các quan chức Fed",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 3.62,
-   "vuot_t4": 7.4,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Chứng khoán Mỹ bị bán tháo trước quan điểm cứng rắn từ các quan chức Fed",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "GAS",
-   "du_bao": 1,
-   "vuot_t0": -2.2,
-   "vuot_t4": 3.7,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Quốc hội thông qua áp thuế 0,2% đối với đất bỏ hoang từ 1/7/2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": 1.33,
-   "vuot_t4": -1.5,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Quốc hội thông qua áp thuế 0,2% đối với đất bỏ hoang từ 1/7/2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "TCH",
-   "du_bao": 1,
-   "vuot_t0": -4.81,
-   "vuot_t4": -7.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Vinhomes huy động 3.000 tỷ trái phiếu, liên danh Vingroup trúng gói thầu 34 tỷ USD",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": 1.33,
-   "vuot_t4": -1.5,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Giá vàng thế giới và trong nước lao dốc mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VNINDEX",
-   "du_bao": -1,
-   "vuot_t4": -2.14,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Cảnh báo giá than mỡ leo cao gây áp lực lên biên lợi nhuận ngành thép",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HPG",
-   "du_bao": -1,
-   "vuot_t0": -0.74,
-   "vuot_t4": 0.18,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "Xuất khẩu rau quả 11 tháng đạt hơn 9,2 tỷ USD, vượt kỷ lục năm trước",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "PAN",
-   "du_bao": 1,
-   "vuot_t0": -1.74,
-   "vuot_t4": -2.22,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "PNJ thay máu bộ máy lãnh đạo sau biến cố, 4 giám đốc cao cấp nghỉ việc",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": -7.16,
-   "vuot_t4": -6.38,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "BIDV dành 500.000 tỷ đồng tín dụng ưu đãi, dư nợ BĐS chiếm 24,1%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BID",
-   "du_bao": 1,
-   "vuot_t0": -0.33,
-   "vuot_t4": 2.64,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-21",
-   "tab": "web",
-   "chu_de": "BIDV dành 500.000 tỷ đồng tín dụng ưu đãi, dư nợ BĐS chiếm 24,1%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": 1.33,
-   "vuot_t4": -1.5,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-22",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng kỷ lục gần 127.000 tỷ đồng tại HOSE",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 3.62,
-   "vuot_t4": 7.4,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-22",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng kỷ lục gần 127.000 tỷ đồng tại HOSE",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": 2.51,
-   "vuot_t4": 2.14,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-22",
-   "tab": "web",
-   "chu_de": "Chất lượng tài sản toàn ngành ngân hàng suy giảm, nợ xấu lên 2,3%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "MSB",
-   "du_bao": -1,
-   "vuot_t0": -1.1,
-   "vuot_t4": -0.27,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-22",
-   "tab": "web",
-   "chu_de": "Chất lượng tài sản toàn ngành ngân hàng suy giảm, nợ xấu lên 2,3%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "TPB",
-   "du_bao": -1,
-   "vuot_t0": -0.49,
-   "vuot_t4": 0.93,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-22",
-   "tab": "web",
-   "chu_de": "Chất lượng tài sản toàn ngành ngân hàng suy giảm, nợ xấu lên 2,3%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -2.62,
-   "vuot_t4": -1.87,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-22",
-   "tab": "web",
-   "chu_de": "Quốc hội chính thức thông qua 3 luật sửa đổi về Bất động sản",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": 1.33,
-   "vuot_t4": -1.5,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-22",
-   "tab": "web",
-   "chu_de": "Quốc hội chính thức thông qua 3 luật sửa đổi về Bất động sản",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "TCH",
-   "du_bao": -1,
-   "vuot_t0": -4.81,
-   "vuot_t4": -7.21,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-22",
-   "tab": "web",
-   "chu_de": "Cổ phiếu Mỹ và nhóm công nghệ AI bị bán tháo mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "FPT",
-   "du_bao": -1,
-   "vuot_t0": 3.62,
-   "vuot_t4": 7.4,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-11-22",
    "tab": "web",
@@ -5131,6 +4758,380 @@
     "lac_quan": false,
     "than_trong": null,
     "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Tín dụng bám sát huy động, lãi suất khó giảm sâu năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VCB",
+   "du_bao": 1,
+   "vuot_t0": -0.2,
+   "vuot_t4": -3.65,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Tín dụng bám sát huy động, lãi suất khó giảm sâu năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": -0.52,
+   "vuot_t4": 6.29,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "VN-Index giằng co quanh 1.670-1.700 điểm, thanh khoản suy giảm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HPG",
+   "du_bao": -1,
+   "vuot_t0": 0.61,
+   "vuot_t4": -1.03,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "VN-Index giằng co quanh 1.670-1.700 điểm, thanh khoản suy giảm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "MCH",
+   "du_bao": 1,
+   "vuot_t0": 5.59,
+   "vuot_t4": -8.3,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Khối ngoại quay lại mua ròng HOSE, FPT được gom mạnh nhất",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 1.07,
+   "vuot_t4": 1.68,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Khối ngoại quay lại mua ròng HOSE, FPT được gom mạnh nhất",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HDB",
+   "du_bao": -1,
+   "vuot_t0": -1.08,
+   "vuot_t4": -1.45,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Chuyên gia và PYN Elite dự báo triển vọng TTCK năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": 0.61,
+   "vuot_t4": -1.03,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Chuyên gia và PYN Elite dự báo triển vọng TTCK năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.16,
+   "vuot_t4": -1.93,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Triển vọng nâng hạng và kỳ vọng từ Trung tâm tài chính VIFC",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBS",
+   "du_bao": 1,
+   "vuot_t0": -0.57,
+   "vuot_t4": -2.05,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Triển vọng nâng hạng và kỳ vọng từ Trung tâm tài chính VIFC",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": 0.27,
+   "vuot_t4": -2.36,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Việt Nam xuất siêu 11 tháng dù áp lực nhập khẩu tăng mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 1.34,
+   "vuot_t4": -0.96,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Fed đối mặt rủi ro trước kỳ họp; chứng khoán Mỹ thử nghiệm 23h",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "MBS",
+   "du_bao": -1,
+   "vuot_t0": -0.57,
+   "vuot_t4": -2.05,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Cổ phiếu BĐS giảm sâu: Maybank gợi ý nhóm phục hồi năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": -3.71,
+   "vuot_t4": -0.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Cổ phiếu BĐS giảm sâu: Maybank gợi ý nhóm phục hồi năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "SJS",
+   "du_bao": 1,
+   "vuot_t0": -1.43,
+   "vuot_t4": 1.04,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Cổ phiếu BĐS giảm sâu: Maybank gợi ý nhóm phục hồi năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "DXS",
+   "du_bao": -1,
+   "vuot_t0": -1.28,
+   "vuot_t4": -5.81,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "PYN Elite chọn MWG làm tiêu điểm, dự báo vượt kế hoạch lợi nhuận",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MWG",
+   "du_bao": 1,
+   "vuot_t0": -0.47,
+   "vuot_t4": 0.26,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "PYN Elite chọn MWG làm tiêu điểm, dự báo vượt kế hoạch lợi nhuận",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MSN",
+   "du_bao": 1,
+   "vuot_t0": -0.19,
+   "vuot_t4": -0.92,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Vinaconex rót thêm 531 tỷ mua cổ phiếu Giầy Thượng Đình",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VCG",
+   "du_bao": -1,
+   "vuot_t0": -1.34,
+   "vuot_t4": -1.48,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Giá vàng phục hồi mạnh, chênh lệch mua - bán ở mức cao",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "PNJ",
+   "du_bao": 1,
+   "vuot_t0": 0.96,
+   "vuot_t4": 1.67,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Nhóm cổ phiếu nhỏ VCR, HSL, DCL giảm sàn nhiều phiên liên tiếp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VCR",
+   "du_bao": -1,
+   "vuot_t0": 0.11,
+   "vuot_t4": 0.3,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Nhóm cổ phiếu nhỏ VCR, HSL, DCL giảm sàn nhiều phiên liên tiếp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HSL",
+   "du_bao": -1,
+   "vuot_t0": -6.66,
+   "vuot_t4": -7.68,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-07",
+   "tab": "web",
+   "chu_de": "Nhóm cổ phiếu nhỏ VCR, HSL, DCL giảm sàn nhiều phiên liên tiếp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DCL",
+   "du_bao": -1,
+   "vuot_t0": -6.88,
+   "vuot_t4": -30.14,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
    }
   }
  ],

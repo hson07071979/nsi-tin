@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-17T21:02+07:00",
+ "cap_nhat": "2026-12-18T07:08+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1077,
+   "n": 1096,
    "ty_le_dung": 42.5
   },
   "phe_than_trong": {
-   "n": 719,
-   "ty_le_dung": 57.3
+   "n": 728,
+   "ty_le_dung": 56.9
   },
   "phe_vi_mo": {
-   "n": 910,
-   "ty_le_dung": 48.5
+   "n": 929,
+   "ty_le_dung": 48.2
   },
   "tab_web": {
-   "n": 1354,
-   "ty_le_dung": 47.8
+   "n": 1379,
+   "ty_le_dung": 47.7
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1429,
+   "n": 1454,
    "ty_le_dung": 47.9
   },
   "xac_minh_da_xac_minh": {
-   "n": 1392,
-   "ty_le_dung": 47.9
+   "n": 1417,
+   "ty_le_dung": 47.8
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,431 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "Điều chỉnh Quy hoạch điện VIII: Tăng mạnh điện mặt trời và lưu trữ",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "GAS",
-   "du_bao": -1,
-   "vuot_t0": 0.86,
-   "vuot_t4": 5.14,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "VN-Index hồi phục nhè nhẹ quanh 1.650-1.700 điểm, thanh khoản thấp",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCH",
-   "du_bao": -1,
-   "vuot_t0": -2.81,
-   "vuot_t4": -5.9,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "VN-Index hồi phục nhè nhẹ quanh 1.650-1.700 điểm, thanh khoản thấp",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": 0.45,
-   "vuot_t4": -2.3,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "VN-Index hồi phục nhè nhẹ quanh 1.650-1.700 điểm, thanh khoản thấp",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": -1.14,
-   "vuot_t4": 0.81,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "Giá dầu thế giới giảm xuống mức thấp nhất 3 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": 1.73,
-   "vuot_t4": -5.12,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "Giá dầu thế giới giảm xuống mức thấp nhất 3 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "GAS",
-   "du_bao": -1,
-   "vuot_t0": 0.86,
-   "vuot_t4": 5.14,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "Bảng xếp hạng vốn hóa VN30 xáo trộn: Vinpearl vào top 10",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -0.42,
-   "vuot_t4": 1.08,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "Bảng xếp hạng vốn hóa VN30 xáo trộn: Vinpearl vào top 10",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "GAS",
-   "du_bao": -1,
-   "vuot_t0": 0.86,
-   "vuot_t4": 5.14,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "Cổ phiếu PNJ biến động: HĐQT độc lập từ nhiệm, áp lực tái cấu trúc",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": 2.16,
-   "vuot_t4": -0.74,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "Chủ tịch HĐQT TIG bị giải chấp hơn 6 triệu cổ phiếu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TIG",
-   "du_bao": -1,
-   "vuot_t0": 4.27,
-   "vuot_t4": -6.17,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "Dự báo FPT Software đạt doanh thu kỷ lục trong quý 4/2026",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": -1.14,
-   "vuot_t4": 0.81,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-25",
-   "tab": "web",
-   "chu_de": "Cảnh sát điều tra vụ nâng khống vốn tại Phân phối Top One",
-   "xac_minh": "da_xac_minh",
-   "loai": "tin_don",
-   "doi_tuong": "TOP",
-   "du_bao": -1,
-   "vuot_t0": 0.57,
-   "vuot_t4": 1.24,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "Chuyển toàn bộ cổ phiếu HNX sang giao dịch tại HoSE từ 28/12",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "SSI",
-   "du_bao": 1,
-   "vuot_t0": 1.35,
-   "vuot_t4": -0.76,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "Giá vàng thế giới và trong nước lao dốc mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": -2.05,
-   "vuot_t4": -2.08,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "Masan vượt kịch bản lợi nhuận 2026, MSR tăng kịch trần",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MSN",
-   "du_bao": 1,
-   "vuot_t0": 2.26,
-   "vuot_t4": 0.18,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "Masan vượt kịch bản lợi nhuận 2026, MSR tăng kịch trần",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MSR",
-   "du_bao": 1,
-   "vuot_t0": 2.52,
-   "vuot_t4": 4.66,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "PV Power ước doanh thu 10 tháng đạt 56.091 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": 2.67,
-   "vuot_t4": -1.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "PV Power ước doanh thu 10 tháng đạt 56.091 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NT2",
-   "du_bao": 1,
-   "vuot_t0": 1.13,
-   "vuot_t4": -3.13,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "Tập đoàn công nghệ AI rót 700 triệu USD vào Việt Nam",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": -3.53,
-   "vuot_t4": -6.66,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "Mở rộng 18 đoạn cao tốc Bắc - Nam với vốn 178.335 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": 1.18,
-   "vuot_t4": 1.05,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "Mở rộng 18 đoạn cao tốc Bắc - Nam với vốn 178.335 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": -0.09,
-   "vuot_t4": -0.16,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "Cổ phiếu TIG bị bán giải chấp, giảm sàn 6 phiên liên tiếp",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TIG",
-   "du_bao": -1,
-   "vuot_t0": -3.72,
-   "vuot_t4": -9.66,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "VN-Index kiệt quệ thanh khoản, thất bại mốc 1.700 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "MSN",
-   "du_bao": -1,
-   "vuot_t0": 2.26,
-   "vuot_t4": 0.18,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-26",
-   "tab": "web",
-   "chu_de": "VN-Index kiệt quệ thanh khoản, thất bại mốc 1.700 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": -0.01,
-   "vuot_t4": -2.39,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Mỹ đề xuất áp thuế 35%, VN-Index bốc hơi gần 60 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIC",
-   "du_bao": -1,
-   "vuot_t0": 0.69,
-   "vuot_t4": 1.38,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-11-27",
    "tab": "web",
@@ -5132,6 +4707,431 @@
     "lac_quan": true,
     "than_trong": true,
     "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Fed tăng lãi suất 0,25%, phát tín hiệu tiếp tục thắt chặt năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "CMG",
+   "du_bao": 1,
+   "vuot_t0": 7.68,
+   "vuot_t4": 8.61,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Fed tăng lãi suất 0,25%, phát tín hiệu tiếp tục thắt chặt năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -0.91,
+   "vuot_t4": 0.86,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Biến động tỷ giá USD ngân hàng và điều hành chính sách tiền tệ NHNN",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": 0.53,
+   "vuot_t4": 2.67,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Biến động tỷ giá USD ngân hàng và điều hành chính sách tiền tệ NHNN",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VHC",
+   "du_bao": 1,
+   "vuot_t0": 0.71,
+   "vuot_t4": 3.72,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Tập trung 703 cổ phiếu về HOSE và cơ cấu lại bảng giao dịch từ 28/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "PVS",
+   "du_bao": 1,
+   "vuot_t0": -3.29,
+   "vuot_t4": -2.24,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Tập trung 703 cổ phiếu về HOSE và cơ cấu lại bảng giao dịch từ 28/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "IDC",
+   "du_bao": 1,
+   "vuot_t0": 1.54,
+   "vuot_t4": -0.26,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Thanh khoản thị trường chạm đáy của năm, VN-Index hồi phục muộn",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "CMG",
+   "du_bao": 1,
+   "vuot_t0": 7.68,
+   "vuot_t4": 8.61,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Thanh khoản thị trường chạm đáy của năm, VN-Index hồi phục muộn",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HSG",
+   "du_bao": 1,
+   "vuot_t0": -0.25,
+   "vuot_t4": -2.85,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Khối ngoại quay lại bán ròng nhẹ, tự doanh mua ròng HDB",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": -0.74,
+   "vuot_t4": 0.26,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Khối ngoại quay lại bán ròng nhẹ, tự doanh mua ròng HDB",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HDB",
+   "du_bao": 1,
+   "vuot_t0": 1.44,
+   "vuot_t4": -0.3,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Hoa Sen Group xin ý kiến mua lại tối đa 100 triệu cổ phiếu HSG",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HSG",
+   "du_bao": 1,
+   "vuot_t0": -0.25,
+   "vuot_t4": -2.85,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Hoa Sen Group xin ý kiến mua lại tối đa 100 triệu cổ phiếu HSG",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NKG",
+   "du_bao": 1,
+   "vuot_t0": -0.67,
+   "vuot_t4": -3.21,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "NHNN đưa mục tiêu 100% ngân hàng đạt chuẩn Basel III vào năm 2030",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.38,
+   "vuot_t4": -0.24,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "NHNN đưa mục tiêu 100% ngân hàng đạt chuẩn Basel III vào năm 2030",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.3,
+   "vuot_t4": 1.06,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Chính sách ưu tiên đấu thầu thuốc EU-GMP từ năm 2027 tác động ngành dược",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "IMP",
+   "du_bao": 1,
+   "vuot_t0": -1.36,
+   "vuot_t4": -5.67,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Chính sách ưu tiên đấu thầu thuốc EU-GMP từ năm 2027 tác động ngành dược",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "DBD",
+   "du_bao": 1,
+   "vuot_t0": -1.31,
+   "vuot_t4": -0.03,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Giải ngân vốn đầu tư công toàn quốc đạt 85% kế hoạch năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": 2.85,
+   "vuot_t4": 1.85,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Giải ngân vốn đầu tư công toàn quốc đạt 85% kế hoạch năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "DPG",
+   "du_bao": 1,
+   "vuot_t0": 0.03,
+   "vuot_t4": 0.37,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "BIDV chào bán 8.000 tỷ đồng trái phiếu ra công chúng đợt 1",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -0.3,
+   "vuot_t4": -0.01,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Nam A Bank phát hành riêng lẻ 100 triệu cổ phiếu giá 13.200 đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NAB",
+   "du_bao": 1,
+   "vuot_t0": -1.31,
+   "vuot_t4": 2.21,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Khởi tố thêm 10 bị can trong vụ án Tập đoàn Hóa chất Đức Giang",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DGC",
+   "du_bao": -1,
+   "vuot_t0": -0.16,
+   "vuot_t4": 4.02,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "VIB hạ 0,5% lãi suất tiền gửi trực tuyến các kỳ hạn từ 6 tháng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VIB",
+   "du_bao": 1,
+   "vuot_t0": -0.44,
+   "vuot_t4": 1.79,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "VIB hạ 0,5% lãi suất tiền gửi trực tuyến các kỳ hạn từ 6 tháng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.38,
+   "vuot_t4": -0.24,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "VIB hạ 0,5% lãi suất tiền gửi trực tuyến các kỳ hạn từ 6 tháng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.3,
+   "vuot_t4": 1.06,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-11",
+   "tab": "web",
+   "chu_de": "Biến động giá vàng thế giới và trong nước sau quyết định của Fed",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "PNJ",
+   "du_bao": 1,
+   "vuot_t0": 7.41,
+   "vuot_t4": 33.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
    }
   }
  ],

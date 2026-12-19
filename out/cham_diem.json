@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-18T20:42+07:00",
+ "cap_nhat": "2026-12-19T07:17+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1096,
-   "ty_le_dung": 42.5
+   "n": 1105,
+   "ty_le_dung": 42.8
   },
   "phe_than_trong": {
-   "n": 728,
-   "ty_le_dung": 56.9
+   "n": 737,
+   "ty_le_dung": 57.1
   },
   "phe_vi_mo": {
-   "n": 929,
-   "ty_le_dung": 48.2
+   "n": 943,
+   "ty_le_dung": 48.6
   },
   "tab_web": {
-   "n": 1379,
-   "ty_le_dung": 47.7
+   "n": 1394,
+   "ty_le_dung": 47.8
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1454,
-   "ty_le_dung": 47.9
+   "n": 1469,
+   "ty_le_dung": 48.0
   },
   "xac_minh_da_xac_minh": {
-   "n": 1417,
-   "ty_le_dung": 47.8
+   "n": 1432,
+   "ty_le_dung": 48.0
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,261 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Mỹ đề xuất áp thuế 35%, VN-Index bốc hơi gần 60 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "NLG",
-   "du_bao": -1,
-   "vuot_t0": 0.11,
-   "vuot_t4": -5.58,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Mỹ đề xuất áp thuế 35%, VN-Index bốc hơi gần 60 điểm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": -1,
-   "vuot_t0": 1.06,
-   "vuot_t4": 5.64,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Tín hiệu trái chiều: Khối ngoại giảm bán, ngân hàng đua lãi tiết kiệm",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "CTD",
-   "du_bao": 1,
-   "vuot_t0": 1.17,
-   "vuot_t4": -3.15,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Tín hiệu trái chiều: Khối ngoại giảm bán, ngân hàng đua lãi tiết kiệm",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VNM",
-   "du_bao": 1,
-   "vuot_t0": -1.87,
-   "vuot_t4": 3.51,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Mỹ tăng trưởng và lạm phát nóng, gây áp lực lên Fed",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": -1.49,
-   "vuot_t4": -2.02,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Mỹ tăng trưởng và lạm phát nóng, gây áp lực lên Fed",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "MSN",
-   "du_bao": -1,
-   "vuot_t0": -0.16,
-   "vuot_t4": -2.7,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Trụ cột VN30 bị xả, cổ phiếu HPG xuống thấp nhất 18 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": 0.04,
-   "vuot_t4": 1.32,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Trụ cột VN30 bị xả, cổ phiếu HPG xuống thấp nhất 18 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NKG",
-   "du_bao": -1,
-   "vuot_t0": 1.62,
-   "vuot_t4": 0.1,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Nhà đầu tư nước ngoài chờ 4 biến số lớn nâng hạng 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "HCM",
-   "du_bao": 1,
-   "vuot_t0": -1.49,
-   "vuot_t4": 0.57,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Nhà đầu tư nước ngoài chờ 4 biến số lớn nâng hạng 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MBS",
-   "du_bao": 1,
-   "vuot_t0": -0.8,
-   "vuot_t4": 0.15,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Tài chính PNJ gặp khó khăn, Vietcap giảm 68% giá mục tiêu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": -1.49,
-   "vuot_t4": -0.82,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Tài chính PNJ gặp khó khăn, Vietcap giảm 68% giá mục tiêu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "CTG",
-   "du_bao": -1,
-   "vuot_t0": -1.15,
-   "vuot_t4": 0.98,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Tài chính PNJ gặp khó khăn, Vietcap giảm 68% giá mục tiêu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BID",
-   "du_bao": -1,
-   "vuot_t0": -0.63,
-   "vuot_t4": 0.49,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Mỹ kết luận sơ bộ thép Việt qua Indonesia không lẩn tránh thuế",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": 0.04,
-   "vuot_t4": 1.32,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-11-27",
-   "tab": "web",
-   "chu_de": "Mỹ kết luận sơ bộ thép Việt qua Indonesia không lẩn tránh thuế",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "NKG",
-   "du_bao": 1,
-   "vuot_t0": 1.62,
-   "vuot_t4": 0.1,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
   {
    "ngay": "2026-11-27",
    "tab": "web",
@@ -5132,6 +4877,258 @@
     "lac_quan": true,
     "than_trong": null,
     "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Khối ngoại và Tự doanh xả hàng kỷ lục, tập trung mã lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 0.09,
+   "vuot_t4": -0.15,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Khối ngoại và Tự doanh xả hàng kỷ lục, tập trung mã lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "MCH",
+   "du_bao": -1,
+   "vuot_t0": -0.03,
+   "vuot_t4": -6.04,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Khối ngoại và Tự doanh xả hàng kỷ lục, tập trung mã lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "KBC",
+   "du_bao": -1,
+   "vuot_t0": -0.12,
+   "vuot_t4": -1.97,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "SGI Capital cảnh báo hiện tượng căng margin chưa từng có",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VNINDEX",
+   "du_bao": -1,
+   "vuot_t4": -1.01,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Tỷ giá USD ngân hàng vọt tăng lên sát 26.300 VND",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "VNINDEX",
+   "du_bao": -1,
+   "vuot_t4": -1.01,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Fed thắt chặt tiền tệ khiến chứng khoán thế giới bị bán tháo",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VNINDEX",
+   "du_bao": -1,
+   "vuot_t4": -1.01,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Trái phiếu doanh nghiệp tháng 11 tăng vọt, ngân hàng chiếm 69%",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": 0.05,
+   "vuot_t4": 1.35,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Trái phiếu doanh nghiệp tháng 11 tăng vọt, ngân hàng chiếm 69%",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "LPB",
+   "du_bao": 1,
+   "vuot_t0": 1.71,
+   "vuot_t4": 4.96,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Chứng khoán HD chuẩn bị IPO chào bán 121,8 triệu cổ phiếu",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HCM",
+   "du_bao": -1,
+   "vuot_t0": -0.12,
+   "vuot_t4": 0.12,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Cổ phiếu PNJ tăng trần giữa phiên thị trường điều chỉnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PNJ",
+   "du_bao": -1,
+   "vuot_t0": 6.58,
+   "vuot_t4": 20.68,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Cổ phiếu PNJ tăng trần giữa phiên thị trường điều chỉnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MWG",
+   "du_bao": -1,
+   "vuot_t0": 1.04,
+   "vuot_t4": 1.01,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Thủ tướng thông báo Việt Nam vào TOP 10 châu Á đổi mới sáng tạo",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "CMG",
+   "du_bao": 1,
+   "vuot_t0": 1.91,
+   "vuot_t4": 2.58,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Thủ tướng thông báo Việt Nam vào TOP 10 châu Á đổi mới sáng tạo",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 0.09,
+   "vuot_t4": -0.15,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "MobiFone và FPT đẩy mạnh ứng dụng AI trong doanh nghiệp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 0.09,
+   "vuot_t4": -0.15,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-12",
+   "tab": "web",
+   "chu_de": "Cổ phiếu DCL giảm sàn 17 phiên liên tiếp mất 70% giá trị",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DCL",
+   "du_bao": -1,
+   "vuot_t0": -7.04,
+   "vuot_t4": -18.22,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
    }
   }
  ],

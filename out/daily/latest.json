@@ -1,6 +1,6 @@
 {
  "ngay": "2026-12-21",
- "bat_dau_luc": "2026-12-21T15:21+07:00",
+ "bat_dau_luc": "2026-12-21T17:57+07:00",
  "fc": {
   "ngay": "2026-12-21",
   "vnindex": {
@@ -443,11 +443,11 @@
    "brent": {
     "ten": "Dầu Brent",
     "don_vi": "USD/thùng",
-    "gia": 87.54,
-    "luc_vn": "2026-12-21T15:11+07:00",
-    "pct_1p": -2.75,
-    "pct_5p": 3.26,
-    "pct_20p": -5.43,
+    "gia": 87.82,
+    "luc_vn": "2026-12-21T17:46+07:00",
+    "pct_1p": -2.44,
+    "pct_5p": 3.59,
+    "pct_20p": -5.13,
     "cao_20p": 95.66,
     "thap_20p": 83.17,
     "cao_3t": 117.64,
@@ -456,11 +456,11 @@
    "wti": {
     "ten": "Dầu WTI",
     "don_vi": "USD/thùng",
-    "gia": 80.51,
-    "luc_vn": "2026-12-21T15:11+07:00",
-    "pct_1p": -0.91,
-    "pct_5p": 3.86,
-    "pct_20p": -4.13,
+    "gia": 80.65,
+    "luc_vn": "2026-12-21T17:47+07:00",
+    "pct_1p": -0.74,
+    "pct_5p": 4.04,
+    "pct_20p": -3.97,
     "cao_20p": 86.99,
     "thap_20p": 76.08,
     "cao_3t": 104.12,
@@ -469,11 +469,11 @@
    "dxy": {
     "ten": "DXY",
     "don_vi": "điểm",
-    "gia": 106.406,
-    "luc_vn": "2026-12-21T15:11+07:00",
-    "pct_1p": 0.11,
-    "pct_5p": 0.46,
-    "pct_20p": 2.5,
+    "gia": 106.177,
+    "luc_vn": "2026-12-21T17:47+07:00",
+    "pct_1p": -0.11,
+    "pct_5p": 0.24,
+    "pct_20p": 2.28,
     "cao_20p": 106.62,
     "thap_20p": 103.67,
     "cao_3t": 106.62,
@@ -510,11 +510,11 @@
    "gold": {
     "ten": "Vàng thế giới",
     "don_vi": "USD/oz",
-    "gia": 3663.3,
-    "luc_vn": "2026-12-21T15:11+07:00",
-    "pct_1p": -0.4,
-    "pct_5p": -0.71,
-    "pct_20p": 4.21,
+    "gia": 3661.0,
+    "luc_vn": "2026-12-21T17:47+07:00",
+    "pct_1p": -0.46,
+    "pct_5p": -0.78,
+    "pct_20p": 4.14,
     "cao_20p": 3801.8,
     "thap_20p": 3535.8,
     "cao_3t": 4383.8999,
@@ -562,11 +562,11 @@
    "es_fut": {
     "ten": "Hợp đồng tương lai S&P 500 (đang chạy)",
     "don_vi": "điểm",
-    "gia": 7399.0,
-    "luc_vn": "2026-12-21T15:11+07:00",
-    "pct_1p": 2.55,
-    "pct_5p": 5.82,
-    "pct_20p": 6.69,
+    "gia": 7406.0,
+    "luc_vn": "2026-12-21T17:47+07:00",
+    "pct_1p": 2.65,
+    "pct_5p": 5.92,
+    "pct_20p": 6.79,
     "cao_20p": 7415.5,
     "thap_20p": 6899.0,
     "cao_3t": 7874.0,
@@ -575,11 +575,11 @@
    "vix": {
     "ten": "VIX",
     "don_vi": "điểm",
-    "gia": 17.39,
-    "luc_vn": "2026-12-19T04:15+07:00",
-    "pct_1p": -14.67,
-    "pct_5p": -25.2,
-    "pct_20p": -51.55,
+    "gia": 17.71,
+    "luc_vn": "2026-12-21T17:42+07:00",
+    "pct_1p": 1.84,
+    "pct_5p": -28.04,
+    "pct_20p": -33.47,
     "cao_20p": 28.29,
     "thap_20p": 17.39,
     "cao_3t": 35.89,
@@ -614,11 +614,11 @@
    "hangseng": {
     "ten": "Hang Seng",
     "don_vi": "điểm",
-    "gia": 22204.73,
-    "luc_vn": "2026-12-21T15:06+07:00",
-    "pct_1p": 0.9,
-    "pct_5p": -0.57,
-    "pct_20p": -0.8,
+    "gia": 22214.8,
+    "luc_vn": "2026-12-21T15:08+07:00",
+    "pct_1p": 0.95,
+    "pct_5p": -0.53,
+    "pct_20p": -0.75,
     "cao_20p": 22902.4297,
     "thap_20p": 21872.6699,
     "cao_3t": 25087.75,
@@ -639,25 +639,17 @@
    },
    "iron_ore": {
     "ten": "Quặng sắt 62% (CFR Trung Quốc)",
-    "don_vi": "USD/tấn",
-    "gia": 161.91,
-    "luc_vn": "2021-08-11T09:05+07:00",
-    "pct_1p": 80.66,
-    "pct_5p": 79.12,
-    "pct_20p": 78.2,
-    "cao_20p": 92.58,
-    "thap_20p": 89.51,
-    "cao_3t": 97.51,
-    "thap_3t": 89.51
+    "thieu": true,
+    "ly_do": "giá cũ từ 2021-08-11"
    },
    "hrc": {
     "ten": "Thép cuộn cán nóng HRC (Mỹ)",
     "don_vi": "USD/tấn",
-    "gia": 1470.0,
-    "luc_vn": "2026-12-19T03:53+07:00",
-    "pct_1p": 3.96,
-    "pct_5p": 3.67,
-    "pct_20p": 8.73,
+    "gia": 1412.0,
+    "luc_vn": "2026-12-21T13:33+07:00",
+    "pct_1p": -0.14,
+    "pct_5p": -0.49,
+    "pct_20p": 4.44,
     "cao_20p": 1419.0,
     "thap_20p": 1352.0,
     "cao_3t": 1419.0,
@@ -666,11 +658,11 @@
    "copper": {
     "ten": "Đồng",
     "don_vi": "USD/lb",
-    "gia": 5.495,
-    "luc_vn": "2026-12-21T15:11+07:00",
-    "pct_1p": 2.08,
-    "pct_5p": 4.97,
-    "pct_20p": 0.33,
+    "gia": 5.508,
+    "luc_vn": "2026-12-21T17:47+07:00",
+    "pct_1p": 2.32,
+    "pct_5p": 5.21,
+    "pct_20p": 0.57,
     "cao_20p": 5.627,
     "thap_20p": 5.2225,
     "cao_3t": 6.7595,
@@ -679,11 +671,11 @@
    "btc": {
     "ten": "Bitcoin",
     "don_vi": "USD",
-    "gia": 45580.72,
-    "luc_vn": "2026-12-21T15:21+07:00",
-    "pct_1p": -1.78,
-    "pct_5p": 3.62,
-    "pct_20p": -23.55,
+    "gia": 45119.15,
+    "luc_vn": "2026-12-21T17:57+07:00",
+    "pct_1p": -2.77,
+    "pct_5p": 2.57,
+    "pct_20p": -24.32,
     "cao_20p": 58867.9922,
     "thap_20p": 43018.3359,
     "cao_3t": 86602.9141,
@@ -5159,18 +5151,393 @@
       -5.67
      ]
     }
+   ],
+   "Watchlist": [
+    {
+     "ma": "BWE",
+     "gt_khop_ty": 1.9,
+     "pb": 1.36,
+     "pe": 8.4,
+     "nn_rong_ty": 0.07,
+     "diem_dong_gop": -0.02,
+     "dong": 41.0,
+     "pct": -0.73,
+     "kl_x_tb20": 0.39,
+     "pct_5p_20p_60p": [
+      -2.73,
+      0.37,
+      1.86
+     ],
+     "duong_ma": "MA10=41.74(-1.77%) MA20=41.92(-2.19%) MA50=42.02(-2.43%) MA200=42.5(-3.53%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 8,
+     "day_20_60_250p": [
+      "39.7·17/12·+3.27%",
+      "39.7·17/12·+3.27%",
+      "39.65·25/09·+3.4%"
+     ],
+     "dinh_60_250p": [
+      "45.1·04/12·-9.09%",
+      "45.648·30/12/25·-10.18%"
+     ],
+     "vung_dang_test": "40.9–42.12 ★★★★★ (22 lần chạm, MA200, MA50, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách -1.23%)",
+     "ho_tro": [
+      "39.65–40.6 ★★★★★ (9 lần chạm, đáy 20 phiên, đáy cũ, cách +2.19%)"
+     ],
+     "khang_cu": [
+      "42.2–43.45 ★★★★★ (21 lần chạm, MA200, MA50, đáy cũ, đỉnh cũ, cách -4.25%)",
+      "43.69–44.9 ★★★★★ (9 lần chạm, vùng khối lượng lớn, đỉnh cũ, cách -7.45%)"
+     ],
+     "rs_5p_20p": [
+      -0.12,
+      4.52
+     ]
+    },
+    {
+     "ma": "NAB",
+     "gt_khop_ty": 16.3,
+     "pb": 0.94,
+     "pe": 5.4,
+     "nn_rong_ty": -0.37,
+     "diem_dong_gop": -0.2,
+     "dong": 11.85,
+     "pct": -3.66,
+     "kl_x_tb20": 0.85,
+     "pct_5p_20p_60p": [
+      -2.47,
+      -8.85,
+      -4.44
+     ],
+     "duong_ma": "MA10=12.23(-3.11%) MA20=12.42(-4.59%) MA50=12.49(-5.12%) MA200=12.06(-1.74%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "11.85·21/12·+0.0%",
+      "11.25·14/10·+5.33%",
+      "10.083·20/03·+17.52%"
+     ],
+     "dinh_60_250p": [
+      "13.2·13/11·-10.23%",
+      "13.5·10/07·-12.22%"
+     ],
+     "vung_dang_test": "11.67–12.0 ★★★★★ (21 lần chạm, MA200, chân nến tăng mạnh, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +0.17%)",
+     "ho_tro": [
+      "11.25–11.54 ★★★★★ (8 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách +3.95%)",
+      "11.0 ★★★ (4 lần chạm, đáy cũ, đỉnh cũ, cách +7.73%)"
+     ],
+     "khang_cu": [
+      "12.12–12.45 ★★★★★ (11 lần chạm, MA200, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -3.58%)",
+      "12.5–12.75 ★★★★★ (12 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -6.1%)"
+     ],
+     "rs_5p_20p": [
+      0.14,
+      -4.7
+     ]
+    },
+    {
+     "ma": "SJS",
+     "gt_khop_ty": 2.1,
+     "pb": 2.17,
+     "pe": 6.5,
+     "nn_rong_ty": 1.81,
+     "diem_dong_gop": -0.03,
+     "dong": 31.8,
+     "pct": -1.24,
+     "kl_x_tb20": 1.25,
+     "pct_5p_20p_60p": [
+      0.32,
+      -4.24,
+      -9.79
+     ],
+     "duong_ma": "MA10=32.09(-0.9%) MA20=32.51(-2.18%) MA50=33.62(-5.41%) MA200=32.94(-3.46%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "30.35·07/12·+4.78%",
+      "30.35·07/12·+4.78%",
+      "28.418·03/07·+11.9%"
+     ],
+     "dinh_60_250p": [
+      "36.72·19/10·-13.4%",
+      "40.104·23/04·-20.71%"
+     ],
+     "vung_dang_test": "30.97–31.8 ★★★★★ (12 lần chạm, đáy cũ, đỉnh cũ, cách +1.31%)",
+     "ho_tro": [
+      "29.57–30.4 ★★★★★ (14 lần chạm, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +6.07%)",
+      "28.42–29.06 ★★★★★ (5 lần chạm, đáy cũ, cách +10.65%)"
+     ],
+     "khang_cu": [
+      "31.93–32.31 ★★★★ (4 lần chạm, đỉnh cũ, cách -1.0%)",
+      "33.0–33.65 ★★★★★ (13 lần chạm, MA200, MA50, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách -4.59%)"
+     ],
+     "rs_5p_20p": [
+      2.93,
+      -0.09
+     ]
+    },
+    {
+     "ma": "TLG",
+     "gt_khop_ty": 16.5,
+     "pb": 2.07,
+     "pe": 10.7,
+     "nn_rong_ty": -2.13,
+     "diem_dong_gop": -0.01,
+     "dong": 54.2,
+     "pct": -0.73,
+     "kl_x_tb20": 0.79,
+     "pct_5p_20p_60p": [
+      -0.91,
+      2.46,
+      2.26
+     ],
+     "duong_ma": "MA10=55.61(-2.54%) MA20=54.24(-0.07%) MA50=54.22(-0.04%) MA200=50.64(+7.03%)",
+     "doc_ma20_ma50": "lên/lên",
+     "phien_duoi_ma10": 3,
+     "day_20_60_250p": [
+      "51.2·26/11·+5.86%",
+      "51.2·02/11·+5.86%",
+      "45.086·26/12/25·+20.21%"
+     ],
+     "dinh_60_250p": [
+      "58.9·08/12·-7.98%",
+      "58.9·08/12·-7.98%"
+     ],
+     "vung_dang_test": "52.9–54.3 ★★★★★ (8 lần chạm, MA50, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +1.12%)",
+     "ho_tro": [
+      "51.2–52.61 ★★★★★ (9 lần chạm, MA200, vùng khối lượng lớn, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +4.41%)",
+      "49.5–50.8 ★★★★★ (8 lần chạm, MA200, chân nến tăng mạnh, đỉnh cũ, cách +8.08%)"
+     ],
+     "khang_cu": [
+      "54.99–56.0 ★★★★★ (5 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đỉnh cũ, cách -2.34%)",
+      "57.0–57.5 ★★★ (2 lần chạm, đỉnh cũ, cách -5.33%)"
+     ],
+     "gap": [
+      "gap lên chưa lấp 52.6–55.0 (07/12)"
+     ],
+     "rs_5p_20p": [
+      1.7,
+      6.61
+     ]
+    },
+    {
+     "ma": "ORS",
+     "gt_khop_ty": 44.2,
+     "pb": 1.06,
+     "pe": 24.0,
+     "nn_rong_ty": 2.93,
+     "diem_dong_gop": -0.02,
+     "dong": 13.2,
+     "pct": -1.12,
+     "kl_x_tb20": 1.39,
+     "pct_5p_20p_60p": [
+      -5.71,
+      -1.86,
+      -1.49
+     ],
+     "duong_ma": "MA10=13.81(-4.42%) MA20=13.53(-2.44%) MA50=13.95(-5.38%) MA200=13.59(-2.87%)",
+     "doc_ma20_ma50": "xuống/lên",
+     "phien_duoi_ma10": 3,
+     "day_20_60_250p": [
+      "12.6·26/11·+4.76%",
+      "12.6·26/11·+4.76%",
+      "11.9·23/03·+10.92%"
+     ],
+     "dinh_60_250p": [
+      "16.0·23/10·-17.5%",
+      "16.0·23/10·-17.5%"
+     ],
+     "vung_dang_test": "12.9–13.25 ★★★★★ (15 lần chạm, chân nến tăng mạnh, đáy cũ, cách +0.99%)",
+     "ho_tro": [
+      "12.5–12.8 ★★★★★ (10 lần chạm, đáy 20 phiên, đáy cũ, cách +4.35%)"
+     ],
+     "khang_cu": [
+      "13.3–13.5 ★★★★★ (9 lần chạm, MA200, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -1.49%)",
+      "13.7–14.05 ★★★★★ (12 lần chạm, MA200, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -4.9%)"
+     ],
+     "rs_5p_20p": [
+      -3.1,
+      2.29
+     ]
+    },
+    {
+     "ma": "PAN",
+     "gt_khop_ty": 21.8,
+     "pb": 0.75,
+     "pe": 3.4,
+     "nn_rong_ty": 1.34,
+     "diem_dong_gop": -0.02,
+     "dong": 16.35,
+     "pct": -1.8,
+     "kl_x_tb20": 1.03,
+     "pct_5p_20p_60p": [
+      2.83,
+      1.87,
+      -11.14
+     ],
+     "duong_ma": "MA10=16.32(+0.18%) MA20=15.79(+3.55%) MA50=16.82(-2.79%) MA200=20.73(-21.13%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "14.7·26/11·+11.22%",
+      "14.7·26/11·+11.22%",
+      "14.7·26/11·+11.22%"
+     ],
+     "dinh_60_250p": [
+      "19.5·08/10·-16.15%",
+      "26.619·02/03·-38.58%"
+     ],
+     "vung_dang_test": "16.35 ★★ (1 lần chạm, đáy cũ, cách +0.0%)",
+     "ho_tro": [
+      "15.4–15.67 ★★★★ (3 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đỉnh cũ, cách +5.21%)",
+      "14.7–14.8 ★★★★ (3 lần chạm, đáy 20 phiên, đáy cũ, cách +10.85%)"
+     ],
+     "khang_cu": [
+      "16.96 ★★★ (0 lần chạm, MA50, vùng khối lượng lớn, cách -3.6%)",
+      "17.4–17.8 ★★★★★ (5 lần chạm, đáy cũ, đỉnh 20 phiên, đỉnh cũ, cách -7.1%)"
+     ],
+     "rs_5p_20p": [
+      5.44,
+      6.02
+     ]
+    },
+    {
+     "ma": "GEE",
+     "gt_khop_ty": 62.2,
+     "pb": 4.66,
+     "pe": 15.3,
+     "nn_rong_ty": -1.32,
+     "diem_dong_gop": 0.0,
+     "dong": 62.0,
+     "pct": 0.0,
+     "kl_x_tb20": 1.11,
+     "pct_5p_20p_60p": [
+      4.55,
+      2.82,
+      -16.1
+     ],
+     "duong_ma": "MA10=60.64(+2.24%) MA20=59.95(+3.42%) MA50=63.43(-2.25%) MA200=81.08(-23.53%)",
+     "doc_ma20_ma50": "lên/xuống",
+     "phien_duoi_ma10": 0,
+     "day_20_60_250p": [
+      "57.0·26/11·+8.77%",
+      "57.0·26/11·+8.77%",
+      "56.55·15/09·+9.64%"
+     ],
+     "dinh_60_250p": [
+      "76.6·30/09·-19.06%",
+      "136.634·05/01·-54.62%"
+     ],
+     "ho_tro": [
+      "59.68–61.0 ★★★★ (3 lần chạm, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách +2.75%)",
+      "57.9–59.0 ★★★ (3 lần chạm, chân nến tăng mạnh, đáy cũ, cách +6.07%)"
+     ],
+     "khang_cu": [
+      "62.5–64.29 ★★★★★ (7 lần chạm, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -2.19%)",
+      "66.37–68.2 ★★★★★ (4 lần chạm, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh 20 phiên, cách -7.86%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 67.0–67.7 (06/11)"
+     ],
+     "rs_5p_20p": [
+      7.16,
+      6.97
+     ]
+    },
+    {
+     "ma": "MCH",
+     "gt_khop_ty": 19.7,
+     "pb": 8.19,
+     "pe": 20.4,
+     "nn_rong_ty": 4.49,
+     "diem_dong_gop": 0.22,
+     "dong": 114.2,
+     "pct": 0.71,
+     "kl_x_tb20": 0.41,
+     "pct_5p_20p_60p": [
+      -6.47,
+      -13.48,
+      -19.01
+     ],
+     "duong_ma": "MA10=120.95(-5.58%) MA20=126.39(-9.64%) MA50=131.5(-13.16%) MA200=135.33(-15.61%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 10,
+     "day_20_60_250p": [
+      "113.4·18/12·+0.71%",
+      "113.4·18/12·+0.71%",
+      "113.4·18/12·+0.71%"
+     ],
+     "dinh_60_250p": [
+      "144.5·07/10·-20.97%",
+      "180.409·31/12/25·-36.7%"
+     ],
+     "ho_tro": [
+      "113.4 ★ (1 lần chạm, đáy 20 phiên, cách +0.71%)"
+     ],
+     "khang_cu": [
+      "121.6–125.2 ★★★★★ (6 lần chạm, chân nến tăng mạnh, đáy cũ, cách -7.46%)",
+      "125.64–128.5 ★★★★ (5 lần chạm, chân nến tăng mạnh, đáy cũ, đỉnh cũ, cách -10.13%)"
+     ],
+     "gap": [
+      "gap xuống chưa lấp 130.3–130.5 (09/12)"
+     ],
+     "rs_5p_20p": [
+      -3.86,
+      -9.33
+     ]
+    },
+    {
+     "ma": "SSB",
+     "gt_khop_ty": 43.0,
+     "pb": 1.2,
+     "pe": 15.9,
+     "nn_rong_ty": 0.87,
+     "diem_dong_gop": -0.25,
+     "dong": 14.6,
+     "pct": -2.34,
+     "kl_x_tb20": 1.13,
+     "pct_5p_20p_60p": [
+      -1.35,
+      -2.01,
+      -24.94
+     ],
+     "duong_ma": "MA10=14.78(-1.22%) MA20=15.03(-2.86%) MA50=15.3(-4.58%) MA200=15.46(-5.56%)",
+     "doc_ma20_ma50": "xuống/xuống",
+     "phien_duoi_ma10": 1,
+     "day_20_60_250p": [
+      "14.0·09/12·+4.29%",
+      "14.0·09/12·+4.29%",
+      "13.234·09/03·+10.32%"
+     ],
+     "dinh_60_250p": [
+      "19.95·29/09·-26.82%",
+      "24.8·18/09·-41.13%"
+     ],
+     "vung_dang_test": "14.48–14.9 ★★★★ (7 lần chạm, đáy cũ, đỉnh cũ, cách -0.61%)",
+     "ho_tro": [
+      "14.0–14.4 ★★★★★ (13 lần chạm, đáy 20 phiên, đáy cũ, đỉnh cũ, cách +2.82%)",
+      "13.57–13.95 ★★★★★ (15 lần chạm, đáy cũ, đỉnh cũ, cách +6.1%)"
+     ],
+     "khang_cu": [
+      "14.94–15.35 ★★★★★ (9 lần chạm, MA200, MA50, chân nến tăng mạnh, vùng khối lượng lớn, đáy cũ, đỉnh cũ, cách -3.57%)",
+      "15.45–15.65 ★★★★ (3 lần chạm, MA200, MA50, đỉnh cũ, cách -6.11%)"
+     ],
+     "rs_5p_20p": [
+      1.26,
+      2.14
+     ]
+    }
    ]
   }
  },
  "nhat_ky": [
-  "đủ dữ liệu lúc 15:21",
-  "VJC: dựng lại kho — kho thiếu phiên (cuối 2026-12-16)",
-  "NVB: dựng lại kho — kho thiếu phiên (cuối 2026-12-17)",
-  "KLB: dựng lại kho — kho thiếu phiên (cuối 2026-12-16)",
-  "DHC: dựng lại kho — kho trống/ngắn",
-  "BVB: dựng lại kho — kho thiếu phiên (cuối 2026-12-17)",
-  "GEL: dựng lại kho — kho thiếu phiên (cuối 2026-12-09)",
-  "DBC: dựng lại kho — kho thiếu phiên (cuối 2026-12-08)"
+  "đủ dữ liệu lúc 17:57",
+  "BWE: dựng lại kho — kho thiếu phiên (cuối 2026-12-04)",
+  "SJS: dựng lại kho — kho trống/ngắn",
+  "GEE: dựng lại kho — kho thiếu phiên (cuối 2026-12-16)",
+  "TLG: dựng lại kho — kho thiếu phiên (cuối 2026-12-07)",
+  "NAB: dựng lại kho — kho thiếu phiên (cuối 2026-11-25)",
+  "PAN: dựng lại kho — kho thiếu phiên (cuối 2026-12-15)",
+  "SSB: dựng lại kho — kho thiếu phiên (cuối 2026-12-08)"
  ],
  "so_du_bao": {
   "vua_cham_hom_nay": [
@@ -5358,774 +5725,1177 @@
  },
  "ban": [
   {
-   "cach": "cach_1_luot",
+   "cach": "gach_y",
+   "nhan": "Bản gạch ý",
+   "model": "gemini-3.8-flash",
    "loi": [],
-   "phan_tich": {
-    "signature": {
-     "index_noi_gi": "VN-Index giảm 24,67 điểm (-1,5%) xuống 1.618,66, chính thức đóng cửa dưới vùng hỗ trợ 1.622,08 và đang kiểm tra vùng đáy 1.606,57.",
-     "co_phieu_noi_gi": "Độ rộng nghiêng áp đảo về bên bán với 258 mã giảm so với 57 mã tăng, các trụ ngân hàng và bất động sản gãy nền ngắn hạn.",
-     "dong_tien_noi_gi": "Thanh khoản khớp lệnh đạt 9.568 tỷ đồng, tăng nhẹ vượt trung bình 20 phiên nhưng khối ngoại bán ròng mạnh 765,1 tỷ đồng tập trung ở nhóm vốn hóa lớn."
+   "gach_y": {
+    "diem_chinh": [
+     "VN-Index giảm 1,50% xuống 1.618,66 điểm, áp lực bán áp đảo với 258 mã giảm và 12 mã sàn.",
+     "Khối ngoại tiếp tục bán ròng 765 tỷ, riêng VJC bị bán 525 tỷ.",
+     "Khớp lệnh đạt 9.568 tỷ, bằng 1,06 lần TB20 trong bối cảnh đèn NSI ĐỎ.",
+     "Các trụ lớn VHM kéo giảm 3,4 điểm, VCB kéo giảm 2,4 điểm chỉ số."
+    ],
+    "so_phien": [
+     "VN-Index 1.618,66 (−1,50%), trong phiên 1.606,57–1.647,97",
+     "HOSE: 57 tăng, 258 giảm, 40 đứng; 6 trần, 12 sàn",
+     "Khớp lệnh 9.568 tỷ, bằng 1,06 lần TB20; thỏa thuận 5.154 tỷ",
+     "Khối ngoại bán ròng 765 tỷ; lũy kế tháng bán ròng 7.165 tỷ",
+     "Ngoại bán nhiều: VJC 525, HDB 102, TCB 100, VCB 82 · mua nhiều: FPT 114, VNM 100, SSI 48, GEX 35 (tỷ)",
+     "Tự doanh mua ròng 953 tỷ (phiên 18/12, hôm nay chưa công bố)",
+     "Kéo giảm: VHM 3,4, VCB 2,4, VPB 1,8, TCB 1,6 · kéo tăng: VIC 0,8, VJC 0,8, VNM 0,7, KLB 0,2 (điểm)",
+     "Thế giới: S&P 500 7.301 (+1,5%) · DXY 106,18 (−0,1%) · USD/VND 26.045 (−0,3%) · Lợi suất TPCP Mỹ 10 năm 4,98 (+0,2%) · Dầu Brent 87,82 (−2,4%) · Vàng thế giới 3.661 (−0,5%)",
+     "Đèn NSI ĐỎ (chốt phiên 18/12)"
+    ],
+    "chi_so": {
+     "vung_xem": "1.607 (dưới giá)",
+     "giu": "giữ được 1.607 → còn đi ngang, xem từng mã",
+     "thung": "thủng 1.607 → về 1.582",
+     "vuot": "lấy lại 1.622–1.632 với khớp lệnh trên TB20 → bớt yếu",
+     "moc": 1606.57
     },
-    "doi_chieu_du_bao": [
-     {
-      "id": "07346a40ae",
-      "noi_dung": "VHM duy trì đóng cửa trên vùng hỗ trợ 54,36 trong 5 phiên tới.",
-      "ket_qua": "SAI",
-      "nhan_xet": "VHM đóng cửa ở mức 53,4, chính thức thủng mốc hỗ trợ 54,36."
-     },
-     {
-      "id": "9223b73ead",
-      "noi_dung": "CMG duy trì đóng cửa trên vùng hỗ trợ 21,25 trong 5 phiên tới.",
-      "ket_qua": "SAI",
-      "nhan_xet": "CMG giảm sàn về 21,1, thủng biên dưới hỗ trợ 21,25."
-     },
-     {
-      "id": "90b04cfcae",
-      "noi_dung": "HPG duy trì đóng cửa trên mốc đáy 19,35 trong 5 phiên tới.",
-      "ket_qua": "ĐÚNG",
-      "nhan_xet": "HPG đóng cửa đúng tại 19,35, giữ được mốc đáy phiên trước dù áp lực bán lớn."
-     },
-     {
-      "id": "2f1541c2e3",
-      "noi_dung": "SSI duy trì đóng cửa trên vùng hỗ trợ 18,0 trong 5 phiên tới.",
-      "ket_qua": "SAI",
-      "nhan_xet": "SSI đóng cửa 17,9, rơi khỏi mốc 18,0 vào phiên thứ 3."
-     },
-     {
-      "id": "ed92c671a9",
-      "noi_dung": "VN-Index duy trì đóng cửa trên vùng hỗ trợ 1.622,08 điểm trong 5 phiên tới.",
-      "ket_qua": "SAI",
-      "nhan_xet": "VN-Index đóng cửa 1.618,66, thủng vùng 1.622,08 ở phiên thứ 2."
-     },
-     {
-      "id": "48e3bb8025",
-      "noi_dung": "BSR duy trì đóng cửa trên mốc hỗ trợ 21,66 trong 5 phiên tới.",
-      "ket_qua": "SAI",
-      "nhan_xet": "BSR đóng cửa 21,3, gãy mốc 21,66 ngay phiên đầu tiên."
-     }
-    ],
-    "the_gioi": [
-     {
-      "bien": "DXY",
-      "muc": "106,406 (15:11 ngày 21/12)",
-      "nguong": "Đỉnh 20 phiên và 3 tháng tại 106,62",
-      "kenh_truyen_dan": "Tỷ giá và dòng vốn ngoại",
-      "he_qua_neu_vuot": "Nếu vượt 106,62, áp lực tỷ giá USD/VND sẽ gia tăng, buộc khối ngoại tiếp tục xu hướng bán ròng trên thị trường chứng khoán Việt Nam.",
-      "nhan": "FACT"
-     },
-     {
-      "bien": "USD/VND",
-      "muc": "26.045 đồng (11:16 ngày 21/12)",
-      "nguong": "Đỉnh 20 phiên tại 26.287",
-      "kenh_truyen_dan": "Chính sách tiền tệ và thanh khoản hệ thống",
-      "he_qua_neu_vuot": "Tỷ giá neo cao trên 26.000 khiến Ngân hàng Nhà nước phải duy trì trạng thái thận trọng, hạn chế khả năng nới lỏng tiền tệ.",
-      "nhan": "FACT"
-     },
-     {
-      "bien": "Lợi suất TPCP Mỹ 10 năm (US10Y)",
-      "muc": "4,979% (02:59 ngày 19/12)",
-      "nguong": "Ngưỡng tâm lý 5,0% và đỉnh 20 phiên 5,076%",
-      "kenh_truyen_dan": "Chi phí vốn toàn cầu và định giá tài sản tài chính",
-      "he_qua_neu_vuot": "Vượt bền vững trên 5,0% sẽ gây áp lực rút vốn khỏi các thị trường mới nổi và cận biên.",
-      "nhan": "FACT"
-     },
-     {
-      "bien": "Dầu Brent",
-      "muc": "87,54 USD/thùng (15:11 ngày 21/12)",
-      "nguong": "Đáy 20 phiên tại 83,17 và đỉnh 95,66",
-      "kenh_truyen_dan": "Lạm phát và chi phí đầu vào vận tải, hóa chất",
-      "he_qua_neu_vuot": "Brent giảm 2,75% trong ngày giúp hạ nhiệt kỳ vọng lạm phát ngắn hạn, nhưng làm suy yếu tâm lý nhóm cổ phiếu dầu khí.",
-      "nhan": "FACT"
-     }
-    ],
-    "suc_khoe_vn": "VN-Index giảm 24,67 điểm (-1,5%), đóng cửa tại 1.618,66 điểm. Độ rộng sàn HOSE nghiêng hoàn toàn về sắc đỏ với 258 mã giảm, 12 mã sàn, trong khi chỉ có 57 mã tăng và 6 mã trần. Breadth hoàn toàn đồng thuận với đà giảm của chỉ số, cho thấy áp lực bán diễn ra trên diện rộng chứ không chỉ là đè trụ.",
-    "thanh_khoan": "Tổng giá trị giao dịch sàn HOSE đạt 14.722,4 tỷ đồng, trong đó giao dịch thỏa thuận chiếm tới 5.154,3 tỷ đồng (35%). Thanh khoản khớp lệnh thực tế là 9.568 tỷ đồng, cao hơn phiên trước (9.424,4 tỷ đồng) và vượt mức trung bình 20 phiên (9.018 tỷ đồng) khoảng 6%. Thị trường ở trạng thái có tiền ra hàng rõ rệt khi thanh khoản khớp lệnh tăng trong phiên giảm mạnh.",
-    "dong_tien": "Khối ngoại bán ròng 765,1 tỷ đồng trên HOSE, lũy kế tháng 12 rút ròng 7.164,9 tỷ đồng qua 15 phiên. Lực bán tập trung mạnh nhất tại VJC (-524,84 tỷ đồng), HDB (-102,32 tỷ đồng), TCB (-100,35 tỷ đồng). Khối tự doanh phiên liền trước (18/12) mua ròng 953,1 tỷ đồng (chủ yếu thỏa thuận STB và MCH), chưa có số liệu phiên hôm nay. Tâm lý dòng tiền thể hiện trạng thái Risk-off.",
-    "index_distortion": "Nhóm Vin lấy đi 3,83 điểm của chỉ số (VHM giảm sâu đóng góp âm 3,38 điểm, VPL âm 0,85 điểm, VRE âm 0,4 điểm dù VIC nâng đỡ 0,8 điểm). Tuy nhiên, phần còn lại của thị trường giảm tới 20,84 điểm. Đà giảm do đó đến từ áp lực bán tháo diện rộng trên toàn bộ các nhóm ngân hàng (VCB, VPB, TCB, BID, CTG) chứ không phải do sự méo mó cục bộ của nhóm Vin.",
-    "ky_thuat_chi_so": {
-     "moc_chinh": "1.606,57",
-     "loai_moc": "CAN",
-     "nguon_goc": "Đáy thấp nhất của nhịp điều chỉnh 20 phiên và 60 phiên vừa được thiết lập trong phiên hôm nay 21/12.",
-     "vi_sao_thi_truong_nhan_ra": "Đây là vùng ranh giới bảo vệ mốc tâm lý 1.600 điểm; khi chỉ số nhúng về 1.606,57 đã xuất hiện lực rút chân nhẹ 0,75%.",
-     "neu_giu": "Nếu giữ vững mốc 1.606,57 điểm, chỉ số có cơ hội hình thành nhịp hồi phục kỹ thuật kiểm định lại vùng 1.622–1.632 điểm.",
-     "neu_thung": "Nếu thủng 1.606,57 điểm, VN-Index sẽ rơi tự do về vùng đáy 250 phiên quanh 1.582,26 điểm, kích hoạt áp lực bán giải chấp ở nhóm cổ phiếu vốn hóa vừa.",
-     "xac_nhan": "Cần một phiên hồi phục đóng cửa trên 1.632,2 điểm đi kèm thanh khoản khớp lệnh trên trung bình 20 phiên.",
-     "vo_hieu": "Đóng cửa dưới 1.606,57 điểm với thanh khoản khớp lệnh vượt 10.000 tỷ đồng.",
-     "ho_tro_ke_tiep": "1.582,26 (đáy 250 phiên)"
-    },
-    "regime": {
-     "ten": "Distribution",
-     "co_tien": "có tiền",
-     "ung_ho": [
-      "Thanh khoản khớp lệnh vượt trung bình 20 phiên trong một phiên giảm điểm mạnh",
-      "Khối ngoại đẩy mạnh bán ròng hơn 765 tỷ đồng",
-      "Số lượng mã giảm và giảm sàn áp đảo hoàn toàn",
-      "VN-Index đánh mất vùng hỗ trợ 1.622 điểm và nằm dưới toàn bộ các đường MA ngắn hạn"
+    "nganh": {
+     "manh": [
+      "Y tế +0,51% (6 tăng, 7 giảm)",
+      "Thực phẩm và đồ uống −0,04% (13 tăng, 22 giảm)",
+      "Du lịch và Giải trí −0,41% (2 tăng, 6 giảm)",
+      "Công nghệ Thông tin −0,52% (3 tăng, 8 giảm)"
      ],
-     "phan_bac": [
-      "Một vài cổ phiếu riêng lẻ ngược dòng có câu chuyện riêng (KLB trần, DCL trần, VNM, HSG xanh)",
-      "Đáy phiên 1.606,57 điểm tạm thời chưa bị xuyên thủng ngay trong phiên"
-     ],
-     "so_voi_den_nsi": "Đèn NSI duy trì màu ĐỎ liên tục 5 phiên gần nhất tính đến 18/12, hoàn toàn trùng khớp với trạng thái rủi ro cao và chế độ phân phối bán tháo hiện tại."
-    },
-    "nganh": [
-     {
-      "nhom": "Ngân hàng",
-      "nhan_dinh": "Tâm điểm đè nặng lên chỉ số hôm nay với thanh khoản khớp lệnh đạt gần 3.000 tỷ đồng, toàn ngành giảm 2,47% và khối ngoại bán ròng 485,2 tỷ đồng.",
-      "ma": [
-       {
-        "ma": "VCB",
-        "cau_truc": "Nằm dưới toàn bộ MA10, MA20, MA50, MA200; đã có 8 phiên dưới MA10, giảm 21,9% trong 60 phiên.",
-        "moc_theo_doi": 45.05,
-        "sl": 45.05,
-        "muc_tieu": 47.0,
-        "thung_thi": "Nếu thủng 45,05, VCB tiếp tục rơi tự do tìm đáy thời đại mới do phía dưới không còn vùng hỗ trợ gần.",
-        "xac_nhan": "Cần vượt lại 47,0 để dừng đà rơi.",
-        "diem_dung_cach_pct": 0.55,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,54; P/E 9,4",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "TCB",
-        "cau_truc": "Đang test vùng 18,87–19,43; giảm 3,71% hôm nay với thanh khoản gấp 1,4 lần trung bình 20 phiên.",
-        "moc_theo_doi": 18.51,
-        "sl": 18.51,
-        "muc_tieu": 20.18,
-        "thung_thi": "Thủng 18,51 sẽ phá vỡ toàn bộ cấu trúc tích lũy năm 2026.",
-        "xac_nhan": "Vượt lại mốc 20,18.",
-        "diem_dung_cach_pct": 4.83,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,15; P/E 7,5",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "STB",
-        "cau_truc": "Nằm trong vùng test 67,4–69,3; đóng cửa 67,5 mấp mé ngay trên đáy 20 phiên.",
-        "moc_theo_doi": 67.4,
-        "sl": 64.8,
-        "muc_tieu": 69.83,
-        "thung_thi": "Thủng 67,4 sẽ lùi về vùng hỗ trợ cứng 64,8–66,4.",
-        "xac_nhan": "Vượt lại mốc 69,83.",
-        "diem_dung_cach_pct": 4.0,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 2,03; P/E 85,5",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "SHB",
-        "cau_truc": "Khỏe hơn thị trường, tăng 0,98% lên 10,3, vượt lại MA10 và MA20, đang test vùng 10,27–10,5.",
-        "moc_theo_doi": 10.0,
-        "sl": 10.0,
-        "muc_tieu": 10.71,
-        "thung_thi": "Thủng 10,0 cấu trúc phục hồi bị bẻ gãy.",
-        "xac_nhan": "Vượt dứt khoát 10,5 với khối lượng duy trì cao.",
-        "diem_dung_cach_pct": 2.91,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 0,69; P/E 4,0",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Chứng khoán",
-      "nhan_dinh": "Độ nhạy cao với thị trường, phần lớn cổ phiếu tiếp tục suy yếu và neo sát vùng đáy cũ, ngoại trừ BSI và CTS giữ được sắc xanh.",
-      "ma": [
-       {
-        "ma": "SSI",
-        "cau_truc": "Đóng cửa 17,9, nằm dưới MA10 (18,3) phiên thứ 3 liên tiếp, cách đáy 20 phiên 17,75 chỉ 0,85%.",
-        "moc_theo_doi": 17.75,
-        "sl": 17.34,
-        "muc_tieu": 18.5,
-        "thung_thi": "Thủng 17,75 sẽ rơi về vùng đáy cũ 17,34.",
-        "xac_nhan": "Cần lấy lại mốc 18,5.",
-        "diem_dung_cach_pct": 3.13,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,39; P/E 12,2",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "VCI",
-        "cau_truc": "Yếu nhất rổ lớn, giảm 3,51% về 16,5, đúng bằng đáy 20 phiên, nằm dưới MA10 suốt 14 phiên.",
-        "moc_theo_doi": 16.5,
-        "sl": 16.5,
-        "muc_tieu": 17.0,
-        "thung_thi": "Thủng 16,5 sẽ tiếp tục dò đáy mới do chưa có vùng hỗ trợ bên dưới.",
-        "xac_nhan": "Lấy lại 17,0.",
-        "diem_dung_cach_pct": 0.0,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,16; P/E 14,1",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "BSI",
-        "cau_truc": "Khỏe vượt trội, tăng 1,54% lên 26,4, nằm trên MA10 và MA20, đang test vùng 26,0–26,5.",
-        "moc_theo_doi": 25.5,
-        "sl": 25.5,
-        "muc_tieu": 27.0,
-        "thung_thi": "Thủng 25,5 quay lại xu hướng giảm ngắn hạn.",
-        "xac_nhan": "Vượt dứt khoát kháng cự 27,0.",
-        "diem_dung_cach_pct": 3.41,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,2; P/E 14,9",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Bất động sản",
-      "nhan_dinh": "Chịu áp lực bán mạnh ở các mã thương mại như DIG, HDC, TCH, DXG; VHM giảm 3,61% tạo sức ép lớn lên chỉ số chung.",
-      "ma": [
-       {
-        "ma": "VHM",
-        "cau_truc": "Gãy mốc 54,36 rơi về 53,4, nằm dưới MA10 và MA20, giảm 22,72% trong 60 phiên.",
-        "moc_theo_doi": 51.8,
-        "sl": 50.22,
-        "muc_tieu": 54.36,
-        "thung_thi": "Thủng 51,8 sẽ kiểm tra lại đáy cũ quanh 50,22–50,7.",
-        "xac_nhan": "Vượt lại mốc 54,36.",
-        "diem_dung_cach_pct": 5.96,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,59; P/E 4,6",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "DIG",
-        "cau_truc": "Giảm 5,51% về 8,41, đúng bằng đáy 20 phiên, đã có 25 phiên nằm dưới MA10.",
-        "moc_theo_doi": 8.41,
-        "sl": 8.41,
-        "muc_tieu": 8.71,
-        "thung_thi": "Thủng 8,41 sẽ bước vào nhịp rơi mới không có hỗ trợ gần.",
-        "xac_nhan": "Đóng cửa trên 8,71.",
-        "diem_dung_cach_pct": 0.0,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 0,74; P/E 11,9",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "VIC",
-        "cau_truc": "Đi ngược thị trường, giữ giá 243,5 (+0,21%), nằm trên MA20 và MA50.",
-        "moc_theo_doi": 235.6,
-        "sl": 235.6,
-        "muc_tieu": 251.0,
-        "thung_thi": "Thủng 235,6 sẽ mất đường MA50 và hỗ trợ khối lượng dày.",
-        "xac_nhan": "Vượt đỉnh ngắn hạn 251,0.",
-        "diem_dung_cach_pct": 3.24,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 9,77; P/E 43,9",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Thép",
-      "nhan_dinh": "HPG chịu sức ép lớn chạm đáy cũ, trong khi nhóm tôn mạ như HSG có nhịp bật tăng ngược dòng ấn tượng.",
-      "ma": [
-       {
-        "ma": "HPG",
-        "cau_truc": "Đóng cửa 19,35 (-2,27%), đúng tại mốc đáy 20 phiên và 60 phiên, nằm dưới MA10.",
-        "moc_theo_doi": 19.35,
-        "sl": 19.35,
-        "muc_tieu": 20.05,
-        "thung_thi": "Thủng 19,35 sẽ mở ra nhịp dò đáy mới do đã thủng toàn bộ hỗ trợ 1 năm qua.",
-        "xac_nhan": "Cần một phiên hồi phục đóng cửa trên 19,85.",
-        "diem_dung_cach_pct": 0.0,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,12; P/E 6,1",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "HSG",
-        "cau_truc": "Ngược dòng tăng 2,02% lên 10,1 với khối lượng gấp 1,47 lần trung bình 20 phiên, vượt lại MA10 và MA20.",
-        "moc_theo_doi": 9.7,
-        "sl": 9.7,
-        "muc_tieu": 10.35,
-        "thung_thi": "Thủng 9,7 sẽ quay lại đáy 9,01.",
-        "xac_nhan": "Vượt dứt khoát kháng cự 10,35.",
-        "diem_dung_cach_pct": 3.96,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 0,67; P/E 12,8",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Khu công nghiệp",
-      "nhan_dinh": "Áp lực điều chỉnh lan rộng, IDC và BCM giảm mạnh kéo tụt chỉ số ngành.",
-      "ma": [
-       {
-        "ma": "IDC",
-        "cau_truc": "Giảm 4,51% về 33,9, lùi vào vùng test 33,2–34,1, nằm dưới MA10 và MA20.",
-        "moc_theo_doi": 33.2,
-        "sl": 32.2,
-        "muc_tieu": 34.2,
-        "thung_thi": "Thủng 33,2 sẽ về vùng hỗ trợ 32,2–33,04.",
-        "xac_nhan": "Lấy lại mốc 35,4.",
-        "diem_dung_cach_pct": 5.01,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 2,04; P/E 8,1",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "BCM",
-        "cau_truc": "Rơi mạnh 5,4% về 29,8, chạm đúng đáy 250 phiên.",
-        "moc_theo_doi": 29.8,
-        "sl": 29.8,
-        "muc_tieu": 33.65,
-        "thung_thi": "Thủng 29,8 tiếp tục xu hướng gãy đáy dài hạn.",
-        "xac_nhan": "Vượt lại 33,65.",
-        "diem_dung_cach_pct": 0.0,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,46; P/E 15,6",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Đầu tư công",
-      "nhan_dinh": "Bị ảnh hưởng bởi thông tin tiến độ giải ngân khối bộ ngành mới đạt 76%, các mã xây lắp như CII, VCG bị bán mạnh.",
-      "ma": [
-       {
-        "ma": "VCG",
-        "cau_truc": "Giảm 4,44% về 12,9, chạm đúng đáy 250 phiên với khối lượng cao hơn trung bình 20 phiên.",
-        "moc_theo_doi": 12.9,
-        "sl": 12.9,
-        "muc_tieu": 13.5,
-        "thung_thi": "Thủng 12,9 sẽ mở ra đà giảm tự do.",
-        "xac_nhan": "Vượt lại 13,5.",
-        "diem_dung_cach_pct": 0.0,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 0,81; P/E 8,4",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "CII",
-        "cau_truc": "Giảm 5,6% về 10,95, nằm sát đáy phiên 10,85, khối lượng gấp 1,63 lần trung bình 20 phiên.",
-        "moc_theo_doi": 10.85,
-        "sl": 10.85,
-        "muc_tieu": 11.35,
-        "thung_thi": "Thủng 10,85 sẽ xác nhận thủng đáy 1 năm.",
-        "xac_nhan": "Vượt lại mốc 11,35.",
-        "diem_dung_cach_pct": 0.91,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 0,8; P/E 73,8",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Dầu khí",
-      "nhan_dinh": "Ngành giảm 3,38% khi giá dầu thế giới sụt giảm, thông tin kế hoạch đầu tư PVN 29,2 tỷ USD chưa hỗ trợ được giá ngắn hạn.",
-      "ma": [
-       {
-        "ma": "BSR",
-        "cau_truc": "Giảm 3,18% xuống 21,3, thủng mốc 21,66 vừa dự báo phiên trước.",
-        "moc_theo_doi": 21.0,
-        "sl": 20.45,
-        "muc_tieu": 22.15,
-        "thung_thi": "Thủng 21,0 sẽ lùi về đáy 20 phiên quanh 20,45.",
-        "xac_nhan": "Vượt lại 21,66.",
-        "diem_dung_cach_pct": 3.99,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,32; P/E 3,9",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "PVD",
-        "cau_truc": "Đang test vùng 15,45–15,85, đóng cửa 15,75 (-3,08%), nằm dưới MA10.",
-        "moc_theo_doi": 15.45,
-        "sl": 14.65,
-        "muc_tieu": 16.1,
-        "thung_thi": "Thủng 15,45 sẽ về vùng hỗ trợ 14,65.",
-        "xac_nhan": "Lấy lại 16,15.",
-        "diem_dung_cach_pct": 6.98,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 0,88; P/E 16,7",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Bán lẻ - tiêu dùng",
-      "nhan_dinh": "Phân hóa sâu sắc giữa nhóm bán lẻ công nghệ (MWG, FRT, DGW giảm) và nhóm thực phẩm phòng thủ (VNM tăng mạnh).",
-      "ma": [
-       {
-        "ma": "VNM",
-        "cau_truc": "Tăng 3,27% lên 53,7 với khối lượng khớp lệnh tăng, khối ngoại mua ròng hơn 100 tỷ đồng, đang test vùng 52,33–53,86.",
-        "moc_theo_doi": 52.33,
-        "sl": 50.78,
-        "muc_tieu": 55.66,
-        "thung_thi": "Thủng 52,33 sẽ quay lại xu hướng tích lũy yếu.",
-        "xac_nhan": "Vượt dứt khoát vùng 54,0.",
-        "diem_dung_cach_pct": 5.44,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 3,72; P/E 9,5",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "MWG",
-        "cau_truc": "Giảm 2,89% về 67,3, nằm sát biên dưới vùng test 67,0–67,69.",
-        "moc_theo_doi": 67.0,
-        "sl": 65.23,
-        "muc_tieu": 68.88,
-        "thung_thi": "Thủng 67,0 sẽ rơi về hỗ trợ 65,23.",
-        "xac_nhan": "Vượt lại mốc 70,0.",
-        "diem_dung_cach_pct": 3.08,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 2,24; P/E 9,1",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Vận tải - cảng",
-      "nhan_dinh": "Sắc đỏ chiếm ưu thế, VSC giảm sàn sau khi mở gap rơi, riêng HAH giữ được cấu trúc khỏe trên MA10 và MA20.",
-      "ma": [
-       {
-        "ma": "HAH",
-        "cau_truc": "Đóng cửa 47,0 (-1,16%), nằm trên MA10 và MA20, đang test vùng 46,74–48,13.",
-        "moc_theo_doi": 46.21,
-        "sl": 44.9,
-        "muc_tieu": 49.76,
-        "thung_thi": "Thủng 44,9 cấu trúc xu hướng bị vi phạm.",
-        "xac_nhan": "Vượt vùng đỉnh 49,76.",
-        "diem_dung_cach_pct": 4.47,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,67; P/E 7,0",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "VSC",
-        "cau_truc": "Rơi mạnh 6,56% về 11,4, khối lượng cao gấp 2,56 lần trung bình 20 phiên, sát đáy 250 phiên 11,35.",
-        "moc_theo_doi": 11.35,
-        "sl": 11.35,
-        "muc_tieu": 12.05,
-        "thung_thi": "Thủng 11,35 sẽ tiếp tục dò đáy thời đại mới.",
-        "xac_nhan": "Lấy lại mốc 12,15.",
-        "diem_dung_cach_pct": 0.44,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 0,82; P/E 17,9",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Phân bón - hóa chất",
-      "nhan_dinh": "DCM, DPM tiếp tục suy yếu trong kênh giảm; BFC và CSV có sức mạnh tương đối tốt hơn nhưng cũng bị chốt lời cuối phiên.",
-      "ma": [
-       {
-        "ma": "DCM",
-        "cau_truc": "Đóng cửa 27,75 (-1,6%), nằm dưới MA10 suốt 13 phiên, cách đáy 20 phiên 27,15 khoảng 2,2%.",
-        "moc_theo_doi": 27.15,
-        "sl": 27.15,
-        "muc_tieu": 29.7,
-        "thung_thi": "Thủng 27,15 sẽ phá đáy 250 phiên.",
-        "xac_nhan": "Vượt lại mốc 28,5.",
-        "diem_dung_cach_pct": 2.16,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,26; P/E 5,5",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "CSV",
-        "cau_truc": "Điều chỉnh 3,23% về 22,5 với khối lượng lớn, đang test vùng hỗ trợ 22,0–22,6.",
-        "moc_theo_doi": 22.0,
-        "sl": 21.25,
-        "muc_tieu": 23.42,
-        "thung_thi": "Thủng 22,0 sẽ lùi về vùng 21,25.",
-        "xac_nhan": "Vượt lại 23,5.",
-        "diem_dung_cach_pct": 5.56,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,41; P/E 8,7",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Thủy sản - dệt may",
-      "nhan_dinh": "Hưởng lợi tâm lý từ thông tin hoàn tất đàm phán hiệp định ART, giữ giá tốt hơn thị trường chung.",
-      "ma": [
-       {
-        "ma": "ANV",
-        "cau_truc": "Giữ sắc xanh 17,3 (+0,29%), nằm trên toàn bộ MA10, MA20, MA50, đang test vùng 17,07–17,31.",
-        "moc_theo_doi": 17.07,
-        "sl": 16.55,
-        "muc_tieu": 18.2,
-        "thung_thi": "Thủng 16,55 cấu trúc tăng ngắn hạn bị gãy.",
-        "xac_nhan": "Vượt đỉnh cũ 18,2.",
-        "diem_dung_cach_pct": 4.34,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,13; P/E 5,8",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "TNG",
-        "cau_truc": "Đóng cửa tham chiếu 16,4, nằm trên MA10 và MA20, kiểm định vùng 16,0–16,4.",
-        "moc_theo_doi": 16.0,
-        "sl": 15.65,
-        "muc_tieu": 17.0,
-        "thung_thi": "Thủng 15,65 sẽ quay về đáy cũ 15,2.",
-        "xac_nhan": "Đóng cửa trên 17,0.",
-        "diem_dung_cach_pct": 4.57,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,04; P/E 4,5",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Điện - năng lượng",
-      "nhan_dinh": "Thông tin gỡ vướng khung giá phát điện tạo tâm lý trung lập; cổ phiếu giữ nền nhưng chịu sức ép chung cuối phiên.",
-      "ma": [
-       {
-        "ma": "POW",
-        "cau_truc": "Giảm 3,09% về 12,55, chạm đáy 20 phiên, đang test vùng 12,3–12,65.",
-        "moc_theo_doi": 12.3,
-        "sl": 11.9,
-        "muc_tieu": 13.0,
-        "thung_thi": "Thủng 12,3 sẽ về vùng đáy cũ 11,9.",
-        "xac_nhan": "Lấy lại 13,0.",
-        "diem_dung_cach_pct": 5.18,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 0,92; P/E 5,7",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "PC1",
-        "cau_truc": "Khá vững, chỉ giảm nhẹ 0,57% về 17,4, nằm trên MA20 và MA50.",
-        "moc_theo_doi": 16.95,
-        "sl": 16.7,
-        "muc_tieu": 18.3,
-        "thung_thi": "Thủng 16,7 sẽ mất xu hướng tăng ngắn hạn.",
-        "xac_nhan": "Vượt kháng cự 18,3.",
-        "diem_dung_cach_pct": 4.02,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,19; P/E 7,4",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Cao su",
-      "nhan_dinh": "DPR ngược dòng tăng 1,78% với khối lượng cao, các mã còn lại biến động hẹp quanh nền tích lũy.",
-      "ma": [
-       {
-        "ma": "DPR",
-        "cau_truc": "Tăng 1,78% lên 17,2, khối lượng gấp 2,04 lần trung bình 20 phiên, nằm trên MA10 và MA20.",
-        "moc_theo_doi": 16.56,
-        "sl": 16.56,
-        "muc_tieu": 17.83,
-        "thung_thi": "Thủng 16,56 sẽ mất xung lực tăng.",
-        "xac_nhan": "Vượt dứt khoát 17,83.",
-        "diem_dung_cach_pct": 3.72,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,01; P/E 7,0",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     },
-     {
-      "nhom": "Công nghệ",
-      "nhan_dinh": "FPT đứng vững tham chiếu nhờ khối ngoại mua ròng 113,6 tỷ đồng, nhưng CMG bị bán mạnh giảm sàn sau nhịp tăng nóng.",
-      "ma": [
-       {
-        "ma": "FPT",
-        "cau_truc": "Giữ giá 47,05 (tham chiếu), đang kiểm định vùng hỗ trợ khối lượng lớn 46,95–47,65.",
-        "moc_theo_doi": 46.95,
-        "sl": 44.1,
-        "muc_tieu": 49.3,
-        "thung_thi": "Thủng 46,95 sẽ lùi về vùng 44,1–45,1.",
-        "xac_nhan": "Vượt lại mốc 49,3.",
-        "diem_dung_cach_pct": 6.27,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 2,07; P/E 8,6",
-        "nhan": "OBSERVATION"
-       },
-       {
-        "ma": "CMG",
-        "cau_truc": "Giảm 6,64% về 21,1, thủng mốc hỗ trợ 21,25, áp lực chốt lời gia tăng sau khi tăng 30% trong 20 phiên.",
-        "moc_theo_doi": 20.05,
-        "sl": 20.05,
-        "muc_tieu": 22.12,
-        "thung_thi": "Thủng 20,05 sẽ quay về lấp gap 18,15.",
-        "xac_nhan": "Lấy lại mốc 22,12.",
-        "diem_dung_cach_pct": 4.98,
-        "rong_hon_chuan_7": false,
-        "dinh_gia": "P/B 1,56; P/E 13,4",
-        "nhan": "OBSERVATION"
-       }
-      ]
-     }
-    ],
-    "xoay_vong": "Dòng tiền rút chạy quyết liệt khỏi nhóm tài chính ngân hàng và bất động sản thương mại do áp lực nợ xấu và tỷ giá. Nhóm dẫn dắt trước đó như CMG bắt đầu chịu áp lực chốt lời mạnh. Dòng tiền phòng thủ tạm thời co cụm tại một vài mã vốn hóa lớn có định giá rẻ và khối ngoại mua ròng như VNM, FPT hoặc một vài mã có câu chuyện xuất khẩu như ANV.",
-    "luan_diem_chinh": [
-     "VN-Index giảm 24,67 điểm (-1,5%) xuống 1.618,66, chính thức đóng cửa dưới vùng hỗ trợ 1.622,08 điểm.",
-     "Thanh khoản khớp lệnh tăng lên 9.568 tỷ đồng (vượt trung bình 20 phiên 6%), cho thấy áp lực bán thực tế gia tăng chứ không đơn thuần là cạn cầu.",
-     "Khối ngoại tiếp tục bán ròng mạnh 765,1 tỷ đồng, lũy kế tháng rút ròng hơn 7.164 tỷ đồng trong bối cảnh tỷ giá USD/VND neo cao ở mức 26.045 đồng.",
-     "Độ rộng thị trường cực kỳ tiêu cực với 258 mã giảm so với 57 mã tăng, nhóm ngân hàng và bất động sản lấy đi phần lớn điểm số.",
-     "Mốc quan sát sống còn hiện tại là đáy phiên 1.606,57 điểm; nếu thủng mốc này, rủi ro chỉ số lùi về vùng đáy năm 1.582 điểm là rất lớn."
-    ],
-    "phien_toi": {
-     "cung_co": [
-      "Thanh khoản khớp lệnh hạ nhiệt dưới 8.000 tỷ đồng khi test lại 1.606 điểm",
-      "Khối ngoại giảm tốc độ bán ròng hoặc quay lại mua ròng nhẹ nhóm trụ",
-      "Nhóm ngân hàng (VCB, TCB, CTG) ngừng rơi và hồi phục nhẹ"
-     ],
-     "lam_yeu": [
-      "Áp lực bán tiếp tục dồn dập ngay đầu phiên sáng khiến mốc 1.606 điểm bị xuyên thủng",
-      "DXY tiếp tục phá đỉnh 106,62 khiến tỷ giá trong nước căng thẳng thêm",
-      "Thêm nhiều mã bất động sản và đầu tư công giảm sàn mất thanh khoản"
-     ],
-     "xac_nhan": [
-      "VN-Index đóng cửa trên 1.632,2 điểm đi kèm thanh khoản khớp lệnh trên 10.000 tỷ đồng"
-     ],
-     "vo_hieu": [
-      "VN-Index đóng cửa dưới 1.606,57 điểm"
+     "yeu": [
+      "Ô tô và phụ tùng −3,58% (2 tăng, 6 giảm)",
+      "Dầu khí −3,38% (0 tăng, 6 giảm)",
+      "Hóa chất −2,56% (6 tăng, 18 giảm)",
+      "Xây dựng và Vật liệu −2,55% (10 tăng, 66 giảm)"
      ]
     },
+    "y_nganh": {
+     "Bán lẻ - tiêu dùng": "Yếu hơn chỉ số với PNJ sàn, MSN giảm 3,82%, ngược lại VNM tăng 3,27%.",
+     "Bất động sản": "Yếu khi VHM giảm 3,61% thủng các MA, chỉ VIC tăng nhẹ 0,21%.",
+     "Chứng khoán": "Yếu đồng thuận, SHS giảm 2,54% ở đáy 20 phiên, SSI giảm 1,10%.",
+     "Công nghệ": "Yếu hơn chỉ số, CMG giảm 6,64%, CTR giảm 2,20%, FPT đứng giá.",
+     "Dầu khí": "Rất yếu giảm 3,38% toàn ngành không mã tăng, BSR giảm 3,18%.",
+     "Khu công nghiệp": "Yếu đồng thuận dưới các MA, IDC giảm 4,51%, GVR giảm 2,84%.",
+     "Ngân hàng": "Phân hóa mạnh, NVB giảm sàn 9,94%, ngược lại KLB trần 6,99%.",
+     "Phân bón - hóa chất": "Yếu hơn chỉ số khi giảm 2,56%, CSV giảm 3,23%, DPM giảm 2,58%.",
+     "Thép": "Phân hóa trái chiều, HPG giảm 2,27% ở đáy 20 phiên, HSG tăng 2,02%.",
+     "Thủy sản - dệt may": "Mạnh hơn chỉ số, ANV ngược dòng tăng 0,29% trên MA10 và MA20.",
+     "Vận tải - cảng": "Yếu diện rộng, VSC giảm 6,56% ở đáy 20 phiên, VTP giảm 3,53%.",
+     "Điện - năng lượng": "Yếu đồng loạt, POW giảm 3,09% ở đáy 20 phiên, GEX giảm 2,96%.",
+     "Đầu tư công": "Rất yếu, CII giảm 5,60%, VCG giảm 4,44% về đáy 20 phiên."
+    },
+    "ma": [
+     {
+      "ma": "PVT",
+      "nguon": [
+       "Đang cầm",
+       "Đại diện ngành"
+      ],
+      "nhom": "Dầu khí",
+      "gia": 19.3,
+      "pct": -1.03,
+      "kl": 1.92,
+      "dau": "PVT 19,3 (−1,03%) · KL 1,92× TB20",
+      "trang_thai": "trên MA10, MA20; dưới MA50, MA200",
+      "vung_xem": "18,9–19,25 (dưới giá)",
+      "hanh_dong": "giữ được 18,9 → giữ tiếp; thủng → bán theo kế hoạch hệ thống, vùng kế 18,25–18,55",
+      "vuot_len": "cần qua 19,5–19,55",
+      "moc": 18.9,
+      "dang_test": false,
+      "sao": 4,
+      "gt": 104.3
+     },
+     {
+      "ma": "HPG",
+      "nguon": [
+       "Watchlist",
+       "Đại diện ngành"
+      ],
+      "nhom": "Thép",
+      "gia": 19.35,
+      "pct": -2.27,
+      "kl": 1.27,
+      "dau": "HPG 19,35 (−2,27%) · KL 1,27× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 4 phiên dưới MA10",
+      "vung_xem": "19,35–19,85",
+      "hanh_dong": "giữ được 19,35 → chờ xác nhận; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 20,05–20,65",
+      "moc": 19.35,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 369.5
+     },
+     {
+      "ma": "SHB",
+      "nguon": [
+       "Watchlist",
+       "Đại diện ngành"
+      ],
+      "nhom": "Ngân hàng",
+      "gia": 10.3,
+      "pct": 0.98,
+      "kl": 1.35,
+      "dau": "SHB 10,3 (+0,98%) · KL 1,35× TB20",
+      "trang_thai": "trên MA10, MA20; dưới MA50, MA200",
+      "vung_xem": "10,27–10,5",
+      "hanh_dong": "giữ được 10,27 → chờ xác nhận; thủng → đứng ngoài, vùng kế 10–10,05",
+      "vuot_len": "cần qua 10,71",
+      "moc": 10.27,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 329.6
+     },
+     {
+      "ma": "VHM",
+      "nguon": [
+       "Watchlist",
+       "Đại diện ngành"
+      ],
+      "nhom": "Bất động sản",
+      "gia": 53.4,
+      "pct": -3.61,
+      "kl": 0.77,
+      "dau": "VHM 53,4 (−3,61%) · KL 0,77× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200",
+      "vung_xem": "51,8 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 51,8 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 50,22–51,18",
+      "vuot_len": "cần qua 54,36–55,1",
+      "moc": 51.8,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 304.3
+     },
+     {
+      "ma": "MSN",
+      "nguon": [
+       "Watchlist",
+       "Đại diện ngành"
+      ],
+      "nhom": "Bán lẻ - tiêu dùng",
+      "gia": 63.0,
+      "pct": -3.82,
+      "kl": 1.37,
+      "dau": "MSN 63 (−3,82%) · KL 1,37× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 7 phiên dưới MA10",
+      "vung_xem": "63",
+      "hanh_dong": "giữ được 63 → chờ xác nhận; thủng → đứng ngoài, vùng kế 61,7",
+      "vuot_len": "cần qua 65,3–66,92",
+      "moc": 63.0,
+      "dang_test": true,
+      "sao": 1,
+      "gt": 237.6
+     },
+     {
+      "ma": "MSB",
+      "nguon": [
+       "Watchlist"
+      ],
+      "nhom": "Ngân hàng",
+      "gia": 15.95,
+      "pct": 0.31,
+      "kl": 0.82,
+      "dau": "MSB 15,95 (+0,31%) · KL 0,82× TB20",
+      "trang_thai": "trên cả MA10, 20, 50, 200",
+      "vung_xem": "15,15–15,55 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 15,15 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 14,9",
+      "vuot_len": "cần qua 16,05",
+      "moc": 15.15,
+      "dang_test": false,
+      "sao": 5,
+      "gt": 104.7
+     },
+     {
+      "ma": "LPB",
+      "nguon": [
+       "Watchlist"
+      ],
+      "nhom": "Ngân hàng",
+      "gia": 33.0,
+      "pct": -3.51,
+      "kl": 1.28,
+      "dau": "LPB 33 (−3,51%) · KL 1,28× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200",
+      "vung_xem": "32,5 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 32,5 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 32",
+      "vuot_len": "cần qua 33,5–33,9",
+      "moc": 32.5,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 71.2
+     },
+     {
+      "ma": "POW",
+      "nguon": [
+       "Watchlist",
+       "Đại diện ngành"
+      ],
+      "nhom": "Điện - năng lượng",
+      "gia": 12.55,
+      "pct": -3.09,
+      "kl": 0.91,
+      "dau": "POW 12,55 (−3,09%) · KL 0,91× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200",
+      "vung_xem": "12,3–12,65",
+      "hanh_dong": "giữ được 12,3 → chờ xác nhận; thủng → đứng ngoài, vùng kế 11,9–12,25",
+      "vuot_len": "cần qua 12,7–13",
+      "moc": 12.3,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 61.2
+     },
+     {
+      "ma": "GMD",
+      "nguon": [
+       "Watchlist",
+       "Đại diện ngành"
+      ],
+      "nhom": "Vận tải - cảng",
+      "gia": 47.5,
+      "pct": -2.66,
+      "kl": 0.52,
+      "dau": "GMD 47,5 (−2,66%) · KL 0,52× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10",
+      "vung_xem": "47,43–48,66",
+      "hanh_dong": "giữ được 47,43 → chờ xác nhận; thủng → đứng ngoài, vùng kế 46–47,3",
+      "vuot_len": "cần qua 48,94–49,74",
+      "moc": 47.43,
+      "dang_test": true,
+      "sao": 4,
+      "gt": 43.7
+     },
+     {
+      "ma": "DGW",
+      "nguon": [
+       "Watchlist"
+      ],
+      "nhom": "Bán lẻ - tiêu dùng",
+      "gia": 36.35,
+      "pct": -3.07,
+      "kl": 1.13,
+      "dau": "DGW 36,35 (−3,07%) · KL 1,13× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10",
+      "vung_xem": "36,15–36,76",
+      "hanh_dong": "giữ được 36,15 → chờ xác nhận; thủng → đứng ngoài, vùng kế 35,5",
+      "vuot_len": "cần qua 37,62–38,73",
+      "moc": 36.15,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 29.5
+     },
+     {
+      "ma": "NAB",
+      "nguon": [
+       "Watchlist"
+      ],
+      "nhom": "Watchlist",
+      "gia": 11.85,
+      "pct": -3.66,
+      "kl": 0.85,
+      "dau": "NAB 11,85 (−3,66%) · KL 0,85× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200",
+      "vung_xem": "11,67–12",
+      "hanh_dong": "giữ được 11,67 → chờ xác nhận; thủng → đứng ngoài, vùng kế 11,25–11,54",
+      "vuot_len": "cần qua 12,12–12,45",
+      "moc": 11.67,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 16.3
+     },
+     {
+      "ma": "SJS",
+      "nguon": [
+       "Watchlist"
+      ],
+      "nhom": "Watchlist",
+      "gia": 31.8,
+      "pct": -1.24,
+      "kl": 1.25,
+      "dau": "SJS 31,8 (−1,24%) · KL 1,25× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200",
+      "vung_xem": "30,97–31,8",
+      "hanh_dong": "giữ được 30,97 → chờ xác nhận; thủng → đứng ngoài, vùng kế 29,57–30,4",
+      "vuot_len": "cần qua 31,93–32,31",
+      "moc": 30.97,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 2.1
+     },
+     {
+      "ma": "BWE",
+      "nguon": [
+       "Watchlist"
+      ],
+      "nhom": "Watchlist",
+      "gia": 41.0,
+      "pct": -0.73,
+      "kl": 0.39,
+      "dau": "BWE 41 (−0,73%) · KL 0,39× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 8 phiên dưới MA10",
+      "vung_xem": "40,9–42,12",
+      "hanh_dong": "giữ được 40,9 → chờ xác nhận; thủng → đứng ngoài, vùng kế 39,65–40,6",
+      "vuot_len": "cần qua 42,2–43,45",
+      "moc": 40.9,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 1.9
+     },
+     {
+      "ma": "VCB",
+      "nguon": [
+       "Nổi bật",
+       "Đại diện ngành"
+      ],
+      "nhom": "Ngân hàng",
+      "gia": 45.3,
+      "pct": -3.0,
+      "kl": 2.01,
+      "dau": "VCB 45,3 (−3,00%) · KL 2,01× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 8 phiên dưới MA10",
+      "vung_xem": "45,05 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 45,05 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 47",
+      "moc": 45.05,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 359.1
+     },
+     {
+      "ma": "SHS",
+      "nguon": [
+       "Nổi bật",
+       "Đại diện ngành"
+      ],
+      "nhom": "Chứng khoán",
+      "gia": 11.5,
+      "pct": -2.54,
+      "kl": 2.31,
+      "dau": "SHS 11,5 (−2,54%) · KL 2,31× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10",
+      "vung_xem": "11,5–11,7",
+      "hanh_dong": "giữ được 11,5 → chờ xác nhận; thủng → đứng ngoài, vùng kế 10,8",
+      "vuot_len": "cần qua 12,2–12,48",
+      "moc": 11.5,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 187.2
+     },
+     {
+      "ma": "VJC",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Du lịch và Giải trí (nổi bật hôm nay)",
+      "gia": 137.5,
+      "pct": 3.62,
+      "kl": 1.32,
+      "dau": "VJC 137,5 (+3,62%) · KL 1,32× TB20",
+      "trang_thai": "trên cả MA10, 20, 50, 200",
+      "vung_xem": "134,4–138",
+      "hanh_dong": "giữ được 134,4 → chờ xác nhận; thủng → đứng ngoài, vùng kế 130,3–133,84",
+      "vuot_len": "cần qua 139–142,5",
+      "moc": 134.4,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 165.9
+     },
+     {
+      "ma": "VPI",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Bất động sản (nổi bật hôm nay)",
+      "gia": 61.3,
+      "pct": 2.17,
+      "kl": 1.3,
+      "dau": "VPI 61,3 (+2,17%) · KL 1,30× TB20",
+      "trang_thai": "trên MA20, MA50, MA200; dưới MA10",
+      "vung_xem": "59,9 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 59,9 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 56,91–57,64",
+      "vuot_len": "cần qua 62,6",
+      "moc": 59.9,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 155.2
+     },
+     {
+      "ma": "VSC",
+      "nguon": [
+       "Nổi bật",
+       "Đại diện ngành"
+      ],
+      "nhom": "Vận tải - cảng",
+      "gia": 11.4,
+      "pct": -6.56,
+      "kl": 2.56,
+      "dau": "VSC 11,4 (−6,56%) · KL 2,56× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200",
+      "vung_xem": "11,35 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 11,35 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 11,6",
+      "moc": 11.35,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 139.5
+     },
+     {
+      "ma": "PNJ",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Bán lẻ - tiêu dùng",
+      "gia": 13.3,
+      "pct": -6.99,
+      "kl": 0.99,
+      "dau": "PNJ 13,3 (−6,99%) · KL 0,99× TB20",
+      "trang_thai": "đóng cửa sàn, trên MA10, MA20; dưới MA50, MA200",
+      "vung_xem": "13,3",
+      "hanh_dong": "giữ được 13,3 → chờ xác nhận; thủng → đứng ngoài, vùng kế 12,95–13",
+      "vuot_len": "cần qua 14–14,08",
+      "moc": 13.3,
+      "dang_test": true,
+      "sao": 2,
+      "gt": 124.4
+     },
+     {
+      "ma": "NVB",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Ngân hàng (nổi bật hôm nay)",
+      "gia": 16.3,
+      "pct": -9.94,
+      "kl": 3.01,
+      "dau": "NVB 16,3 (−9,94%) · KL 3,01× TB20",
+      "trang_thai": "đóng cửa sàn, trên MA20, MA50, MA200; dưới MA10",
+      "vung_xem": "16,2–16,4",
+      "hanh_dong": "giữ được 16,2 → chờ xác nhận; thủng → đứng ngoài, vùng kế 15,7–15,73",
+      "vuot_len": "cần qua 17",
+      "moc": 16.2,
+      "dang_test": true,
+      "sao": 4,
+      "gt": 112.0
+     },
+     {
+      "ma": "BVB",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Ngân hàng (nổi bật hôm nay)",
+      "gia": 10.6,
+      "pct": -5.78,
+      "kl": 2.92,
+      "dau": "BVB 10,6 (−5,78%) · KL 2,92× TB20",
+      "trang_thai": "trên MA20, MA50; dưới MA10, MA200",
+      "vung_xem": "10,35–10,65",
+      "hanh_dong": "giữ được 10,35 → chờ xác nhận; thủng → đứng ngoài, vùng kế 10,15",
+      "vuot_len": "cần qua 10,71–11",
+      "moc": 10.35,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 39.4
+     },
+     {
+      "ma": "KLB",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Ngân hàng (nổi bật hôm nay)",
+      "gia": 24.5,
+      "pct": 6.99,
+      "kl": 0.85,
+      "dau": "KLB 24,5 (+6,99%) · KL 0,85× TB20",
+      "trang_thai": "đóng cửa trần, ở đỉnh 20 phiên, trên cả MA10, 20, 50, 200",
+      "vung_xem": "24,5",
+      "hanh_dong": "giữ được 24,5 → chờ xác nhận; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "chưa có vùng cản rõ phía trên",
+      "moc": 24.5,
+      "dang_test": true,
+      "sao": 1,
+      "gt": 38.9
+     },
+     {
+      "ma": "DBC",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Thực phẩm và đồ uống (nổi bật hôm nay)",
+      "gia": 14.7,
+      "pct": -3.29,
+      "kl": 1.58,
+      "dau": "DBC 14,7 (−3,29%) · KL 1,58× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 14 phiên dưới MA10",
+      "vung_xem": "14,7–15,1",
+      "hanh_dong": "giữ được 14,7 → chờ xác nhận; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 15,15–15,6",
+      "moc": 14.7,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 37.2
+     },
+     {
+      "ma": "CSV",
+      "nguon": [
+       "Nổi bật",
+       "Đại diện ngành"
+      ],
+      "nhom": "Phân bón - hóa chất",
+      "gia": 22.5,
+      "pct": -3.23,
+      "kl": 2.47,
+      "dau": "CSV 22,5 (−3,23%) · KL 2,47× TB20",
+      "trang_thai": "trên MA10, MA20, MA50; dưới MA200",
+      "vung_xem": "22–22,6",
+      "hanh_dong": "giữ được 22 → chờ xác nhận; thủng → đứng ngoài, vùng kế 21,25–21,8",
+      "vuot_len": "cần qua 22,83–23,42",
+      "moc": 22.0,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 27.5
+     },
+     {
+      "ma": "DHC",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Tài nguyên Cơ bản (nổi bật hôm nay)",
+      "gia": 32.2,
+      "pct": -4.59,
+      "kl": 3.42,
+      "dau": "DHC 32,2 (−4,59%) · KL 3,42× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10",
+      "vung_xem": "31,96–32,65",
+      "hanh_dong": "giữ được 31,96 → chờ xác nhận; thủng → đứng ngoài, vùng kế 31,01–31,83",
+      "vuot_len": "cần qua 33,23–33,96",
+      "moc": 31.96,
+      "dang_test": true,
+      "sao": 4,
+      "gt": 27.2
+     },
+     {
+      "ma": "GEL",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Xây dựng và Vật liệu (nổi bật hôm nay)",
+      "gia": 22.6,
+      "pct": -4.24,
+      "kl": 1.12,
+      "dau": "GEL 22,6 (−4,24%) · KL 1,12× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200",
+      "vung_xem": "21,95–22,45 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 21,95 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 22,75",
+      "moc": 21.95,
+      "dang_test": false,
+      "sao": 4,
+      "gt": 25.5
+     },
+     {
+      "ma": "DCL",
+      "nguon": [
+       "Nổi bật"
+      ],
+      "nhom": "Y tế (nổi bật hôm nay)",
+      "gia": 11.2,
+      "pct": 6.67,
+      "kl": 2.2,
+      "dau": "DCL 11,2 (+6,67%) · KL 2,20× TB20",
+      "trang_thai": "đóng cửa trần, dưới cả MA10, 20, 50, 200, 41 phiên dưới MA10",
+      "vung_xem": "10,95 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 10,95 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 10,78",
+      "vuot_len": "chưa có vùng cản rõ phía trên",
+      "moc": 10.95,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 23.3
+     },
+     {
+      "ma": "VIC",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Bất động sản",
+      "gia": 243.5,
+      "pct": 0.21,
+      "kl": 0.85,
+      "dau": "VIC 243,5 (+0,21%) · KL 0,85× TB20",
+      "trang_thai": "trên MA20, MA50, MA200; dưới MA10",
+      "vung_xem": "242,8–247,9",
+      "hanh_dong": "giữ được 242,8 → chờ xác nhận; thủng → đứng ngoài, vùng kế 235,6–242",
+      "vuot_len": "cần qua 251–253,8",
+      "moc": 242.8,
+      "dang_test": true,
+      "sao": 3,
+      "gt": 337.1
+     },
+     {
+      "ma": "TCB",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Ngân hàng",
+      "gia": 19.45,
+      "pct": -3.71,
+      "kl": 1.41,
+      "dau": "TCB 19,45 (−3,71%) · KL 1,41× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 7 phiên dưới MA10",
+      "vung_xem": "18,87–19,43",
+      "hanh_dong": "giữ được 18,87 → chờ xác nhận; thủng → đứng ngoài, vùng kế 18,51–18,53",
+      "vuot_len": "cần qua 20,18–20,7",
+      "moc": 18.87,
+      "dang_test": true,
+      "sao": 4,
+      "gt": 335.1
+     },
+     {
+      "ma": "VIX",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Chứng khoán",
+      "gia": 11.5,
+      "pct": -2.13,
+      "kl": 1.1,
+      "dau": "VIX 11,5 (−2,13%) · KL 1,10× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10",
+      "vung_xem": "11,45 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 11,45 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 11,25",
+      "vuot_len": "cần qua 11,8–12,15",
+      "moc": 11.45,
+      "dang_test": false,
+      "sao": 2,
+      "gt": 328.8
+     },
+     {
+      "ma": "FPT",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Công nghệ",
+      "gia": 47.05,
+      "pct": 0.0,
+      "kl": 0.52,
+      "dau": "FPT 47,05 (0,00%) · KL 0,52× TB20",
+      "trang_thai": "trên MA20; dưới MA10, MA50, MA200",
+      "vung_xem": "46,95–47,65",
+      "hanh_dong": "giữ được 46,95 → chờ xác nhận; thủng → đứng ngoài, vùng kế 44,1–45,11",
+      "vuot_len": "cần qua 48,44–49,3",
+      "moc": 46.95,
+      "dang_test": true,
+      "sao": 3,
+      "gt": 300.3
+     },
+     {
+      "ma": "SSI",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Chứng khoán",
+      "gia": 17.9,
+      "pct": -1.1,
+      "kl": 1.03,
+      "dau": "SSI 17,9 (−1,10%) · KL 1,03× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10",
+      "vung_xem": "17,75 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 17,75 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 17,34",
+      "vuot_len": "cần qua 18,5–18,99",
+      "moc": 17.75,
+      "dang_test": false,
+      "sao": 2,
+      "gt": 265.4
+     },
+     {
+      "ma": "CII",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Đầu tư công",
+      "gia": 10.95,
+      "pct": -5.6,
+      "kl": 1.63,
+      "dau": "CII 10,95 (−5,60%) · KL 1,63× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 6 phiên dưới MA10",
+      "vung_xem": "10,85 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 10,85 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 11,35–11,5",
+      "moc": 10.85,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 171.8
+     },
+     {
+      "ma": "GEX",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Điện - năng lượng",
+      "gia": 18.0,
+      "pct": -2.96,
+      "kl": 0.93,
+      "dau": "GEX 18 (−2,96%) · KL 0,93× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10",
+      "vung_xem": "17,7–17,8 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 17,7 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 18,57–18,6",
+      "moc": 17.7,
+      "dang_test": false,
+      "sao": 3,
+      "gt": 164.4
+     },
+     {
+      "ma": "VNM",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Bán lẻ - tiêu dùng",
+      "gia": 53.7,
+      "pct": 3.27,
+      "kl": 1.35,
+      "dau": "VNM 53,7 (+3,27%) · KL 1,35× TB20",
+      "trang_thai": "ở đỉnh 20 phiên, trên MA10, MA20, MA50; dưới MA200",
+      "vung_xem": "52,33–53,86",
+      "hanh_dong": "giữ được 52,33 → chờ xác nhận; thủng → đứng ngoài, vùng kế 50,78–52,27",
+      "vuot_len": "cần qua 54,04–55,66",
+      "moc": 52.33,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 160.5
+     },
+     {
+      "ma": "MWG",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Bán lẻ - tiêu dùng",
+      "gia": 67.3,
+      "pct": -2.89,
+      "kl": 0.77,
+      "dau": "MWG 67,3 (−2,89%) · KL 0,77× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10",
+      "vung_xem": "67–67,69",
+      "hanh_dong": "giữ được 67 → chờ xác nhận; thủng → đứng ngoài, vùng kế 65,23",
+      "vuot_len": "cần qua 68,88–70,56",
+      "moc": 67.0,
+      "dang_test": true,
+      "sao": 4,
+      "gt": 133.8
+     },
+     {
+      "ma": "KDH",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Bất động sản",
+      "gia": 12.45,
+      "pct": -4.23,
+      "kl": 1.4,
+      "dau": "KDH 12,45 (−4,23%) · KL 1,40× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 21 phiên dưới MA10",
+      "vung_xem": "12,15 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 12,15 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 12,75–13",
+      "moc": 12.15,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 119.3
+     },
+     {
+      "ma": "BSR",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Dầu khí",
+      "gia": 21.3,
+      "pct": -3.18,
+      "kl": 0.65,
+      "dau": "BSR 21,3 (−3,18%) · KL 0,65× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200",
+      "vung_xem": "21 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 21 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 21,66",
+      "moc": 21.0,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 109.6
+     },
+     {
+      "ma": "PVS",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Dầu khí",
+      "gia": 26.2,
+      "pct": -3.32,
+      "kl": 0.72,
+      "dau": "PVS 26,2 (−3,32%) · KL 0,72× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200",
+      "vung_xem": "25,2–25,5 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 25,2 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 24,6",
+      "vuot_len": "cần qua 26,58–26,87",
+      "moc": 25.2,
+      "dang_test": false,
+      "sao": 2,
+      "gt": 56.1
+     },
+     {
+      "ma": "HSG",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Thép",
+      "gia": 10.1,
+      "pct": 2.02,
+      "kl": 1.47,
+      "dau": "HSG 10,1 (+2,02%) · KL 1,47× TB20",
+      "trang_thai": "trên MA10, MA20; dưới MA50, MA200",
+      "vung_xem": "10–10,3",
+      "hanh_dong": "giữ được 10 → chờ xác nhận; thủng → đứng ngoài, vùng kế 9,7–9,98",
+      "vuot_len": "cần qua 10,35–10,62",
+      "moc": 10.0,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 51.9
+     },
+     {
+      "ma": "HDG",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Điện - năng lượng",
+      "gia": 15.8,
+      "pct": -0.94,
+      "kl": 1.55,
+      "dau": "HDG 15,8 (−0,94%) · KL 1,55× TB20",
+      "trang_thai": "trên MA50; dưới MA10, MA20, MA200",
+      "vung_xem": "15,45–15,85",
+      "hanh_dong": "giữ được 15,45 → chờ xác nhận; thủng → đứng ngoài, vùng kế 14,9–15,2",
+      "vuot_len": "cần qua 16,05",
+      "moc": 15.45,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 48.4
+     },
+     {
+      "ma": "IDC",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Khu công nghiệp",
+      "gia": 33.9,
+      "pct": -4.51,
+      "kl": 1.12,
+      "dau": "IDC 33,9 (−4,51%) · KL 1,12× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 4 phiên dưới MA10",
+      "vung_xem": "33,2–34,1",
+      "hanh_dong": "giữ được 33,2 → chờ xác nhận; thủng → đứng ngoài, vùng kế 32,2–33,04",
+      "vuot_len": "cần qua 34,2–35,2",
+      "moc": 33.2,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 44.5
+     },
+     {
+      "ma": "DPM",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Phân bón - hóa chất",
+      "gia": 17.0,
+      "pct": -2.58,
+      "kl": 1.17,
+      "dau": "DPM 17 (−2,58%) · KL 1,17× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200",
+      "vung_xem": "16,95 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 16,95 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 16,65",
+      "vuot_len": "cần qua 17,35",
+      "moc": 16.95,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 37.5
+     },
+     {
+      "ma": "DCM",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Phân bón - hóa chất",
+      "gia": 27.75,
+      "pct": -1.6,
+      "kl": 1.05,
+      "dau": "DCM 27,75 (−1,60%) · KL 1,05× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 13 phiên dưới MA10",
+      "vung_xem": "27,15 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 27,15 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 28",
+      "moc": 27.15,
+      "dang_test": false,
+      "sao": 1,
+      "gt": 32.9
+     },
+     {
+      "ma": "VCG",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Đầu tư công",
+      "gia": 12.9,
+      "pct": -4.44,
+      "kl": 1.32,
+      "dau": "VCG 12,9 (−4,44%) · KL 1,32× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200",
+      "vung_xem": "12,9–13,15",
+      "hanh_dong": "giữ được 12,9 → chờ xác nhận; thủng → đứng ngoài, chưa có vùng đỡ gần",
+      "vuot_len": "cần qua 13,5–13,62",
+      "moc": 12.9,
+      "dang_test": true,
+      "sao": 4,
+      "gt": 31.9
+     },
+     {
+      "ma": "KBC",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Khu công nghiệp",
+      "gia": 25.7,
+      "pct": -1.15,
+      "kl": 1.08,
+      "dau": "KBC 25,7 (−1,15%) · KL 1,08× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10",
+      "vung_xem": "25,65–26,4",
+      "hanh_dong": "giữ được 25,65 → chờ xác nhận; thủng → đứng ngoài, vùng kế 25–25,15",
+      "vuot_len": "cần qua 26,55–27",
+      "moc": 25.65,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 29.2
+     },
+     {
+      "ma": "GVR",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Khu công nghiệp",
+      "gia": 27.35,
+      "pct": -2.84,
+      "kl": 0.9,
+      "dau": "GVR 27,35 (−2,84%) · KL 0,90× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 6 phiên dưới MA10",
+      "vung_xem": "27,35–28,15",
+      "hanh_dong": "giữ được 27,35 → chờ xác nhận; thủng → đứng ngoài, vùng kế 26,4–26,48",
+      "vuot_len": "cần qua 28,21",
+      "moc": 27.35,
+      "dang_test": true,
+      "sao": 4,
+      "gt": 29.1
+     },
+     {
+      "ma": "CMG",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Công nghệ",
+      "gia": 21.1,
+      "pct": -6.64,
+      "kl": 1.07,
+      "dau": "CMG 21,1 (−6,64%) · KL 1,07× TB20",
+      "trang_thai": "trên MA20, MA50; dưới MA10, MA200",
+      "vung_xem": "20,5 (dưới giá)",
+      "hanh_dong": "chờ giá về vùng, giữ được 20,5 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 20,05",
+      "vuot_len": "cần qua 21,25–21,5",
+      "moc": 20.5,
+      "dang_test": false,
+      "sao": 2,
+      "gt": 28.1
+     },
+     {
+      "ma": "CTD",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Đầu tư công",
+      "gia": 65.0,
+      "pct": -2.4,
+      "kl": 0.77,
+      "dau": "CTD 65 (−2,40%) · KL 0,77× TB20",
+      "trang_thai": "ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10",
+      "vung_xem": "64,3–66",
+      "hanh_dong": "giữ được 64,3 → chờ xác nhận; thủng → đứng ngoài, vùng kế 62,42–64,2",
+      "vuot_len": "cần qua 66,38",
+      "moc": 64.3,
+      "dang_test": true,
+      "sao": 5,
+      "gt": 25.1
+     },
+     {
+      "ma": "ANV",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Thủy sản - dệt may",
+      "gia": 17.3,
+      "pct": 0.29,
+      "kl": 1.27,
+      "dau": "ANV 17,3 (+0,29%) · KL 1,27× TB20",
+      "trang_thai": "trên MA10, MA20, MA50; dưới MA200",
+      "vung_xem": "17,07–17,31",
+      "hanh_dong": "giữ được 17,07 → chờ xác nhận; thủng → đứng ngoài, vùng kế 16,55–16,84",
+      "vuot_len": "cần qua 17,58",
+      "moc": 17.07,
+      "dang_test": true,
+      "sao": 3,
+      "gt": 21.5
+     },
+     {
+      "ma": "VTP",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Vận tải - cảng",
+      "gia": 41.0,
+      "pct": -3.53,
+      "kl": 0.79,
+      "dau": "VTP 41 (−3,53%) · KL 0,79× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200",
+      "vung_xem": "41",
+      "hanh_dong": "giữ được 41 → chờ xác nhận; thủng → đứng ngoài, vùng kế 39,3–40,2",
+      "vuot_len": "cần qua 42,9–43,4",
+      "moc": 41.0,
+      "dang_test": true,
+      "sao": 1,
+      "gt": 16.9
+     },
+     {
+      "ma": "CTR",
+      "nguon": [
+       "Đại diện ngành"
+      ],
+      "nhom": "Công nghệ",
+      "gia": 57.8,
+      "pct": -2.2,
+      "kl": 0.91,
+      "dau": "CTR 57,8 (−2,20%) · KL 0,91× TB20",
+      "trang_thai": "dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10",
+      "vung_xem": "56,7–58,4",
+      "hanh_dong": "giữ được 56,7 → chờ xác nhận; thủng → đứng ngoài, vùng kế 55,8",
+      "vuot_len": "cần qua 60,9–62",
+      "moc": 56.7,
+      "dang_test": true,
+      "sao": 4,
+      "gt": 16.6
+     }
+    ],
+    "watchlist_con_lai": [
+     "TLG",
+     "CTG",
+     "TPB",
+     "HHV",
+     "MBB",
+     "GAS",
+     "BID",
+     "ORS",
+     "PAN",
+     "GEE",
+     "NKG",
+     "PLX",
+     "MCH",
+     "SSB"
+    ],
+    "cham_moc": [
+     "VHM giữ 54,36 → đóng 53,4 · SAI",
+     "CMG giữ 21,25 → đóng 21,1 · SAI",
+     "HPG giữ 19,35 → đóng 19,35 · ĐÚNG",
+     "SSI giữ 18 → đóng 17,9 · SAI",
+     "VNINDEX giữ 1.622 → đóng 1.619 · SAI",
+     "BSR giữ 21,66 → đóng 21,3 · SAI",
+     "Tích lũy: đúng 67/130 mốc (51,5%)"
+    ],
     "du_bao_moi": [
      {
       "doi_tuong": "VNINDEX",
-      "loai": "giu",
       "moc": 1606.57,
+      "noi_dung": "VN-Index giữ 1.606,57 trong 5 phiên",
+      "loai": "giu",
       "han_phien": 5,
-      "loai_moc": "CAN",
-      "noi_dung": "VN-Index sẽ duy trì đóng cửa trên mốc hỗ trợ đáy 1.606,57 điểm trong 5 phiên tới."
+      "loai_moc": "QS"
      },
      {
       "doi_tuong": "HPG",
-      "loai": "giu",
       "moc": 19.35,
-      "han_phien": 5,
-      "loai_moc": "CAN",
-      "noi_dung": "HPG sẽ duy trì đóng cửa trên mốc đáy 19,35 trong 5 phiên tới."
-     },
-     {
-      "doi_tuong": "VNM",
+      "noi_dung": "HPG giữ 19,35 trong 5 phiên",
       "loai": "giu",
-      "moc": 52.33,
       "han_phien": 5,
-      "loai_moc": "CAN",
-      "noi_dung": "VNM sẽ duy trì đóng cửa trên mốc hỗ trợ 52,33 trong 5 phiên tới."
+      "loai_moc": "QS"
      },
      {
-      "doi_tuong": "FPT",
+      "doi_tuong": "TCB",
+      "moc": 18.87,
+      "noi_dung": "TCB giữ 18,87 trong 5 phiên",
       "loai": "giu",
-      "moc": 46.95,
       "han_phien": 5,
-      "loai_moc": "CAN",
-      "noi_dung": "FPT sẽ duy trì đóng cửa trên vùng hỗ trợ 46,95 trong 5 phiên tới."
-     }
-    ]
-   },
-   "script": {
-    "tieu_de_youtube": "VN-Index Mất Vùng 1.622 Điểm: Bán Tháo Lan Rộng Hay Cơ Hội Cơ Cấu Danh Mục?",
-    "thoi_luong_phut": 20,
-    "phan": [
-     {
-      "ten": "Hook",
-      "phut": 0.5,
-      "loi_thoai": "Chào anh chị. Phiên đầu tuần hôm nay thị trường trả lời dứt khoát một câu hỏi mà chúng ta đã treo suốt tuần trước: liệu lực đỡ ở vùng 1.622 điểm có đủ sức giữ chân chỉ số hay không? Câu trả lời hôm nay là không. VN-Index rơi gần 25 điểm, chính thức đóng cửa tại 1.618 điểm, đánh mất luôn vùng hỗ trợ quan trọng. Nhưng điều đáng nói nhất không phải là điểm số. Điều đáng nói là thanh khoản khớp lệnh hôm nay vượt lên trên trung bình 20 phiên, đạt gần 9.600 tỷ đồng, đi kèm với 258 mã giảm đỏ lửa. Tức là tiền ra thật, bán lan rộng thật, chứ không còn là chuyện rung lắc hay ép trụ đơn thuần nữa. Vậy mốc 1.606 điểm bên dưới có giữ nổi không, và tài khoản của anh chị cần hành động thế nào? Em và anh chị cùng rà soát chi tiết ngay sau đây.",
-      "chen_hinh": "Bảng điện tử HOSE rực lửa đỏ, biểu đồ VN-Index giảm dốc thủng 1.622 điểm."
+      "loai_moc": "QS"
      },
      {
-      "ten": "Đối chiếu dự báo",
-      "phut": 0.5,
-      "loi_thoai": "Trước khi đi vào số liệu chi tiết, em nhìn lại những mốc em đã nói và nhận định cũ với anh chị. Đây là nguyên tắc làm việc của kênh: đúng hay sai đều nói thẳng trên sóng, không bao giờ dời cột gôn. Phiên hôm nay có 6 mốc đã đến hạn hoặc bị kích hoạt đóng sớm. Đầu tiên là VN-Index: em từng dự báo chỉ số sẽ giữ được vùng hỗ trợ 1.622 điểm trong 5 phiên. Hôm nay đóng cửa 1.618, tức là dự báo này chính thức SAI. Tiếp theo là VHM: mốc giữ 54,36 đã bị thủng khi đóng cửa ở 53,4 — nhận định này SAI. CMG dự báo giữ 21,25, hôm nay giảm sàn về 21,1 — SAI. SSI dự báo giữ 18,0, hôm nay đóng 17,9 — SAI. BSR dự báo giữ 21,66, hôm nay rơi về 21,3 — cũng SAI. Điểm đúng duy nhất hôm nay là HPG: cổ phiếu chạm đúng 19,35 rồi đóng cửa ngay tại mốc này, bảo toàn được dự báo giữ mốc đáy. Thị trường vận động xấu hơn kỳ vọng thì mình phải chấp nhận thực tế để quản trị rủi ro ngay, không cố chấp.",
-      "chen_hinh": "Bảng tổng hợp đối chiếu sổ dự báo ngày 21/12 với các dòng ĐÚNG/SAI nổi bật."
+      "doi_tuong": "SHB",
+      "moc": 10.27,
+      "noi_dung": "SHB giữ 10,27 trong 5 phiên",
+      "loai": "giu",
+      "han_phien": 5,
+      "loai_moc": "QS"
      },
      {
-      "ten": "Thế giới",
-      "phut": 2.0,
-      "loi_thoai": "Bây giờ nhìn ra bức tranh liên thị trường xem các biến số bên ngoài đang vận động thế nào. Đầu tiên là chỉ số DXY. Lúc hơn 15 giờ chiều nay, DXY đang quanh 106,4 điểm, áp sát đỉnh 20 phiên và 3 tháng tại 106,62 điểm. Kênh truyền dẫn sang Việt Nam rất rõ: DXY neo cao thì tỷ giá USD/VND chịu sức ép lớn. Số liệu tỷ giá lúc hơn 11 giờ trưa ghi nhận mức 26.045 đồng. Tỷ giá neo cao là một áp lực cần theo dõi vì nó buộc cơ quan quản lý phải ưu tiên ổn định tiền tệ, thanh khoản hệ thống khó nới lỏng và dòng vốn ngoại cũng thận trọng hơn. Về lợi suất trái phiếu chính phủ Mỹ 10 năm, phiên đêm qua chốt ở 4,979%, ngấp nghé mốc tâm lý 5,0%. Chừng nào lợi suất còn ở vùng cao thì các tài sản rủi ro tại thị trường mới nổi vẫn chịu sức ép cạnh tranh dòng vốn. Về hàng hóa, dầu Brent chiều nay giảm gần 2,8% về quanh 87,5 USD một thùng, dầu WTI về 80,5 USD. Dầu hạ nhiệt giúp giảm bớt chi phí đầu vào của nền kinh tế, nhưng tác động tâm lý trực tiếp trong ngắn hạn đến nhóm dầu khí trong nước. Các chỉ số chứng khoán châu Á hôm nay như Nikkei hay KOSPI đều xanh tốt, hợp đồng tương lai S&P 500 cũng tăng hơn 2,5%, nhưng thị trường trong nước lại chịu chi phối bởi thanh khoản và sức ép nội tại nên không có sự đồng pha.",
-      "chen_hinh": "Biểu đồ DXY tiệm cận đỉnh 106,62, biểu đồ tỷ giá USD/VND và đồ thị giá dầu Brent."
-     },
-     {
-      "ten": "Thị trường Việt Nam",
-      "phut": 3.0,
-      "loi_thoai": "Quay trở lại với sàn HOSE hôm nay. VN-Index giảm 24,67 điểm, tương ứng giảm 1,5%, đóng cửa tại 1.618 điểm. Nhìn vào độ rộng thị trường, toàn sàn có 258 mã giảm, 12 mã giảm sàn, trong khi chỉ có 57 mã tăng và 6 mã trần. Tỷ lệ mã giảm gấp gần 5 lần mã tăng. Điều này khẳng định ngay: độ rộng hoàn toàn đồng thuận với đà giảm của chỉ số. Không có chuyện thị trường xanh vỏ đỏ lòng, mà là đỏ toàn diện. Bây giờ bóc tách thanh khoản — đây là phần rất quan trọng. Tổng giá trị giao dịch sàn HOSE hôm nay đạt 14.722 tỷ đồng. Nghe con số tổng thì rất lớn, nhưng anh chị phải trừ đi phần giao dịch thỏa thuận. Hôm nay thỏa thuận chiếm tới 5.154 tỷ đồng, tức là chiếm 35% tổng giá trị toàn sàn. Con số thỏa thuận này làm phóng đại thanh khoản chung rất nhiều. Trừ đi thỏa thuận, thanh khoản khớp lệnh thực tế hôm nay là 9.568 tỷ đồng. So với phiên trước (9.424 tỷ) thì tăng nhẹ, và so với trung bình 20 phiên (9.018 tỷ) thì cao hơn khoảng 6%. Vậy hôm nay là phiên có tiền hay thiếu tiền? Câu trả lời là hôm nay có tiền ra hàng. Trong một phiên chỉ số rơi gần 25 điểm, thanh khoản khớp lệnh lại vượt trung bình 20 phiên, chứng tỏ lực cung chủ động bán tháo đã xuất hiện rõ nét ở nhiều nhóm ngành. Về phía dòng tiền tổ chức, khối ngoại hôm nay bán ròng rất quyết liệt với giá trị 765,1 tỷ đồng trên HOSE. Lũy kế từ đầu tháng 12 đến nay qua 15 phiên, khối ngoại đã rút ròng tới 7.164 tỷ đồng. Hôm nay họ bán mạnh nhất ở VJC (-524 tỷ), HDB (-102 tỷ), TCB (-100 tỷ), VCB (-81 tỷ). Ở chiều ngược lại, họ gom nhẹ FPT (+113 tỷ), VNM (+100 tỷ), SSI (+48 tỷ). Về tự doanh, hôm nay chưa có số liệu của phiên 21/12 mà mới có tới phiên thứ Sáu tuần trước (18/12) với mức mua ròng 953 tỷ, chủ yếu do thỏa thuận STB và MCH, nên số liệu này chưa phản ánh diễn biến bán tháo ngày hôm nay. Tóm lại, dòng tiền hôm nay thể hiện rõ tính chất phòng thủ, rút vốn và Risk-off trên diện rộng.",
-      "chen_hinh": "Biểu đồ nhiệt độ rộng thị trường HOSE, biểu đồ thanh khoản khớp lệnh so với TB20, bảng mua bán ròng khối ngoại."
-     },
-     {
-      "ten": "Index thật sự giảm/tăng bao nhiêu",
-      "phut": 1.5,
-      "loi_thoai": "Trong những phiên chỉ số biến động mạnh, việc đo lường mức độ méo mó do các cổ phiếu vốn hóa lớn gây ra là điều bắt buộc. Hôm nay nhóm Vin biến động trái chiều: VIC tăng nhẹ 0,21% đóng góp dương 0,8 điểm cho chỉ số, nhưng VHM giảm sâu 3,61% lấy đi 3,38 điểm, VPL lấy đi 0,85 điểm, VRE lấy đi 0,4 điểm. Tính chung cả họ nhà Vin hôm nay kéo chỉ số giảm 3,83 điểm. Vậy lấy tổng mức giảm 24,67 điểm trừ đi 3,83 điểm của nhóm Vin, thì phần còn lại của thị trường giảm tới 20,84 điểm. Con số 20,84 điểm này cho thấy điều gì? Nó khẳng định đà rơi hôm nay xuất phát từ nội tại của toàn thị trường chứ không phải do nhóm Vin đè chỉ số. Cả 5 cổ phiếu ngân hàng lớn gồm Vietcombank, VPBank, Techcombank, BIDV và VietinBank đã hợp sức lấy đi của chỉ số tới hơn 8,3 điểm. Nhìn sang các nhóm ngành khác như bất động sản dân cư, xây dựng vật liệu, dầu khí hay bán lẻ, tất cả đều giảm từ 1% đến hơn 3%. Như vậy, áp lực bán tháo hôm nay là thật, mức giảm 24 điểm phản ánh chính xác sự suy yếu đồng loạt của hầu hết các rổ cổ phiếu trên sàn.",
-      "chen_hinh": "Biểu đồ đóng góp điểm số vào VN-Index: nhóm Vin so với phần còn lại, top 5 ngân hàng đè chỉ số."
-     },
-     {
-      "ten": "Bản đồ kỹ thuật",
-      "phut": 2.0,
-      "loi_thoai": "Bây giờ nhìn lên đồ thị kỹ thuật của VN-Index để định vị lại các mốc quan trọng. Hôm nay chỉ số đóng cửa tại 1.618 điểm, tức là đã lùi xuống dưới vùng 1.622 đến 1.632 điểm. Vùng này trước đó là đáy cũ và chân nến tăng mạnh có độ mạnh mạnh với 3 lần chạm, nay khi bị thủng sẽ chuyển vai trò thành kháng cự ngắn hạn gần nhất. Mốc quan trọng nhất em theo dõi hiện tại là mốc 1.606 điểm. Mốc này từ đâu ra? Đây chính là đáy thấp nhất 20 phiên và 60 phiên vừa được thiết lập trong phiên hôm nay. Thị trường nhận ra mốc này vì tại 1.606 điểm, lực cầu bắt đáy đã xuất hiện giúp chỉ số rút chân hồi phục được 0,75%. Kịch bản theo dõi: nếu chỉ số giữ được mốc 1.606 điểm, thị trường sẽ có cơ hội giằng co tích lũy và kiểm định lại vùng cản 1.622 đến 1.632 điểm; khi đó các cổ phiếu có nền giá vững mới giữ được nhịp. Ngược lại, nếu thủng dứt khoát mốc 1.606 điểm, vùng hỗ trợ kế tiếp sẽ lùi về tận 1.582 điểm — đáy 250 phiên của cả năm qua. Thủng mốc này thì độ rộng thị trường sẽ tiếp tục suy yếu và các nhóm ngành đang neo cao cũng sẽ chịu áp lực bán lan. Điều kiện xác nhận tạo đáy ngắn hạn là cần một phiên đóng cửa dứt khoát trên 1.632 điểm; còn tín hiệu vô hiệu nhịp hồi phục là giá đóng cửa gãy luôn 1.606 điểm.",
-      "chen_hinh": "Đồ thị kỹ thuật VN-Index khung ngày, đánh dấu mốc 1.606,57 và vùng kháng cự 1.622–1.632."
-     },
-     {
-      "ten": "Quét ngành",
-      "phut": 7.5,
-      "loi_thoai": "Index thì vậy, bây giờ em quét nhanh qua từng nhóm ngành theo đúng thứ tự rổ để xem các mã đang vận động ra sao.\n\nĐầu tiên là Ngân hàng. VCB giảm 3% về 45,3, đã có 8 phiên dưới MA10, P/B ở mức 1,54; mốc theo dõi hỗ trợ là đáy cũ 45,05, kháng cự phía trên quanh 47,0. BID giảm hơn 3% về 24,1, đang test vùng đáy 24,0 đến 24,25; mốc dừng kỹ thuật là thủng 24,0, kháng cự gần ở 24,67 đến 24,9, P/B 1,16. CTG đóng 28,8, đang kiểm định vùng 28,4 đến 28,85; kháng cự cần vượt là 29,3 đến 29,93, P/B 1,11. TCB giảm 3,7% về 19,45, đang test vùng 18,87 đến 19,43; mốc hỗ trợ tiếp theo là 18,51, kháng cự phía trên là vùng 20,18 đến 20,7, P/B 1,15. STB giảm 2,5% về 67,5, đang test vùng 67,4 đến 69,3; nếu thủng 67,4 thì vùng hỗ trợ kế tiếp quanh 64,8 đến 66,4, kháng cự là 69,83 đến 71,9. Riêng SHB ngược dòng tăng gần 1% lên 10,3, lấy lại MA10 và MA20; mốc theo dõi hỗ trợ là 10,0 đến 10,05, cản gần quanh 10,71, P/B 0,69.\n\nSang nhóm Chứng khoán. SSI giảm 1,1% về 17,9; mốc hỗ trợ gần nhất là 17,75, thủng mốc này thì hỗ trợ tiếp theo quanh 17,34; kháng cự ngắn hạn ở vùng 18,5 đến 18,99, P/B 1,39. VCI giảm 3,5% về đúng đáy 16,5 và đang test mốc này; kháng cự gần ở 17,0, P/B 1,16. VND giảm 1,5% về 12,8, đang nằm trong vùng hỗ trợ 12,6 đến 12,8; cản ngắn hạn ở 13,1. BSI giữ sắc xanh tăng 1,5% lên 26,4, nằm trên MA10 và MA20; mốc hỗ trợ là 25,5, mục tiêu kiểm định là cản 27,0, P/B 1,2.\n\nNhóm Bất động sản phân hóa mạnh. VHM giảm 3,6% về 53,4, mất mốc 54,36; mốc hỗ trợ theo dõi là 51,8, sâu hơn là vùng 50,22 đến 51,18; kháng cự quay lại là 54,36 đến 55,1, P/B 1,59. VIC đóng 243,5, tăng nhẹ 0,2%, đang test vùng 242,8 đến 247,9; hỗ trợ bên dưới là 235,6 đến 242,0, cản trên là 251,0 đến 253,8. Các mã midcap chịu áp lực lớn: DIG giảm 5,5% về 8,41, đang test đúng đáy 8,41, cản gần là 8,71; DXG giảm 4,2% về 9,21, hỗ trợ sát bên là đáy 9,16, cản gần quanh 9,3 đến 9,75.\n\nNhóm Thép, HPG làm mốc neo hôm nay giảm 2,3% về 19,35, chạm đúng đáy 20 phiên và đang test vùng 19,35 đến 19,85; thủng 19,35 thì cấu trúc đáy bị gãy, kháng cự phục hồi quanh 20,05 đến 20,65, P/B 1,12. HSG tích cực hơn khi tăng 2% lên 10,1, lấy lại MA10 và MA20; hỗ trợ theo dõi là 9,7 đến 9,98, kháng cự phía trên là 10,35 đến 10,62. NKG đứng giá 10,2, hỗ trợ vùng 9,72 đến 10,0, cản ở 10,45.\n\nKhu công nghiệp chịu sức ép điều chỉnh: IDC giảm 4,5% về 33,9, lùi vào vùng hỗ trợ 33,2 đến 34,1; thủng vùng này thì hỗ trợ kế tiếp là 32,2, cản ngắn hạn ở 34,2 đến 35,2. KBC giảm 1,1% về 25,7, hỗ trợ theo dõi là 25,0 đến 25,15, cản quanh 26,55. BCM giảm 5,4% về 29,8, đang test đáy 29,8, kháng cự phía trên ở 33,65.\n\nĐầu tư công có CII giảm 5,6% về 10,95, sát đáy 10,85; nếu thủng 10,85 cấu trúc gãy, cản gần ở 11,35 đến 11,5. VCG giảm 4,4% về 12,9, chạm đúng đáy năm và đang test vùng 12,9 đến 13,15; cản gần là 13,5. HHV giảm 2,5% về 8,68, hỗ trợ quanh 8,56 đến 8,62, cản ở 8,78 đến 9,01.\n\nNhóm Dầu khí chịu ảnh hưởng từ giá dầu: GAS giảm 1,3% về 69,6, hỗ trợ 69,2 và 68,0, cản ở 70,3 đến 72,4. BSR giảm 3,2% về 21,3; mốc hỗ trợ là 21,0, kháng cự ngắn hạn quanh 21,66, P/B 1,32. PVD giảm 3,1% về 15,75, đang test vùng 15,45 đến 15,85, cản ở 16,1. PVS đóng 26,2, hỗ trợ 25,2 đến 25,5, cản phía trên ở 26,58 đến 26,87.\n\nBán lẻ - tiêu dùng có MWG giảm 2,9% về 67,3, đang test vùng 67,0 đến 67,69; mốc dừng theo dõi là thủng 67,0, hỗ trợ dưới là 65,23, cản quanh 68,88 đến 70,56. VNM là điểm sáng khi tăng gần 3,3% lên 53,7, đang test vùng 52,33 đến 53,86; hỗ trợ là 50,78 đến 52,27, kháng cự mục tiêu là 54,04 đến 55,66. MSN giảm 3,8% về đúng đáy 63,0, hỗ trợ kế tiếp ở 61,7.\n\nVận tải cảng biển có HAH giữ nhịp tốt, giảm nhẹ 1,2% về 47,0, vẫn nằm trên MA10 và MA20; hỗ trợ là 44,9 đến 46,21, cản ở 48,33 đến 49,76. Ngược lại VSC giảm 6,6% về 11,4; mốc theo dõi là đáy 11,35, cản gần ở 11,6.\n\nPhân bón - hóa chất: DCM giảm 1,6% về 27,75, hỗ trợ đáy 27,15, cản 28,0. DPM giảm 2,6% về 17,0, hỗ trợ 16,65 đến 16,95, cản 17,35. DGC giảm 3,9% về 33,15, vùng hỗ trợ theo dõi là 32,1 đến 33,06, cản gần ở 33,74 đến 34,65.\n\nCác nhóm ngóc ngách: Thủy sản có ANV tăng nhẹ lên 17,3, test vùng 17,07 đến 17,31, hỗ trợ 16,55 đến 16,84, cản ở 17,58. Dệt may có TNG giữ tham chiếu 16,4, test vùng 16,0 đến 16,4, cản ở 16,52 đến 17,01. Điện có PC1 giảm nhẹ về 17,4, giữ trên MA20, hỗ trợ 16,7 đến 17,18, cản quanh 17,85. Cao su có DPR tăng 1,8% lên 17,2, test vùng 16,85 đến 17,28, hỗ trợ 16,56, cản ở 17,38 đến 17,83.\n\nCuối cùng là Công nghệ: FPT giữ giá tham chiếu 47,05, đang test vùng hỗ trợ 46,95 đến 47,65; mốc hỗ trợ dưới là 44,1 đến 45,11, cản trên quanh 48,44 đến 49,3, P/B 2,07. CMG điều chỉnh giảm 6,6% về 21,1 sau nhịp tăng nóng; mốc hỗ trợ theo dõi là 20,5 và 20,05, kháng cự kiểm định lại là 21,25 đến 21,5.",
-      "chen_hinh": "Lướt qua các đồ thị: VCB, TCB, SSI, VHM, DIG, HPG, HSG, VNM, ANV, FPT, CMG."
-     },
-     {
-      "ten": "Mã đáng nói",
-      "phut": 2.5,
-      "loi_thoai": "Trong một phiên hỗn loạn như hôm nay, có ba mã anh chị cần đặc biệt lưu tâm vì chúng đại diện cho ba câu chuyện khác nhau của thị trường.\n\nMã thứ nhất là HPG. Hôm nay HPG khớp lệnh gần 370 tỷ đồng, đóng cửa giảm 2,27% về đúng 19,35. Tại sao mốc 19,35 này lại đáng nói? Vì 19,35 chính là đáy của nhịp rơi ngày 9 tháng 12, đồng thời là đáy thấp nhất trong vòng một năm qua của Hòa Phát. Cổ phiếu đã có 4 phiên nằm dưới MA10, đường MA20 và MA50 đều đang dốc xuống. Hôm nay HPG chạm đúng 19,35 thì dừng lại, tức là bên bán ép giá về đến hỗ trợ cuối cùng nhưng chưa xuyên thủng. Về định giá, P/B của HPG hiện tại là 1,12 lần, P/E 6,1 lần — đây là vùng định giá rất rẻ trong lịch sử. Tuy nhiên, mốc theo dõi sống còn của em với HPG là 19,35; nếu phiên ngày mai HPG bị bán thủng mốc 19,35 này với khối lượng lớn, cấu trúc kỹ thuật cả năm sẽ chính thức bị phá vỡ, kéo theo tâm lý hoảng loạn cho nhóm sản xuất. Ngược lại, nếu giữ được 19,35 và bật lên vượt 19,85, HPG sẽ tạo mô hình hai đáy ngắn hạn.\n\nMã thứ hai là VNM. Đây là cổ phiếu phòng thủ hiếm hoi tỏa sáng hôm nay khi tăng 3,27% lên 53,7, đóng góp 0,73 điểm cho chỉ số. VNM đã lấy lại cả MA10, MA20 lẫn MA50, nằm trong vùng test 52,33–53,86. Khối ngoại hôm nay mua ròng hơn 100 tỷ đồng vào VNM. Sức mạnh tương đối 20 phiên của VNM đang vượt trội so với thị trường chung tới 11,6%. Với P/B 3,72 và P/E 9,5 lần, dòng tiền thông minh đang tìm đến VNM như một nơi trú ẩn an toàn khi giông bão nổi lên. Mốc hỗ trợ em theo dõi cho VNM là 52,33; nếu giữ vững vùng này, mục tiêu hướng tới sẽ là vùng đỉnh cũ quanh 55,6.\n\nMã thứ ba là CMG. Hôm nay CMG giảm sàn 6,64% về 21,1, lấy đi khoản lợi nhuận ngắn hạn của nhiều nhà đầu tư đu đỉnh. Trong 20 phiên qua CMG đã tăng hơn 30%, nhưng phiên hôm nay xuất hiện cây nến bán quyết liệt, thủng mốc 21,25. Đây là bài học điển hình của việc đu bám cổ phiếu ở vùng quá mua trong bối cảnh thị trường chung đang thiếu tiền. Đi vào ngõ nhỏ thì lúc quay đầu xe sẽ rất khó khăn. Mốc theo dõi kế tiếp của CMG là vùng hỗ trợ khối lượng lớn 20,05; thủng mốc này thì rủi ro cổ phiếu quay về lấp gap vùng 18,15 là rất cao.",
-      "chen_hinh": "So sánh đồ thị 3 mã: HPG (đang test đáy 19,35), VNM (ngược dòng vượt đỉnh ngắn), CMG (gãy sàn sau nhịp tăng nóng)."
-     },
-     {
-      "ten": "Regime và phiên tới",
-      "phut": 1.0,
-      "loi_thoai": "Tổng kết lại về trạng thái thị trường hôm nay: Regime hiện tại là Distribution — tức là chế độ phân phối và điều chỉnh rủi ro cao. Thị trường ở trạng thái có tiền ra hàng, thanh khoản khớp lệnh tăng trong phiên giảm mạnh, khối ngoại rút ròng hơn 765 tỷ và độ rộng nghiêng hẳn về bên bán. Trạng thái này hoàn toàn trùng khớp với hệ thống đèn NSI khi đèn đỏ đã duy trì liên tục suốt 5 phiên gần nhất. Khi thị trường ở chế độ thiếu tiền cho phe mua nhưng thừa tiền ở phe bán, nguyên tắc quản trị rủi ro phải được đặt lên hàng đầu. Mốc em nhắc lại để anh chị nhớ: VN-Index hiện tại có mốc quan sát sống còn là 1.606 điểm. Kịch bản củng cố cho phiên tới: chỉ số cần giữ vững trên 1.606 điểm và thanh khoản khớp lệnh phải hạ nhiệt xuống dưới 8.000 tỷ đồng, cho thấy áp lực bán tháo đã cạn kiệt. Tín hiệu xác nhận tạo đáy là phải có phiên đóng cửa lấy lại vùng 1.632 điểm. Còn kịch bản làm yếu và vô hiệu là nếu chỉ số đóng cửa gãy luôn mốc 1.606 điểm, rủi ro rơi về đáy 1.582 điểm sẽ mở ra, lúc đó anh chị tuyệt đối không bắt đáy mà phải chủ động hạ tỷ trọng các mã đã vi phạm điểm dừng.",
-      "chen_hinh": "Bảng tổng hợp kịch bản phiên tới: Mốc 1.606,57 điểm, các điều kiện củng cố và vô hiệu hóa."
-     },
-     {
-      "ten": "Chào",
-      "phut": 0.5,
-      "loi_thoai": "Thị trường đoạn này đang rất thử thách bản lĩnh và kỷ luật của anh chị. Giữ được tiền lúc thị trường khó thì mới có cơ hội kiếm lợi nhuận khi chu kỳ mới mở ra. Cảm ơn anh chị đã theo dõi video hôm nay, chúc anh chị có những quyết định thật sáng suốt trong phiên ngày mai. Hẹn gặp lại anh chị vào chiều mai!",
-      "chen_hinh": "Sơn chào khán giả, thông tin liên hệ và disclaimer miễn trừ trách nhiệm."
+      "doi_tuong": "SHS",
+      "moc": 11.5,
+      "noi_dung": "SHS giữ 11,5 trong 5 phiên",
+      "loai": "giu",
+      "han_phien": 5,
+      "loai_moc": "QS"
      }
     ],
-    "tiktok": [
-     {
-      "tieu_de": "Tỷ giá USD vượt 26.000 đồng ảnh hưởng gì đến túi tiền?",
-      "goc": "Tác động của tỷ giá USD/VND vượt 26.045 đồng tới chi phí sinh hoạt và lãi suất hàng ngày.",
-      "nguon_chuyen": "ban_tin_sang",
-      "giay": 55,
-      "loi_thoai": "Tỷ giá USD tự do hôm nay neo ở mức 26.045 đồng đổi 1 đô la thì chạm vào túi tiền của anh chị thế nào? Đầu tiên là tiền đi du học, du lịch hay mua sắm hàng nhập khẩu sẽ đắt đỏ hơn trông thấy. Thứ hai, tỷ giá căng thẳng buộc Ngân hàng Nhà nước phải hút tiền đồng về để giữ giá trị tiền tệ. Khi tiền mặt trong hệ thống ngân hàng bị thắt lại, lãi suất tiền gửi có thể nhích nhẹ, nhưng lãi suất các khoản vay mua nhà, vay tiêu dùng của anh chị cũng sẽ khó hạ nhiệt. Khối ngoại hôm nay cũng vì tỷ giá mà rút ròng hơn 765 tỷ đồng trên sàn chứng khoán. Điều anh chị cần để ý tiếp theo là liệu tỷ giá có vượt đỉnh cũ 26.287 đồng hay không.",
-      "du_lieu_dung": [
-       "26.045 đồng",
-       "765,1 tỷ đồng",
-       "26.287 đồng"
-      ]
-     },
-     {
-      "tieu_de": "Petrovietnam đầu tư 29 tỷ USD và câu chuyện giá xăng dầu",
-      "goc": "Kế hoạch đầu tư 29,2 tỷ USD của PVN kết hợp với biến động giá dầu thế giới.",
-      "nguon_chuyen": "ban_tin_sang",
-      "giay": 55,
-      "loi_thoai": "Tập đoàn Dầu khí vừa công bố kế hoạch rót tới 29,2 tỷ USD vào 99 dự án từ nay đến 2030, con số khổng lồ này tác động gì đến chúng ta? Với nền kinh tế, gần 30 tỷ USD vốn đầu tư sẽ tạo ra hàng chục nghìn việc làm trong ngành xây lắp hạ tầng và vận tải. Tuy nhiên, nhìn vào thực tế hôm nay, giá dầu Brent thế giới lại vừa giảm 2,75% xuống mức 87,5 USD một thùng. Giá dầu thế giới hạ nhiệt là tin vui cho túi tiền của anh chị vì giá xăng trong nước ở các kỳ điều hành tới sẽ bớt áp lực tăng giá, chi phí đi lại và vận chuyển hàng hóa bớt đắt đỏ. Anh chị để ý xem giá dầu Brent có giữ được mốc đáy 83 USD hay không nhé.",
-      "du_lieu_dung": [
-       "29,2 tỷ USD",
-       "87,54 USD/thùng",
-       "giảm 2,75%"
-      ]
-     },
-     {
-      "tieu_de": "Chỉ số giảm 25 điểm: Tiền đang tháo chạy hay chỉ rung lắc?",
-      "goc": "Bóc tách thanh khoản thực và mức độ lan tỏa của phiên giảm 24,67 điểm.",
-      "nguon_chuyen": "phien",
-      "giay": 55,
-      "loi_thoai": "VN-Index hôm nay bốc hơi gần 25 điểm, nhưng bảng điện báo tổng thanh khoản tận 14.700 tỷ đồng, có phải dòng tiền lớn đang tháo chạy? Nhìn kỹ vào con số thì thỏa thuận đã chiếm tới hơn 5.150 tỷ đồng, tức là hơn một phần ba giá trị toàn sàn. Thanh khoản khớp lệnh thực tế hôm nay chỉ gần 9.600 tỷ đồng thôi. Dù vậy, con số này vẫn cao hơn trung bình 20 phiên khoảng 6%, đi kèm với 258 mã giảm đỏ lửa. Tức là áp lực bán tháo hôm nay diễn ra trên diện rộng thật chứ không chỉ riêng nhóm cổ phiếu nào. Mốc quan trọng anh chị cần theo dõi sát phiên ngày mai là đáy cũ 1.606 điểm, xem lực cầu có vào đỡ giá hay không.",
-      "du_lieu_dung": [
-       "24,67 điểm",
-       "14.722,4 tỷ đồng",
-       "5.154,3 tỷ đồng",
-       "9.568 tỷ đồng",
-       "1.606,57 điểm"
-      ]
-     }
-    ]
+    "da_bo": []
    },
-   "model": "gemini-3.8-flash",
-   "nhan": "Bản 1"
+   "facts_chu": "SỐ LIỆU PHIÊN\n- VN-Index 1.618,66 (−1,50%), trong phiên 1.606,57–1.647,97\n- HOSE: 57 tăng, 258 giảm, 40 đứng; 6 trần, 12 sàn\n- Khớp lệnh 9.568 tỷ, bằng 1,06 lần TB20; thỏa thuận 5.154 tỷ\n- Khối ngoại bán ròng 765 tỷ; lũy kế tháng bán ròng 7.165 tỷ\n- Ngoại bán nhiều: VJC 525, HDB 102, TCB 100, VCB 82 · mua nhiều: FPT 114, VNM 100, SSI 48, GEX 35 (tỷ)\n- Tự doanh mua ròng 953 tỷ (phiên 18/12, hôm nay chưa công bố)\n- Kéo giảm: VHM 3,4, VCB 2,4, VPB 1,8, TCB 1,6 · kéo tăng: VIC 0,8, VJC 0,8, VNM 0,7, KLB 0,2 (điểm)\n- Thế giới: S&P 500 7.301 (+1,5%) · DXY 106,18 (−0,1%) · USD/VND 26.045 (−0,3%) · Lợi suất TPCP Mỹ 10 năm 4,98 (+0,2%) · Dầu Brent 87,82 (−2,4%) · Vàng thế giới 3.661 (−0,5%)\n- Đèn NSI ĐỎ (chốt phiên 18/12)\n\nVN-INDEX\n- vùng xem 1.607 (dưới giá); giữ được 1.607 → còn đi ngang, xem từng mã; thủng 1.607 → về 1.582; lấy lại 1.622–1.632 với khớp lệnh trên TB20 → bớt yếu\n\nNGÀNH MẠNH\n- Y tế +0,51% (6 tăng, 7 giảm)\n- Thực phẩm và đồ uống −0,04% (13 tăng, 22 giảm)\n- Du lịch và Giải trí −0,41% (2 tăng, 6 giảm)\n- Công nghệ Thông tin −0,52% (3 tăng, 8 giảm)\nNGÀNH YẾU\n- Ô tô và phụ tùng −3,58% (2 tăng, 6 giảm)\n- Dầu khí −3,38% (0 tăng, 6 giảm)\n- Hóa chất −2,56% (6 tăng, 18 giảm)\n- Xây dựng và Vật liệu −2,55% (10 tăng, 66 giảm)\n\nMÃ\n- [Dầu khí] PVT 19,3 (−1,03%) · KL 1,92× TB20; trên MA10, MA20; dưới MA50, MA200\n- [Thép] HPG 19,35 (−2,27%) · KL 1,27× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 4 phiên dưới MA10\n- [Ngân hàng] SHB 10,3 (+0,98%) · KL 1,35× TB20; trên MA10, MA20; dưới MA50, MA200\n- [Bất động sản] VHM 53,4 (−3,61%) · KL 0,77× TB20; dưới cả MA10, 20, 50, 200\n- [Bán lẻ - tiêu dùng] MSN 63 (−3,82%) · KL 1,37× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 7 phiên dưới MA10\n- [Ngân hàng] MSB 15,95 (+0,31%) · KL 0,82× TB20; trên cả MA10, 20, 50, 200\n- [Ngân hàng] LPB 33 (−3,51%) · KL 1,28× TB20; dưới cả MA10, 20, 50, 200\n- [Điện - năng lượng] POW 12,55 (−3,09%) · KL 0,91× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200\n- [Vận tải - cảng] GMD 47,5 (−2,66%) · KL 0,52× TB20; dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n- [Bán lẻ - tiêu dùng] DGW 36,35 (−3,07%) · KL 1,13× TB20; dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n- [Watchlist] NAB 11,85 (−3,66%) · KL 0,85× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200\n- [Watchlist] SJS 31,8 (−1,24%) · KL 1,25× TB20; dưới cả MA10, 20, 50, 200\n- [Watchlist] BWE 41 (−0,73%) · KL 0,39× TB20; dưới cả MA10, 20, 50, 200, 8 phiên dưới MA10\n- [Ngân hàng] VCB 45,3 (−3,00%) · KL 2,01× TB20; dưới cả MA10, 20, 50, 200, 8 phiên dưới MA10\n- [Chứng khoán] SHS 11,5 (−2,54%) · KL 2,31× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n- [Du lịch và Giải trí (nổi bật hôm nay)] VJC 137,5 (+3,62%) · KL 1,32× TB20; trên cả MA10, 20, 50, 200\n- [Bất động sản (nổi bật hôm nay)] VPI 61,3 (+2,17%) · KL 1,30× TB20; trên MA20, MA50, MA200; dưới MA10\n- [Vận tải - cảng] VSC 11,4 (−6,56%) · KL 2,56× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200\n- [Bán lẻ - tiêu dùng] PNJ 13,3 (−6,99%) · KL 0,99× TB20; đóng cửa sàn, trên MA10, MA20; dưới MA50, MA200\n- [Ngân hàng (nổi bật hôm nay)] NVB 16,3 (−9,94%) · KL 3,01× TB20; đóng cửa sàn, trên MA20, MA50, MA200; dưới MA10\n- [Ngân hàng (nổi bật hôm nay)] BVB 10,6 (−5,78%) · KL 2,92× TB20; trên MA20, MA50; dưới MA10, MA200\n- [Ngân hàng (nổi bật hôm nay)] KLB 24,5 (+6,99%) · KL 0,85× TB20; đóng cửa trần, ở đỉnh 20 phiên, trên cả MA10, 20, 50, 200\n- [Thực phẩm và đồ uống (nổi bật hôm nay)] DBC 14,7 (−3,29%) · KL 1,58× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 14 phiên dưới MA10\n- [Phân bón - hóa chất] CSV 22,5 (−3,23%) · KL 2,47× TB20; trên MA10, MA20, MA50; dưới MA200\n- [Tài nguyên Cơ bản (nổi bật hôm nay)] DHC 32,2 (−4,59%) · KL 3,42× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n- [Xây dựng và Vật liệu (nổi bật hôm nay)] GEL 22,6 (−4,24%) · KL 1,12× TB20; dưới cả MA10, 20, 50, 200\n- [Y tế (nổi bật hôm nay)] DCL 11,2 (+6,67%) · KL 2,20× TB20; đóng cửa trần, dưới cả MA10, 20, 50, 200, 41 phiên dưới MA10\n- [Bất động sản] VIC 243,5 (+0,21%) · KL 0,85× TB20; trên MA20, MA50, MA200; dưới MA10\n- [Ngân hàng] TCB 19,45 (−3,71%) · KL 1,41× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 7 phiên dưới MA10\n- [Chứng khoán] VIX 11,5 (−2,13%) · KL 1,10× TB20; dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n- [Công nghệ] FPT 47,05 (0,00%) · KL 0,52× TB20; trên MA20; dưới MA10, MA50, MA200\n- [Chứng khoán] SSI 17,9 (−1,10%) · KL 1,03× TB20; dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n- [Đầu tư công] CII 10,95 (−5,60%) · KL 1,63× TB20; dưới cả MA10, 20, 50, 200, 6 phiên dưới MA10\n- [Điện - năng lượng] GEX 18 (−2,96%) · KL 0,93× TB20; dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n- [Bán lẻ - tiêu dùng] VNM 53,7 (+3,27%) · KL 1,35× TB20; ở đỉnh 20 phiên, trên MA10, MA20, MA50; dưới MA200\n- [Bán lẻ - tiêu dùng] MWG 67,3 (−2,89%) · KL 0,77× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n- [Bất động sản] KDH 12,45 (−4,23%) · KL 1,40× TB20; dưới cả MA10, 20, 50, 200, 21 phiên dưới MA10\n- [Dầu khí] BSR 21,3 (−3,18%) · KL 0,65× TB20; dưới cả MA10, 20, 50, 200\n- [Dầu khí] PVS 26,2 (−3,32%) · KL 0,72× TB20; dưới cả MA10, 20, 50, 200\n- [Thép] HSG 10,1 (+2,02%) · KL 1,47× TB20; trên MA10, MA20; dưới MA50, MA200\n- [Điện - năng lượng] HDG 15,8 (−0,94%) · KL 1,55× TB20; trên MA50; dưới MA10, MA20, MA200\n- [Khu công nghiệp] IDC 33,9 (−4,51%) · KL 1,12× TB20; dưới cả MA10, 20, 50, 200, 4 phiên dưới MA10\n- [Phân bón - hóa chất] DPM 17 (−2,58%) · KL 1,17× TB20; dưới cả MA10, 20, 50, 200\n- [Phân bón - hóa chất] DCM 27,75 (−1,60%) · KL 1,05× TB20; dưới cả MA10, 20, 50, 200, 13 phiên dưới MA10\n- [Đầu tư công] VCG 12,9 (−4,44%) · KL 1,32× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200\n- [Khu công nghiệp] KBC 25,7 (−1,15%) · KL 1,08× TB20; dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n- [Khu công nghiệp] GVR 27,35 (−2,84%) · KL 0,90× TB20; dưới cả MA10, 20, 50, 200, 6 phiên dưới MA10\n- [Công nghệ] CMG 21,1 (−6,64%) · KL 1,07× TB20; trên MA20, MA50; dưới MA10, MA200\n- [Đầu tư công] CTD 65 (−2,40%) · KL 0,77× TB20; ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n- [Thủy sản - dệt may] ANV 17,3 (+0,29%) · KL 1,27× TB20; trên MA10, MA20, MA50; dưới MA200\n- [Vận tải - cảng] VTP 41 (−3,53%) · KL 0,79× TB20; dưới cả MA10, 20, 50, 200\n- [Công nghệ] CTR 57,8 (−2,20%) · KL 0,91× TB20; dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n\nTIN SÁNG (chỉ là tiêu đề báo)\n- Bộ Tài chính đề xuất siết trần đầu tư trái phiếu của CTCK\n- VND-Index đi ngang thanh khoản thấp, áp lực ngắn hạn chưa hạ nhiệt\n- Tín dụng 2027 dự báo tăng 15-16%, NIM ngân hàng đi ngang\n- Hợp nhất 299 cổ phiếu HNX về HOSE và phân bảng giao dịch\n- Petrovietnam lên kế hoạch đầu tư 29,2 tỷ USD giai đoạn 2026-2030\n- Khối ngoại bán ròng 40.000 tỷ nhưng phân bổ 210 triệu USD vốn ETF",
+   "script": {
+    "tieu_de_youtube": "Rà phiên 21/12",
+    "phan": [
+     {
+      "ten": "Điểm chính",
+      "loi_thoai": "• VN-Index giảm 1,50% xuống 1.618,66 điểm, áp lực bán áp đảo với 258 mã giảm và 12 mã sàn.\n• Khối ngoại tiếp tục bán ròng 765 tỷ, riêng VJC bị bán 525 tỷ.\n• Khớp lệnh đạt 9.568 tỷ, bằng 1,06 lần TB20 trong bối cảnh đèn NSI ĐỎ.\n• Các trụ lớn VHM kéo giảm 3,4 điểm, VCB kéo giảm 2,4 điểm chỉ số."
+     },
+     {
+      "ten": "Số liệu phiên",
+      "loi_thoai": "• VN-Index 1.618,66 (−1,50%), trong phiên 1.606,57–1.647,97\n• HOSE: 57 tăng, 258 giảm, 40 đứng; 6 trần, 12 sàn\n• Khớp lệnh 9.568 tỷ, bằng 1,06 lần TB20; thỏa thuận 5.154 tỷ\n• Khối ngoại bán ròng 765 tỷ; lũy kế tháng bán ròng 7.165 tỷ\n• Ngoại bán nhiều: VJC 525, HDB 102, TCB 100, VCB 82 · mua nhiều: FPT 114, VNM 100, SSI 48, GEX 35 (tỷ)\n• Tự doanh mua ròng 953 tỷ (phiên 18/12, hôm nay chưa công bố)\n• Kéo giảm: VHM 3,4, VCB 2,4, VPB 1,8, TCB 1,6 · kéo tăng: VIC 0,8, VJC 0,8, VNM 0,7, KLB 0,2 (điểm)\n• Thế giới: S&P 500 7.301 (+1,5%) · DXY 106,18 (−0,1%) · USD/VND 26.045 (−0,3%) · Lợi suất TPCP Mỹ 10 năm 4,98 (+0,2%) · Dầu Brent 87,82 (−2,4%) · Vàng thế giới 3.661 (−0,5%)\n• Đèn NSI ĐỎ (chốt phiên 18/12)"
+     },
+     {
+      "ten": "VN-Index: vùng xem và mốc phiên tới",
+      "loi_thoai": "• Vùng xem: 1.607 (dưới giá)\n• giữ được 1.607 → còn đi ngang, xem từng mã\n• thủng 1.607 → về 1.582\n• lấy lại 1.622–1.632 với khớp lệnh trên TB20 → bớt yếu"
+     },
+     {
+      "ten": "Chấm mốc cũ",
+      "loi_thoai": "• VHM giữ 54,36 → đóng 53,4 · SAI\n• CMG giữ 21,25 → đóng 21,1 · SAI\n• HPG giữ 19,35 → đóng 19,35 · ĐÚNG\n• SSI giữ 18 → đóng 17,9 · SAI\n• VNINDEX giữ 1.622 → đóng 1.619 · SAI\n• BSR giữ 21,66 → đóng 21,3 · SAI\n• Tích lũy: đúng 67/130 mốc (51,5%)"
+     },
+     {
+      "ten": "Ngành mạnh, yếu",
+      "loi_thoai": "• Mạnh nhất: Y tế +0,51% (6 tăng, 7 giảm); Thực phẩm và đồ uống −0,04% (13 tăng, 22 giảm); Du lịch và Giải trí −0,41% (2 tăng, 6 giảm); Công nghệ Thông tin −0,52% (3 tăng, 8 giảm)\n• Yếu nhất: Ô tô và phụ tùng −3,58% (2 tăng, 6 giảm); Dầu khí −3,38% (0 tăng, 6 giảm); Hóa chất −2,56% (6 tăng, 18 giảm); Xây dựng và Vật liệu −2,55% (10 tăng, 66 giảm)\n• Bán lẻ - tiêu dùng: Yếu hơn chỉ số với PNJ sàn, MSN giảm 3,82%, ngược lại VNM tăng 3,27%.\n• Bất động sản: Yếu khi VHM giảm 3,61% thủng các MA, chỉ VIC tăng nhẹ 0,21%.\n• Chứng khoán: Yếu đồng thuận, SHS giảm 2,54% ở đáy 20 phiên, SSI giảm 1,10%.\n• Công nghệ: Yếu hơn chỉ số, CMG giảm 6,64%, CTR giảm 2,20%, FPT đứng giá.\n• Dầu khí: Rất yếu giảm 3,38% toàn ngành không mã tăng, BSR giảm 3,18%.\n• Khu công nghiệp: Yếu đồng thuận dưới các MA, IDC giảm 4,51%, GVR giảm 2,84%.\n• Ngân hàng: Phân hóa mạnh, NVB giảm sàn 9,94%, ngược lại KLB trần 6,99%.\n• Phân bón - hóa chất: Yếu hơn chỉ số khi giảm 2,56%, CSV giảm 3,23%, DPM giảm 2,58%.\n• Thép: Phân hóa trái chiều, HPG giảm 2,27% ở đáy 20 phiên, HSG tăng 2,02%.\n• Thủy sản - dệt may: Mạnh hơn chỉ số, ANV ngược dòng tăng 0,29% trên MA10 và MA20.\n• Vận tải - cảng: Yếu diện rộng, VSC giảm 6,56% ở đáy 20 phiên, VTP giảm 3,53%.\n• Điện - năng lượng: Yếu đồng loạt, POW giảm 3,09% ở đáy 20 phiên, GEX giảm 2,96%.\n• Đầu tư công: Rất yếu, CII giảm 5,60%, VCG giảm 4,44% về đáy 20 phiên."
+     },
+     {
+      "ten": "Mã đang cầm",
+      "loi_thoai": "PVT 19,3 (−1,03%) · KL 1,92× TB20  [Đang cầm · Đại diện ngành]\n  Trạng thái: trên MA10, MA20; dưới MA50, MA200\n  Vùng xem: 18,9–19,25 (dưới giá)\n  Hành động: giữ được 18,9 → giữ tiếp; thủng → bán theo kế hoạch hệ thống, vùng kế 18,25–18,55\n  Vượt lên: cần qua 19,5–19,55"
+     },
+     {
+      "ten": "Watchlist NSI",
+      "loi_thoai": "HPG 19,35 (−2,27%) · KL 1,27× TB20  [Watchlist · Đại diện ngành]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 4 phiên dưới MA10\n  Vùng xem: 19,35–19,85\n  Hành động: giữ được 19,35 → chờ xác nhận; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 20,05–20,65\n\nSHB 10,3 (+0,98%) · KL 1,35× TB20  [Watchlist · Đại diện ngành]\n  Trạng thái: trên MA10, MA20; dưới MA50, MA200\n  Vùng xem: 10,27–10,5\n  Hành động: giữ được 10,27 → chờ xác nhận; thủng → đứng ngoài, vùng kế 10–10,05\n  Vượt lên: cần qua 10,71\n\nVHM 53,4 (−3,61%) · KL 0,77× TB20  [Watchlist · Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200\n  Vùng xem: 51,8 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 51,8 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 50,22–51,18\n  Vượt lên: cần qua 54,36–55,1\n\nMSN 63 (−3,82%) · KL 1,37× TB20  [Watchlist · Đại diện ngành]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 7 phiên dưới MA10\n  Vùng xem: 63\n  Hành động: giữ được 63 → chờ xác nhận; thủng → đứng ngoài, vùng kế 61,7\n  Vượt lên: cần qua 65,3–66,92\n\nMSB 15,95 (+0,31%) · KL 0,82× TB20  [Watchlist]\n  Trạng thái: trên cả MA10, 20, 50, 200\n  Vùng xem: 15,15–15,55 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 15,15 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 14,9\n  Vượt lên: cần qua 16,05\n\nLPB 33 (−3,51%) · KL 1,28× TB20  [Watchlist]\n  Trạng thái: dưới cả MA10, 20, 50, 200\n  Vùng xem: 32,5 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 32,5 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 32\n  Vượt lên: cần qua 33,5–33,9\n\nPOW 12,55 (−3,09%) · KL 0,91× TB20  [Watchlist · Đại diện ngành]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200\n  Vùng xem: 12,3–12,65\n  Hành động: giữ được 12,3 → chờ xác nhận; thủng → đứng ngoài, vùng kế 11,9–12,25\n  Vượt lên: cần qua 12,7–13\n\nGMD 47,5 (−2,66%) · KL 0,52× TB20  [Watchlist · Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n  Vùng xem: 47,43–48,66\n  Hành động: giữ được 47,43 → chờ xác nhận; thủng → đứng ngoài, vùng kế 46–47,3\n  Vượt lên: cần qua 48,94–49,74\n\nDGW 36,35 (−3,07%) · KL 1,13× TB20  [Watchlist]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n  Vùng xem: 36,15–36,76\n  Hành động: giữ được 36,15 → chờ xác nhận; thủng → đứng ngoài, vùng kế 35,5\n  Vượt lên: cần qua 37,62–38,73\n\nNAB 11,85 (−3,66%) · KL 0,85× TB20  [Watchlist]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200\n  Vùng xem: 11,67–12\n  Hành động: giữ được 11,67 → chờ xác nhận; thủng → đứng ngoài, vùng kế 11,25–11,54\n  Vượt lên: cần qua 12,12–12,45\n\nSJS 31,8 (−1,24%) · KL 1,25× TB20  [Watchlist]\n  Trạng thái: dưới cả MA10, 20, 50, 200\n  Vùng xem: 30,97–31,8\n  Hành động: giữ được 30,97 → chờ xác nhận; thủng → đứng ngoài, vùng kế 29,57–30,4\n  Vượt lên: cần qua 31,93–32,31\n\nBWE 41 (−0,73%) · KL 0,39× TB20  [Watchlist]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 8 phiên dưới MA10\n  Vùng xem: 40,9–42,12\n  Hành động: giữ được 40,9 → chờ xác nhận; thủng → đứng ngoài, vùng kế 39,65–40,6\n  Vượt lên: cần qua 42,2–43,45\n\nCòn trong watchlist: TLG, CTG, TPB, HHV, MBB, GAS, BID, ORS, PAN, GEE, NKG, PLX, MCH, SSB"
+     },
+     {
+      "ten": "Mã nổi bật trong phiên",
+      "loi_thoai": "VCB 45,3 (−3,00%) · KL 2,01× TB20  [Nổi bật · Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 8 phiên dưới MA10\n  Vùng xem: 45,05 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 45,05 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 47\n\nSHS 11,5 (−2,54%) · KL 2,31× TB20  [Nổi bật · Đại diện ngành]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n  Vùng xem: 11,5–11,7\n  Hành động: giữ được 11,5 → chờ xác nhận; thủng → đứng ngoài, vùng kế 10,8\n  Vượt lên: cần qua 12,2–12,48\n\nVJC 137,5 (+3,62%) · KL 1,32× TB20  [Nổi bật]\n  Trạng thái: trên cả MA10, 20, 50, 200\n  Vùng xem: 134,4–138\n  Hành động: giữ được 134,4 → chờ xác nhận; thủng → đứng ngoài, vùng kế 130,3–133,84\n  Vượt lên: cần qua 139–142,5\n\nVPI 61,3 (+2,17%) · KL 1,30× TB20  [Nổi bật]\n  Trạng thái: trên MA20, MA50, MA200; dưới MA10\n  Vùng xem: 59,9 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 59,9 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 56,91–57,64\n  Vượt lên: cần qua 62,6\n\nVSC 11,4 (−6,56%) · KL 2,56× TB20  [Nổi bật · Đại diện ngành]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200\n  Vùng xem: 11,35 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 11,35 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 11,6\n\nPNJ 13,3 (−6,99%) · KL 0,99× TB20  [Nổi bật]\n  Trạng thái: đóng cửa sàn, trên MA10, MA20; dưới MA50, MA200\n  Vùng xem: 13,3\n  Hành động: giữ được 13,3 → chờ xác nhận; thủng → đứng ngoài, vùng kế 12,95–13\n  Vượt lên: cần qua 14–14,08\n\nNVB 16,3 (−9,94%) · KL 3,01× TB20  [Nổi bật]\n  Trạng thái: đóng cửa sàn, trên MA20, MA50, MA200; dưới MA10\n  Vùng xem: 16,2–16,4\n  Hành động: giữ được 16,2 → chờ xác nhận; thủng → đứng ngoài, vùng kế 15,7–15,73\n  Vượt lên: cần qua 17\n\nBVB 10,6 (−5,78%) · KL 2,92× TB20  [Nổi bật]\n  Trạng thái: trên MA20, MA50; dưới MA10, MA200\n  Vùng xem: 10,35–10,65\n  Hành động: giữ được 10,35 → chờ xác nhận; thủng → đứng ngoài, vùng kế 10,15\n  Vượt lên: cần qua 10,71–11\n\nKLB 24,5 (+6,99%) · KL 0,85× TB20  [Nổi bật]\n  Trạng thái: đóng cửa trần, ở đỉnh 20 phiên, trên cả MA10, 20, 50, 200\n  Vùng xem: 24,5\n  Hành động: giữ được 24,5 → chờ xác nhận; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: chưa có vùng cản rõ phía trên\n\nDBC 14,7 (−3,29%) · KL 1,58× TB20  [Nổi bật]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 14 phiên dưới MA10\n  Vùng xem: 14,7–15,1\n  Hành động: giữ được 14,7 → chờ xác nhận; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 15,15–15,6\n\nCSV 22,5 (−3,23%) · KL 2,47× TB20  [Nổi bật · Đại diện ngành]\n  Trạng thái: trên MA10, MA20, MA50; dưới MA200\n  Vùng xem: 22–22,6\n  Hành động: giữ được 22 → chờ xác nhận; thủng → đứng ngoài, vùng kế 21,25–21,8\n  Vượt lên: cần qua 22,83–23,42\n\nDHC 32,2 (−4,59%) · KL 3,42× TB20  [Nổi bật]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n  Vùng xem: 31,96–32,65\n  Hành động: giữ được 31,96 → chờ xác nhận; thủng → đứng ngoài, vùng kế 31,01–31,83\n  Vượt lên: cần qua 33,23–33,96\n\nGEL 22,6 (−4,24%) · KL 1,12× TB20  [Nổi bật]\n  Trạng thái: dưới cả MA10, 20, 50, 200\n  Vùng xem: 21,95–22,45 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 21,95 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 22,75\n\nDCL 11,2 (+6,67%) · KL 2,20× TB20  [Nổi bật]\n  Trạng thái: đóng cửa trần, dưới cả MA10, 20, 50, 200, 41 phiên dưới MA10\n  Vùng xem: 10,95 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 10,95 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 10,78\n  Vượt lên: chưa có vùng cản rõ phía trên"
+     },
+     {
+      "ten": "Mã đại diện ngành",
+      "loi_thoai": "VIC 243,5 (+0,21%) · KL 0,85× TB20  [Đại diện ngành]\n  Trạng thái: trên MA20, MA50, MA200; dưới MA10\n  Vùng xem: 242,8–247,9\n  Hành động: giữ được 242,8 → chờ xác nhận; thủng → đứng ngoài, vùng kế 235,6–242\n  Vượt lên: cần qua 251–253,8\n\nTCB 19,45 (−3,71%) · KL 1,41× TB20  [Đại diện ngành]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 7 phiên dưới MA10\n  Vùng xem: 18,87–19,43\n  Hành động: giữ được 18,87 → chờ xác nhận; thủng → đứng ngoài, vùng kế 18,51–18,53\n  Vượt lên: cần qua 20,18–20,7\n\nVIX 11,5 (−2,13%) · KL 1,10× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n  Vùng xem: 11,45 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 11,45 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 11,25\n  Vượt lên: cần qua 11,8–12,15\n\nFPT 47,05 (0,00%) · KL 0,52× TB20  [Đại diện ngành]\n  Trạng thái: trên MA20; dưới MA10, MA50, MA200\n  Vùng xem: 46,95–47,65\n  Hành động: giữ được 46,95 → chờ xác nhận; thủng → đứng ngoài, vùng kế 44,1–45,11\n  Vượt lên: cần qua 48,44–49,3\n\nSSI 17,9 (−1,10%) · KL 1,03× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n  Vùng xem: 17,75 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 17,75 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 17,34\n  Vượt lên: cần qua 18,5–18,99\n\nCII 10,95 (−5,60%) · KL 1,63× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 6 phiên dưới MA10\n  Vùng xem: 10,85 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 10,85 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 11,35–11,5\n\nGEX 18 (−2,96%) · KL 0,93× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n  Vùng xem: 17,7–17,8 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 17,7 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 18,57–18,6\n\nVNM 53,7 (+3,27%) · KL 1,35× TB20  [Đại diện ngành]\n  Trạng thái: ở đỉnh 20 phiên, trên MA10, MA20, MA50; dưới MA200\n  Vùng xem: 52,33–53,86\n  Hành động: giữ được 52,33 → chờ xác nhận; thủng → đứng ngoài, vùng kế 50,78–52,27\n  Vượt lên: cần qua 54,04–55,66\n\nMWG 67,3 (−2,89%) · KL 0,77× TB20  [Đại diện ngành]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n  Vùng xem: 67–67,69\n  Hành động: giữ được 67 → chờ xác nhận; thủng → đứng ngoài, vùng kế 65,23\n  Vượt lên: cần qua 68,88–70,56\n\nKDH 12,45 (−4,23%) · KL 1,40× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 21 phiên dưới MA10\n  Vùng xem: 12,15 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 12,15 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 12,75–13\n\nBSR 21,3 (−3,18%) · KL 0,65× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200\n  Vùng xem: 21 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 21 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 21,66\n\nPVS 26,2 (−3,32%) · KL 0,72× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200\n  Vùng xem: 25,2–25,5 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 25,2 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 24,6\n  Vượt lên: cần qua 26,58–26,87\n\nHSG 10,1 (+2,02%) · KL 1,47× TB20  [Đại diện ngành]\n  Trạng thái: trên MA10, MA20; dưới MA50, MA200\n  Vùng xem: 10–10,3\n  Hành động: giữ được 10 → chờ xác nhận; thủng → đứng ngoài, vùng kế 9,7–9,98\n  Vượt lên: cần qua 10,35–10,62\n\nHDG 15,8 (−0,94%) · KL 1,55× TB20  [Đại diện ngành]\n  Trạng thái: trên MA50; dưới MA10, MA20, MA200\n  Vùng xem: 15,45–15,85\n  Hành động: giữ được 15,45 → chờ xác nhận; thủng → đứng ngoài, vùng kế 14,9–15,2\n  Vượt lên: cần qua 16,05\n\nIDC 33,9 (−4,51%) · KL 1,12× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 4 phiên dưới MA10\n  Vùng xem: 33,2–34,1\n  Hành động: giữ được 33,2 → chờ xác nhận; thủng → đứng ngoài, vùng kế 32,2–33,04\n  Vượt lên: cần qua 34,2–35,2\n\nDPM 17 (−2,58%) · KL 1,17× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200\n  Vùng xem: 16,95 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 16,95 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 16,65\n  Vượt lên: cần qua 17,35\n\nDCM 27,75 (−1,60%) · KL 1,05× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 13 phiên dưới MA10\n  Vùng xem: 27,15 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 27,15 → theo dõi tiếp; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 28\n\nVCG 12,9 (−4,44%) · KL 1,32× TB20  [Đại diện ngành]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200\n  Vùng xem: 12,9–13,15\n  Hành động: giữ được 12,9 → chờ xác nhận; thủng → đứng ngoài, chưa có vùng đỡ gần\n  Vượt lên: cần qua 13,5–13,62\n\nKBC 25,7 (−1,15%) · KL 1,08× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n  Vùng xem: 25,65–26,4\n  Hành động: giữ được 25,65 → chờ xác nhận; thủng → đứng ngoài, vùng kế 25–25,15\n  Vượt lên: cần qua 26,55–27\n\nGVR 27,35 (−2,84%) · KL 0,90× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 6 phiên dưới MA10\n  Vùng xem: 27,35–28,15\n  Hành động: giữ được 27,35 → chờ xác nhận; thủng → đứng ngoài, vùng kế 26,4–26,48\n  Vượt lên: cần qua 28,21\n\nCMG 21,1 (−6,64%) · KL 1,07× TB20  [Đại diện ngành]\n  Trạng thái: trên MA20, MA50; dưới MA10, MA200\n  Vùng xem: 20,5 (dưới giá)\n  Hành động: chờ giá về vùng, giữ được 20,5 → theo dõi tiếp; thủng → đứng ngoài, vùng kế 20,05\n  Vượt lên: cần qua 21,25–21,5\n\nCTD 65 (−2,40%) · KL 0,77× TB20  [Đại diện ngành]\n  Trạng thái: ở đáy 20 phiên, dưới cả MA10, 20, 50, 200, 2 phiên dưới MA10\n  Vùng xem: 64,3–66\n  Hành động: giữ được 64,3 → chờ xác nhận; thủng → đứng ngoài, vùng kế 62,42–64,2\n  Vượt lên: cần qua 66,38\n\nANV 17,3 (+0,29%) · KL 1,27× TB20  [Đại diện ngành]\n  Trạng thái: trên MA10, MA20, MA50; dưới MA200\n  Vùng xem: 17,07–17,31\n  Hành động: giữ được 17,07 → chờ xác nhận; thủng → đứng ngoài, vùng kế 16,55–16,84\n  Vượt lên: cần qua 17,58\n\nVTP 41 (−3,53%) · KL 0,79× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200\n  Vùng xem: 41\n  Hành động: giữ được 41 → chờ xác nhận; thủng → đứng ngoài, vùng kế 39,3–40,2\n  Vượt lên: cần qua 42,9–43,4\n\nCTR 57,8 (−2,20%) · KL 0,91× TB20  [Đại diện ngành]\n  Trạng thái: dưới cả MA10, 20, 50, 200, 3 phiên dưới MA10\n  Vùng xem: 56,7–58,4\n  Hành động: giữ được 56,7 → chờ xác nhận; thủng → đứng ngoài, vùng kế 55,8\n  Vượt lên: cần qua 60,9–62"
+     }
+    ],
+    "tiktok": []
+   }
   }
  ],
  "viet_lai": [],
@@ -6140,17 +6910,15 @@
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "so_luot": 2,
-  "token_vao": 135954,
-  "token_ra": 22622,
+  "so_luot": 1,
+  "token_vao": 4128,
+  "token_ra": 656,
   "nhat_ky": [
-   "08:21:38 gemini-3.1-pro-preview 0s — HTTP 429: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
-   "08:21:47 gemini-3.8-flash 1s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
-   "08:23:03 gemini-3.8-flash 56s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
-   "08:28:39 gemini-3.8-flash 296s — ok, ra 19307 token",
-   "08:33:40 gemini-3.8-flash 301s — ok, ra 3315 token"
+   "10:58:02 gemini-3.8-flash 3s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "10:58:27 gemini-3.8-flash 5s — HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } } ",
+   "11:00:25 gemini-3.8-flash 78s — ok, ra 656 token"
   ]
  },
- "xong_luc": "2026-12-21T15:33+07:00",
- "chay_giay": 748
+ "xong_luc": "2026-12-21T18:00+07:00",
+ "chay_giay": 160
 }

@@ -1,7 +1,7 @@
 name: NSI Daily Market
 
 # Đồng hồ ảo (Cloudflare Worker nsi-dong-ho) gọi workflow_dispatch:
-#   15:20 VN  che_do=chay → chờ VNDirect công bố đủ phiên (tối đa 25') → FACT → Gemini 2 cách → out/daily/
+#   15:20 VN  che_do=chay → chờ VNDirect công bố đủ phiên (tối đa 25') → FACT → gạch ý bằng code + điểm chính Gemini → out/daily/
 #   16:00 VN  che_do=gac  → hôm nay chưa có bản thì chạy lại
 # Trang quản trị /daily gọi che_do=viet_lai kèm view anh Sơn gõ.
 # Cron dưới đây chỉ là DỰ PHÒNG khi đồng hồ ảo chết (GitHub cron trễ tùy hứng).
@@ -49,7 +49,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PYTHONUNBUFFERED: "1"
           GEMINI_RPM: "8"
-          DAILY_THINKING: "medium"
+          DAILY_THINKING: "low"
           NSI_THRESHOLDS_URL: ${{ secrets.NSI_THRESHOLDS_URL }}
           NSI_PORTFOLIO_URL: ${{ secrets.NSI_PORTFOLIO_URL }}
           CHE_DO: ${{ github.event.inputs.che_do }}
@@ -64,33 +64,6 @@ jobs:
             viet_lai) python -m daily.run_daily --viet-lai ;;
             *)        python -m daily.run_daily ;;
           esac
-      # ---- Slide video (Sơn chốt 13/10/2026): brief cho Claude + PPT nháp từ bản Gemini, không gọi AI.
-      #      Lỗi ở đây không làm hỏng bản daily (continue-on-error).
-      - uses: actions/setup-node@v4
-        if: github.event.inputs.che_do != 'dry'
-        continue-on-error: true
-        with:
-          node-version: "20"
-      - name: Brief cho Claude + PPT nháp
-        if: github.event.inputs.che_do != 'dry'
-        continue-on-error: true
-        env:
-          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-        run: |
-          (cd slides && npm install --no-audit --no-fund --loglevel=error)
-          python -m slides.brief
-          python -m slides.make
-      - name: Giữ PPT trong Artifacts (dự phòng khi chưa có KV)
-        if: github.event.inputs.che_do != 'dry'
-        continue-on-error: true
-        uses: actions/upload-artifact@v4
-        with:
-          name: ppt-nhap
-          path: .cache/slides/*/*.pptx
-          retention-days: 7
-          if-no-files-found: ignore
       - name: Giữ kho nến cho lần sau
         if: always()
         uses: actions/cache/save@v4

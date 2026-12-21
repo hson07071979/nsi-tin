@@ -1,7 +1,7 @@
 """Kiểm offline cho NSI Daily Market (không gọi mạng)."""
 from datetime import date, timedelta
 
-from daily import ai, forecast, prompts, tech
+from daily import forecast, gach_y, prompts, tech
 
 
 def _bars(n=260, start=100.0, step=0.1):
@@ -54,14 +54,6 @@ def test_forecast_thung_sai():
     assert rows[0]["ket_qua"] == "SAI"
 
 
-def test_check_script_flags():
-    sc = {"phan": [{"ten": "a", "loi_thoai": "mốc này chắc chắn sẽ giữ, anh chị nên mua ngay ở 27"}], "tiktok": []}
-    loi = ai.check_script(sc)
-    assert any("ngắn" in x for x in loi) and any("cụm cấm" in x for x in loi) and any("TikTok" in x for x in loi)
-    ok = {"phan": [{"ten": "a", "loi_thoai": "khối ngoại bán ra mạnh. " * 700}], "tiktok": [{}, {}, {}]}
-    assert ai.check_script(ok) == []
-
-
 def test_compact_has_no_key_collision():
     a = tech.analyse(_bars(), _bars())
     facts = {"ngay": "2026-10-12", "vnindex": {"dong_cua": 1, "ky_thuat": a},
@@ -69,16 +61,6 @@ def test_compact_has_no_key_collision():
     fc = prompts.compact(facts)
     row = fc["ma_theo_nhom"]["Chứng khoán"][0]
     assert row["ma"] == "SSI" and "duong_ma" in row
-    assert prompts.prompt_mot_luot(fc, {}) and prompts.prompt_viet_lai(fc, {}, "bank yếu", None)
-
-
-def test_lam_sach():
-    sc = {"phan": [{"ten": "a", "loi_thoai": "gấp 1,3 lần TB20 (FACT). sổ dự báo hôm qua. SL ở 27"}],
-          "tiktok": [{"loi_thoai": "trong dữ liệu FACT có 3 số"}]}
-    out = ai.lam_sach(sc)
-    t = out["phan"][0]["loi_thoai"]
-    assert "TB20" not in t and "FACT" not in t and "SL ở 27" in t and t.startswith("Gấp")
-    assert "FACT" not in out["tiktok"][0]["loi_thoai"]
 
 
 def test_ghi_khong_de_latest(tmp_path, monkeypatch):
@@ -89,30 +71,6 @@ def test_ghi_khong_de_latest(tmp_path, monkeypatch):
     import json
     assert json.loads((tmp_path / "latest.json").read_text())["ngay"] == "2026-10-12"
     assert len(json.loads((tmp_path / "index.json").read_text())) == 2
-
-
-def test_khong_ai_va_uu_tien(monkeypatch):
-    """Gemini chết hẳn → vẫn có bản phân tích số liệu (UT1), không có lời thoại."""
-    import json as _j
-    from pathlib import Path
-    from daily import khong_ai
-    a = tech.analyse(_bars(), _bars(), is_index=True)
-    s = tech.analyse(_bars(), _bars())
-    facts = {"ngay": "2026-10-12", "vnindex": {"dong_cua": a["dong_cua"], "diem": -5, "pct": -0.3, "ky_thuat": a},
-             "breadth_hose": {"tang": 100, "giam": 200, "dung": 50, "tran": 1, "san": 2},
-             "thanh_khoan_hose": {"gt_khop": 10000, "khop_so_tb20": 0.8}, "khoi_ngoai": {"phien": {"rong": -500}},
-             "dong_gop_diem": {"am": [{"ma": "VIC", "diem": -3}], "duong": [], "nhom_vin": -3, "phan_con_lai": -2},
-             "ma": [{"ma": "SSI", "nhom": "Chứng khoán", **s}], "the_gioi": {}, "nganh": []}
-    pt = khong_ai.phan_tich(facts)
-    assert pt["ky_thuat_chi_so"]["moc_chinh"] and pt["nganh"][0]["ma"][0]["ma"] == "SSI"
-    _j.dumps(pt, ensure_ascii=False)
-
-    def chet():
-        raise ai.GeminiError("thiếu GEMINI_API_KEY")
-    monkeypatch.setattr(ai, "new_client", chet)
-    ket, meta = ai.chay_hai_ban({"ngay": "2026-10-12"}, {}, facts=facts)
-    assert any(b["cach"] == "so_lieu_khong_ai" and b["phan_tich"] for b in ket)
-    assert not any((b.get("script") or {}).get("phan") for b in ket)
 
 
 def test_bb_fallback_khi_khong_co_vung():
@@ -130,11 +88,7 @@ def test_bb_fallback_khi_khong_co_vung():
     assert sup == [vung] and dung["ho_tro"] is False and dung["khang_cu"] is True
     # bollinger chạy được với lịch sử ngắn
     assert tech.bollinger([float(x) for x in range(30)]) is not None
-    # prompt và bản không AI nói đúng là mốc động
-    from daily.khong_ai import _ma_row
-    r = {"ma": "XYZ", "dong_cua": 104.0, "ho_tro_gan": sup, "khang_cu_gan": res, "ma20": 100.0, "so_ma20_pct": 4}
-    row = _ma_row(r)
-    assert row["muc_tieu"] == 110.0 and "mốc động" in row["cau_truc"]
+
 
 
 def test_tin_tho_du_phong_ban_tin_sang():
@@ -155,43 +109,50 @@ def test_tin_tho_du_phong_ban_tin_sang():
     assert tab["tin_tho"] and "429" in tab["loi"]
 
 
-def test_loi_thoai_do_model_tot_nhat_viet(monkeypatch):
-    """13/10: phân tích → model tốt thứ 2; lời thoại → model tốt nhất; model tốt hết lượt → dự phòng + cảnh báo."""
-    from daily import ai as A
+# ------------------------------------------------------------------ dạng gạch ý (21/12/2026)
+def _facts():
+    a, s = tech.analyse(_bars(), _bars(), is_index=True), tech.analyse(_bars(), _bars())
+    v = lambda tu, den: {"tu": tu, "den": den, "gia": tu, "do_manh": 5, "cham": 3, "nguon": ["đáy cũ"], "cach_pct": 1}
+    hpg = {**s, "ma": "HPG", "nhom": "Thép", "dong_cua": 19.35, "pct_phien": -2.27, "kl_x_tb20": 1.27, "gt_khop": 369,
+           "vung_dang_test": v(19.35, 19.85), "ho_tro_gan": [v(12.0, 12.5)], "khang_cu_gan": [v(20.05, 20.65)]}
+    return {"ngay": "2026-12-21", "vnindex": {"dong_cua": a["dong_cua"], "pct": -1.5, "thap": 1, "cao": 2, "ky_thuat": a},
+            "ma": [hpg, {**hpg, "ma": "PVT", "nhom": "Đang cầm"}], "ma_nsi": {"dang_cam": ["PVT"], "watchlist": ["HPG", "ZZZ"]},
+            "nganh": [{"nganh": n, "pct": p, "tang": 1, "giam": 2} for n, p in (("A", 1.0), ("B", -2.0))]}
 
-    def lam(het_tot: bool):
-        g = A.GeminiDaily.__new__(A.GeminiDaily)
-        g.models = ["gemini-3.1-pro-preview", "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash",
-                    "gemini-3.8-flash-lite"]
-        g.chet, g.nhat_ky, g.han, g.bi_429, g.calls, g.tokens_in, g.tokens_out = set(), [], None, 0, 0, 0, 0
-        goi = []
 
-        def fake_json(system, prompt, *, temperature=0.4, max_out=8192, models=None):
-            ds = [m for m in (models or g.models) if m not in g.chet]
-            if het_tot:
-                for m in ("gemini-3.1-pro-preview", "gemini-3.8-flash", "gemini-3.7-flash"):
-                    g.chet.add(m)
-                ds = [m for m in ds if m not in g.chet]
-            if not ds:
-                raise A.GeminiError("hết lượt")
-            goi.append(ds[0])
-            if len(goi) == 1:
-                return {"_model": ds[0], "signature": 1, "ky_thuat_chi_so": 1, "regime": 1, "nganh": [1],
-                        "luan_diem_chinh": [1], "phien_toi": 1}
-            return {"_model": ds[0], "phan": [{"ten": "Hook", "loi_thoai": "chữ " * 3100}], "tiktok": [{}, {}, {}]}
-        g.json = fake_json
-        return g, goi
+def test_the_ma_dung_mau_4_o():
+    k = gach_y.dung(_facts(), {}, [])
+    t = {x["ma"]: x for x in k["ma"]}
+    assert t["HPG"]["vung_xem"] == "19,35–19,85" and t["HPG"]["vuot_len"] == "cần qua 20,05–20,65"
+    assert t["HPG"]["hanh_dong"] == "giữ được 19,35 → chờ xác nhận; thủng → đứng ngoài, chưa có vùng đỡ gần"   # vùng 12 quá xa
+    assert t["PVT"]["nguon"][0] == "Đang cầm" and "kế hoạch hệ thống" in t["PVT"]["hanh_dong"]
+    assert {d["doi_tuong"] for d in k["du_bao_moi"]} >= {"HPG"}
 
-    g, goi = lam(False)
-    monkeypatch.setattr(A, "new_client", lambda: g)
-    ket, _ = A.chay_hai_ban({"ngay": "2026-10-13"}, {}, cach=["cach_2_buoc"])
-    assert goi[0] == "gemini-3.7-flash"                   # phân tích: model tốt thứ 2
-    assert goi[1] == "gemini-3.1-pro-preview"             # lời thoại: tầng tốt (pro → 3.8 → 3.7)
-    assert ket[0]["model_loi_thoai"] == goi[1] and not any("dự phòng" in x for x in ket[0]["loi"])
 
-    g, goi = lam(True)
-    monkeypatch.setattr(A, "new_client", lambda: g)
-    ket, _ = A.chay_hai_ban({"ngay": "2026-10-13"}, {}, cach=["cach_2_buoc", "cach_1_luot"])
-    assert ket[0]["model_loi_thoai"] == "gemini-3.6-flash"
-    assert any("dự phòng" in x for x in ket[0]["loi"])
-    assert len(ket) == 1                                   # hết model tốt → không chạy bản 2 bằng model kém
+def test_cham_moc_mot_dong():
+    r = dict(doi_tuong="VHM", loai="giu", moc=54.36, gia_luc_dong=53.4, ket_qua="SAI")
+    assert gach_y.cham([r], {}) == ["VHM giữ 54,36 → đóng 53,4 · SAI"]
+
+
+def test_ai_bia_so_bi_bo_va_503_van_co_ban():
+    from tin.gemini import GeminiError
+
+    class G:
+        models, han = ["m"], None
+
+        def __init__(self, tra):
+            self.tra, self.n = tra, 0
+
+        def json(self, *a, **k):
+            self.n += 1
+            if isinstance(self.tra, Exception):
+                raise self.tra
+            return dict(self.tra, _model="m")
+    f = _facts()
+    k = gach_y.dung(f, {}, [])
+    m, loi = gach_y.them_ai(k, f, G({"diem_chinh": ["HPG đứng ngay 19,35", "Thép yếu hơn chỉ số", "Sẽ về 1.500", "nên mua HPG"], "nganh": {"Thép": "HPG yếu"}}))
+    assert m == "m" and not loi and k["diem_chinh"] == ["HPG đứng ngay 19,35", "Thép yếu hơn chỉ số"] and len(k["da_bo"]) == 2
+    k, g, nghi = gach_y.dung(f, {}, []), G(GeminiError("HTTP 503")), []
+    m, loi = gach_y.them_ai(k, f, g, nghi=nghi.append)
+    assert m is None and g.n == 2 and nghi == [180] and loi            # quá tải → nghỉ 3 phút, đi lại một vòng
+    assert any(p["ten"] == "Mã đang cầm" for p in gach_y.phan_chu(k))  # AI chết vẫn đủ phần code

@@ -167,6 +167,9 @@ def world(items: list[dict]) -> dict[str, dict]:
             return it["key"], {"ten": it["ten"], "thieu": True}
         s = y["series"]
         last = y["gia"]
+        # 21/12/2026: Yahoo trả giá "hiện tại" của quặng sắt từ 08/2021 (161,91 thay vì ~90) → giá quá 7 ngày thì coi như thiếu
+        if str(y["luc"])[:10] < days_ago(date.today(), 7):
+            return it["key"], {"ten": it["ten"], "thieu": True, "ly_do": f"giá cũ từ {str(y['luc'])[:10]}"}
 
         def chg(n):
             if len(s) <= n:

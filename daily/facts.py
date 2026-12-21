@@ -176,6 +176,15 @@ def collect(today: date, cfg: dict, log: list[str]) -> dict:
     ly_do: list[str] = []
     noi_bat = _notable(prices, fstocks, pts, {m for m, _ in bk}, cfg.get("ma_noi_bat_toi_da", 10))
     syms = bk + [(m, sector.get(m, "Khác") + " (nổi bật hôm nay)") for m in noi_bat]
+    # 21/12/2026 (Sơn chốt): Daily không còn là kịch bản công khai mà là bảng rà riêng → kèm mã hệ thống đang cầm + watchlist
+    nsi_day = nsi_context.load() or {}
+    dang_cam = sorted(set(nsi_day.get("dang_cam") or []) | set(nsi_day.get("he_thong_dang_cam") or []))
+    da_co = {m for m, _ in syms}
+    for ds, ten in ((dang_cam, "Đang cầm"), (nsi_day.get("watchlist") or [], "Watchlist")):
+        for m in ds:
+            if m not in da_co:
+                syms.append((m, ten))
+                da_co.add(m)
     link = cfg.get("link_chi_tiet_ma", "/index.html?ma={ma}#bieudo")
     pi_ma = sources.prop_stocks(t) if tu_doanh.get("la_phien_hom_nay") else {}
     ma_rows = []
@@ -205,9 +214,7 @@ def collect(today: date, cfg: dict, log: list[str]) -> dict:
     # ---- liên thị trường + nsi-tin + đèn NSI
     the_gioi = sources.world(cfg["the_gioi"])
     tin_sang = _nsi_tin(t)
-    # Bản Daily là kịch bản CÔNG KHAI (YouTube): chỉ mang ĐÈN thị trường sang, không mang mã đang cầm /
-    # watchlist / bảng theo dõi cửa V của hệ thống (11/11/2026).
-    nsi = {k: v for k, v in (nsi_context.load() or {}).items() if k.startswith("den_") or k == "asof"}
+    nsi = {k: v for k, v in nsi_day.items() if k.startswith("den_") or k == "asof"}
 
     return {
         "ngay": t, "luc_lay": s0.get("time"),
@@ -225,6 +232,7 @@ def collect(today: date, cfg: dict, log: list[str]) -> dict:
         "the_gioi": the_gioi, "khong_co_nguon": cfg.get("khong_co_nguon_mien_phi", []),
         "ban_tin_sang": tin_sang, "den_nsi": nsi,
         "thieu_du_lieu": thieu,
+        "ma_nsi": {"dang_cam": dang_cam, "watchlist": nsi_day.get("watchlist") or []},
     }
 
 

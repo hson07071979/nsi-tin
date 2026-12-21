@@ -3,7 +3,7 @@
 python -m daily.run_daily                 chạy thật (đồng hồ ảo gọi 15:20)
 python -m daily.run_daily --gac           gác: hôm nay đã có bản đạt/một phần thì thoát
 python -m daily.run_daily --dry           cào + dựng FACT + dựng prompt, không gọi AI
-python -m daily.run_daily --viet-lai      đọc view ở biến DAILY_VIEW (hoặc --view "...") → THESIS CHECK + viết lại
+python -m daily.run_daily --viet-lai      đọc view ở biến DAILY_VIEW (hoặc --view "...") → kiểm từng ý bằng số liệu + điểm chính mới
 
 Ra: out/daily/<ngày>.json, out/daily/latest.json, out/daily/index.json, data/daily/so_du_bao.json
 """
@@ -115,46 +115,42 @@ def chay(a, cfg: dict) -> int:
         "so_du_bao": so, "ban": [], "viet_lai": (cur or {}).get("viet_lai", []) if cur and cur.get("ngay") == today else [],
         "trang_thai_chay": "dang_chay",
     }
+    print("3) Gạch ý (code) + điểm chính (Gemini)")
+    from . import gach_y as G  # noqa: PLC0415
+    k = G.dung(fct, so, vua_cham or so["vua_cham_hom_nay"])
+    model, loi, meta = None, [], {}
     if a.dry:
         res["trang_thai_chay"] = "dry"
-        res["kich_thuoc_prompt_ky_tu"] = {"phan_tich": len(prompts.prompt_phan_tich(fc, so)),
-                                          "mot_luot": len(prompts.prompt_mot_luot(fc, so))}
     else:
-        from tin.gemini import GeminiError  # noqa: PLC0415
         from . import ai  # noqa: PLC0415
-        print("3) Gemini: hai cách chạy")
         try:
-            ban, meta = ai.chay_hai_ban(fc, so, cfg.get("ai_phut_toi_da", 32), cfg.get("cach_chay"), facts=fct)
-            res["ban"], res["ai"] = ban, meta
-            # chạy lại trong ngày (gác/bấm tay) thì thay dòng sổ của lần trước, không cộng dồn
-            so_rows[:] = [r for r in so_rows if not (r.get("ngay_ghi") == today and r.get("ban") in ("cach_2_buoc", "cach_1_luot", "so_lieu_khong_ai"))]
-            for b in ban:
-                forecast.add(so_rows, today, (b.get("phan_tich") or {}).get("du_bao_moi"), b["cach"])
-            ok = [b for b in ban if (b.get("script") or {}).get("phan")]
-            sach = [b for b in ok if not b.get("loi")]
-            co_pt = [b for b in ban if b.get("phan_tich")]
-            res["trang_thai_chay"] = ("dat" if sach and len(sach) == len(ban) else "mot_phan" if ok
-                                      else "chi_so_lieu" if co_pt else "loi_ai")
-        except GeminiError as e:
-            res["ai"] = {"loi": str(e)[:300]}
-            res["trang_thai_chay"] = "loi_ai"
-        except Exception as e:  # noqa: BLE001 — lỗi lạ vẫn phải ghi ra trang, không im lặng
-            res["ai"] = {"loi": f"{type(e).__name__}: {str(e)[:300]}"}
-            res["trang_thai_chay"] = "loi_ai"
-    # chạy lại trong ngày mà AI hỏng thì GIỮ bản tốt đã có, chỉ ghi chú lỗi của lần chạy lại
-    if res["trang_thai_chay"] == "loi_ai" and cur and cur.get("ngay") == today and \
-            any((b.get("script") or {}).get("phan") for b in cur.get("ban") or []):
-        loi_moi = res.get("ai")
-        res["ban"], res["trang_thai_chay"] = cur["ban"], cur.get("trang_thai_chay", "mot_phan")
-        res["ai"] = cur.get("ai")
-        res["lan_chay_lai_loi"] = {"luc": iso(now_vn()), "ai": loi_moi}
+            g = ai.new_client()
+            g.han = time.time() + cfg.get("ai_phut_toi_da", 20) * 60
+            g.muc_nghi = "low"
+            model, loi = G.them_ai(k, fct, g)
+            meta = {"models": g.models, "so_luot": g.calls, "token_vao": g.tokens_in, "token_ra": g.tokens_out, "nhat_ky": g.nhat_ky[-30:]}
+        except Exception as e:  # noqa: BLE001 — AI hỏng kiểu gì thì phần code vẫn phải lên trang
+            loi = [f"Chưa có phần điểm chính của AI, các phần còn lại đủ ({type(e).__name__}: {str(e)[:200]})"]
+        cu = next((b for b in (cur or {}).get("ban") or [] if (b.get("gach_y") or {}).get("diem_chinh")), None)
+        if not model and cu:                  # chạy lại mà AI hỏng thì giữ điểm chính của lần trước trong ngày
+            k["diem_chinh"], k["y_nganh"], model, loi = cu["gach_y"]["diem_chinh"], cu["gach_y"].get("y_nganh") or {}, cu.get("model"), []
+        res["trang_thai_chay"] = "dat" if model else "chi_so_lieu"
+        for x in loi:
+            print(f"::warning::{x}")
+    res["ai"] = meta
+    res["ban"] = [{"cach": "gach_y", "nhan": "Bản gạch ý", "model": model, "loi": loi, "gach_y": k, "facts_chu": G.van_ban(k, fct),
+                   "script": {"tieu_de_youtube": f"Rà phiên {today[8:10]}/{today[5:7]}", "phan": G.phan_chu(k), "tiktok": []}}]
+    if not a.dry:
+        # chạy lại trong ngày (gác/bấm tay) thì thay dòng sổ của lần trước, không cộng dồn
+        so_rows[:] = [r for r in so_rows if not (r.get("ngay_ghi") == today and r.get("ban") != "viet_lai")]
+        forecast.add(so_rows, today, k["du_bao_moi"], "gach_y")
     forecast.save(so_rows)
     res["so_du_bao"]["vua_cham_hom_nay"] = vua_cham or res["so_du_bao"]["vua_cham_hom_nay"]
     res["xong_luc"] = iso(now_vn())
     res["chay_giay"] = round(time.time() - t0)
     _ghi(today, res)
     print(json.dumps({k: res.get(k) for k in ("trang_thai_chay", "xong_luc", "chay_giay")}, ensure_ascii=False))
-    return 0 if res["trang_thai_chay"] in ("dat", "mot_phan", "dry", "khong_phien") else 2
+    return 0 if res["trang_thai_chay"] in ("dat", "chi_so_lieu", "dry", "khong_phien") else 2
 
 
 def viet_lai(a, cfg: dict) -> int:
@@ -169,16 +165,16 @@ def viet_lai(a, cfg: dict) -> int:
         return 2
     today = cur["ngay"]
     from . import ai  # noqa: PLC0415
-    pt_cu = next((b.get("phan_tich") for b in cur.get("ban", []) if b.get("cach") == "cach_2_buoc"), None)
-    kq, meta = ai.viet_lai(cur["fc"], cur.get("so_du_bao") or {}, view, pt_cu)
-    so_rows = forecast.load()
-    forecast.add(so_rows, today, kq.get("du_bao_moi"), "viet_lai")
-    forecast.save(so_rows)
+    b = next((b for b in cur.get("ban", []) if b.get("gach_y")), None)
+    if not b:
+        print("Bản này theo khuôn cũ (trước 22/12/2026), không rà lại được.")
+        return 2
+    kq, meta = ai.viet_lai(b["gach_y"], b["facts_chu"], view)
     cur.setdefault("viet_lai", []).append({"luc": iso(now_vn()), "view": view[:2500], "ket_qua": kq, "ai": meta})
     cur["viet_lai"] = cur["viet_lai"][-10:]
     _ghi(today, cur) if today == now_vn().date().isoformat() else write_json(OUT / f"{today}.json", cur)
     print(json.dumps({"viet_lai": "xong", "loi": kq.get("loi")}, ensure_ascii=False))
-    return 0 if (kq.get("script") or {}).get("phan") else 2
+    return 0 if kq.get("diem_chinh") else 2
 
 
 def main(argv=None) -> int:

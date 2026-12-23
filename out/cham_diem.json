@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-22T21:51+07:00",
+ "cap_nhat": "2026-12-23T07:08+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1149,
+   "n": 1164,
    "ty_le_dung": 43.0
   },
   "phe_than_trong": {
-   "n": 775,
+   "n": 786,
    "ty_le_dung": 57.0
   },
   "phe_vi_mo": {
-   "n": 987,
+   "n": 1003,
    "ty_le_dung": 48.9
   },
   "tab_web": {
-   "n": 1459,
-   "ty_le_dung": 48.2
+   "n": 1484,
+   "ty_le_dung": 48.0
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1534,
-   "ty_le_dung": 48.3
+   "n": 1559,
+   "ty_le_dung": 48.2
   },
   "xac_minh_da_xac_minh": {
-   "n": 1495,
-   "ty_le_dung": 48.3
+   "n": 1520,
+   "ty_le_dung": 48.2
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,430 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Moody’s đồng loạt nâng xếp hạng tín nhiệm 8 ngân hàng Việt Nam",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "SSB",
-   "du_bao": 1,
-   "vuot_t0": -1.16,
-   "vuot_t4": -8.79,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Lợi suất trái phiếu Mỹ 10 năm vượt 5%, USD chạm đỉnh 21 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "PVS",
-   "du_bao": 1,
-   "vuot_t0": 0.38,
-   "vuot_t4": -0.94,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "VN-Index phục hồi hơn 23 điểm phiên 1/12 nhờ nhóm Ngân hàng và VinGroup",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -1.47,
-   "vuot_t4": -1.5,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "VN-Index phục hồi hơn 23 điểm phiên 1/12 nhờ nhóm Ngân hàng và VinGroup",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": 0.67,
-   "vuot_t4": 2.61,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "VN-Index phục hồi hơn 23 điểm phiên 1/12 nhờ nhóm Ngân hàng và VinGroup",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": 0.38,
-   "vuot_t4": -9.89,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Khối ngoại đảo chiều mua ròng nhẹ 41,7 tỷ đồng phiên 1/12",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -1.47,
-   "vuot_t4": -1.5,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Khối ngoại đảo chiều mua ròng nhẹ 41,7 tỷ đồng phiên 1/12",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.42,
-   "vuot_t4": 0.64,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Khối ngoại đảo chiều mua ròng nhẹ 41,7 tỷ đồng phiên 1/12",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VPB",
-   "du_bao": -1,
-   "vuot_t0": -2.52,
-   "vuot_t4": -2.86,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Định giá P/E VN-Index về vùng đáy lịch sử, chi phí vốn khó giảm nhanh",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": 0.38,
-   "vuot_t4": -9.89,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Định giá P/E VN-Index về vùng đáy lịch sử, chi phí vốn khó giảm nhanh",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -1.47,
-   "vuot_t4": -1.5,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "PMI ngành sản xuất Việt Nam tháng 11 tiếp tục duy trì đà tăng trưởng",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -0.85,
-   "vuot_t4": -0.98,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "PMI ngành sản xuất Việt Nam tháng 11 tiếp tục duy trì đà tăng trưởng",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "DCM",
-   "du_bao": 1,
-   "vuot_t0": 1.52,
-   "vuot_t4": -4.73,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "PMI ngành sản xuất Việt Nam tháng 11 tiếp tục duy trì đà tăng trưởng",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": 0.07,
-   "vuot_t4": 1.77,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Bộ Công Thương chuẩn bị điều chỉnh Quy hoạch điện VIII và bổ sung điện mặt trời",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": -1.51,
-   "vuot_t4": -0.67,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Bộ Công Thương chuẩn bị điều chỉnh Quy hoạch điện VIII và bổ sung điện mặt trời",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "NT2",
-   "du_bao": 1,
-   "vuot_t0": -1.12,
-   "vuot_t4": 2.4,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "4 doanh nghiệp Việt tham gia gói thầu 400 triệu USD đường sắt Bắc - Nam",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TED",
-   "du_bao": 1,
-   "vuot_t0": 0.38,
-   "vuot_t4": 1.98,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "4 doanh nghiệp Việt tham gia gói thầu 400 triệu USD đường sắt Bắc - Nam",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": 0.27,
-   "vuot_t4": -0.8,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "4 doanh nghiệp Việt tham gia gói thầu 400 triệu USD đường sắt Bắc - Nam",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "DPG",
-   "du_bao": 1,
-   "vuot_t0": -0.29,
-   "vuot_t4": -3.01,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Foxconn chi hơn 2.000 tỷ đồng mua 48 ha đất mở rộng tại Bắc Ninh",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "IDC",
-   "du_bao": 1,
-   "vuot_t0": 0.1,
-   "vuot_t4": 3.67,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-02",
-   "tab": "web",
-   "chu_de": "Foxconn chi hơn 2.000 tỷ đồng mua 48 ha đất mở rộng tại Bắc Ninh",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": -1.51,
-   "vuot_t4": -0.67,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "NHNN hoán đổi 2 tỷ USD pump 50 nghìn tỷ hỗ trợ liquidity",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": 0.25,
-   "vuot_t4": -0.84,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "NHNN hoán đổi 2 tỷ USD pump 50 nghìn tỷ hỗ trợ liquidity",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": 0.12,
-   "vuot_t4": -0.4,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng kỷ lục 1.500 tỷ phiên 2/12",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HDB",
-   "du_bao": -1,
-   "vuot_t0": 0.25,
-   "vuot_t4": -3.91,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng kỷ lục 1.500 tỷ phiên 2/12",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HPG",
-   "du_bao": -1,
-   "vuot_t0": 1.45,
-   "vuot_t4": -0.38,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "Tỷ giá trung tâm 25.700 đồng USD ngân hàng lập đỉnh 3 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VNINDEX",
-   "du_bao": -1,
-   "vuot_t4": 0.13,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-12-03",
    "tab": "web",
@@ -5129,6 +4705,431 @@
    "phe": {
     "lac_quan": true,
     "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Mỹ - Việt ký Tuyên bố chung Hiệp định Thương mại đối ứng",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 0.6,
+   "vuot_t4": -2.38,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Mỹ - Việt ký Tuyên bố chung Hiệp định Thương mại đối ứng",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "MSH",
+   "du_bao": 1,
+   "vuot_t0": -2.86,
+   "vuot_t4": -4.17,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Mỹ - Việt ký Tuyên bố chung Hiệp định Thương mại đối ứng",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "ANV",
+   "du_bao": -1,
+   "vuot_t0": 2.95,
+   "vuot_t4": 4.1,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Khối ngoại đảo chiều mua ròng, FPT được gom mạnh 10 phiên",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": -1.86,
+   "vuot_t4": 0.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Khối ngoại đảo chiều mua ròng, FPT được gom mạnh 10 phiên",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": -0.85,
+   "vuot_t4": 3.65,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Tín dụng TP.HCM tăng 15,2%, áp lực cung ứng vốn ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": 0.26,
+   "vuot_t4": -1.31,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Tín dụng TP.HCM tăng 15,2%, áp lực cung ứng vốn ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -0.91,
+   "vuot_t4": -2.25,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Tín dụng TP.HCM tăng 15,2%, áp lực cung ứng vốn ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": -0.85,
+   "vuot_t4": 3.65,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Áp lực trái phiếu doanh nghiệp đáo hạn 229.000 tỷ năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "NVL",
+   "du_bao": -1,
+   "vuot_t0": 0.4,
+   "vuot_t4": 1.38,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Áp lực trái phiếu doanh nghiệp đáo hạn 229.000 tỷ năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "DIG",
+   "du_bao": -1,
+   "vuot_t0": 1.11,
+   "vuot_t4": -2.03,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Áp lực trái phiếu doanh nghiệp đáo hạn 229.000 tỷ năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "KDH",
+   "du_bao": 1,
+   "vuot_t0": 0.1,
+   "vuot_t4": -2.94,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "HOSE công bố phân bảng Prime và Standard từ 28/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": -1.86,
+   "vuot_t4": 0.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "HOSE công bố phân bảng Prime và Standard từ 28/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 0.6,
+   "vuot_t4": -2.38,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "HOSE công bố phân bảng Prime và Standard từ 28/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "GVR",
+   "du_bao": -1,
+   "vuot_t0": 0.81,
+   "vuot_t4": -1.53,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Lập trường thắt chặt của Fed nâng giá trị đồng USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": 0.1,
+   "vuot_t4": 0.76,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Lập trường thắt chặt của Fed nâng giá trị đồng USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -1.63,
+   "vuot_t4": -5.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Dòng tiền tập trung midcap và penny, VN-Index giằng co",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": -1.86,
+   "vuot_t4": 0.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Dòng tiền tập trung midcap và penny, VN-Index giằng co",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIC",
+   "du_bao": -1,
+   "vuot_t0": 1.13,
+   "vuot_t4": 3.42,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "THACO đề xuất dự án công nghiệp nặng 4,8 tỷ USD tại Đà Nẵng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.65,
+   "vuot_t4": -1.6,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "THACO đề xuất dự án công nghiệp nặng 4,8 tỷ USD tại Đà Nẵng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 0.6,
+   "vuot_t4": -2.38,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Việt Nam đề nghị Citigroup tư vấn phát hành trái phiếu quốc tế",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": 1.11,
+   "vuot_t4": -1.43,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Tự doanh CTCK xả ròng GMD, giao dịch ngân hàng thỏa thuận lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "GMD",
+   "du_bao": -1,
+   "vuot_t0": 0.6,
+   "vuot_t4": -2.38,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Tự doanh CTCK xả ròng GMD, giao dịch ngân hàng thỏa thuận lớn",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "LPB",
+   "du_bao": -1,
+   "vuot_t0": 1.58,
+   "vuot_t4": -1.04,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Giá vàng trong nước và thế giới đồng loạt giảm sâu",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "PNJ",
+   "du_bao": 1,
+   "vuot_t0": 7.08,
+   "vuot_t4": 3.12,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-16",
+   "tab": "web",
+   "chu_de": "Cổ phiếu DCL giảm sàn 19 phiên liên tiếp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DCL",
+   "du_bao": -1,
+   "vuot_t0": -6.54,
+   "vuot_t4": -5.14,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
     "vi_mo": true
    }
   }

@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-23T21:42+07:00",
+ "cap_nhat": "2026-12-24T07:07+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1164,
-   "ty_le_dung": 43.0
+   "n": 1182,
+   "ty_le_dung": 42.6
   },
   "phe_than_trong": {
-   "n": 786,
-   "ty_le_dung": 57.0
+   "n": 799,
+   "ty_le_dung": 57.2
   },
   "phe_vi_mo": {
-   "n": 1003,
-   "ty_le_dung": 48.9
+   "n": 1019,
+   "ty_le_dung": 48.8
   },
   "tab_web": {
-   "n": 1484,
-   "ty_le_dung": 48.0
+   "n": 1510,
+   "ty_le_dung": 47.9
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1559,
-   "ty_le_dung": 48.2
+   "n": 1585,
+   "ty_le_dung": 48.1
   },
   "xac_minh_da_xac_minh": {
-   "n": 1520,
-   "ty_le_dung": 48.2
+   "n": 1546,
+   "ty_le_dung": 48.1
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,447 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "Thuế hoãn nộp 125.000 tỷ đáo hạn gây áp lực thanh khoản",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "MSB",
-   "du_bao": -1,
-   "vuot_t0": 0.58,
-   "vuot_t4": 2.26,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "Thuế hoãn nộp 125.000 tỷ đáo hạn gây áp lực thanh khoản",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "SHB",
-   "du_bao": -1,
-   "vuot_t0": 1.2,
-   "vuot_t4": -1.11,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "Techcombank huy động 1.45 tỷ USD vay hợp vốn quốc tế",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": 0.25,
-   "vuot_t4": -0.84,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "Tỷ phú Phạm Nhật Vượng rót 1.9 tỷ USD vào VinFast",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VIC",
-   "du_bao": 1,
-   "vuot_t0": 0.48,
-   "vuot_t4": 2.94,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "UBCKNN áp dụng AI vào hệ thống giám sát chứng khoán",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VNINDEX",
-   "du_bao": 1,
-   "vuot_t4": 0.13,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "Lãnh đạo PNJ thừa nhận bế tắc thanh khoản thu đổi",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": -0.82,
-   "vuot_t4": -11.02,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "SHB niêm yết 229 triệu SGD trái phiếu quốc tế tại SGX",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "SHB",
-   "du_bao": 1,
-   "vuot_t0": 1.2,
-   "vuot_t4": -1.11,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "Hóa chất Đức Giang ra khỏi diện hạn chế giao dịch",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "DGC",
-   "du_bao": 1,
-   "vuot_t0": 3.16,
-   "vuot_t4": 1.07,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "MBS gợi ý danh mục 8 cổ phiếu tiềm năng tháng 12",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": 0.25,
-   "vuot_t4": -0.84,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "MBS gợi ý danh mục 8 cổ phiếu tiềm năng tháng 12",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": -5.58,
-   "vuot_t4": -6.91,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-03",
-   "tab": "web",
-   "chu_de": "MBS gợi ý danh mục 8 cổ phiếu tiềm năng tháng 12",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": -0.34,
-   "vuot_t4": -0.13,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "NHNN bơm ròng 152.000 tỷ đồng hỗ trợ thanh khoản",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": 1.31,
-   "vuot_t4": -1.11,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "NHNN bơm ròng 152.000 tỷ đồng hỗ trợ thanh khoản",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -0.43,
-   "vuot_t4": -2.52,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "Tỷ giá USD ngân hàng tăng kỷ lục, thu hẹp chênh lệch lãi suất",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": -0.59,
-   "vuot_t4": -1.35,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "Tỷ giá USD ngân hàng tăng kỷ lục, thu hẹp chênh lệch lãi suất",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "POW",
-   "du_bao": -1,
-   "vuot_t0": 0.58,
-   "vuot_t4": -1.35,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "Tỷ giá USD ngân hàng tăng kỷ lục, thu hẹp chênh lệch lãi suất",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "NKG",
-   "du_bao": 1,
-   "vuot_t0": -1.47,
-   "vuot_t4": -6.18,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "VN-Index mất 20 điểm, khối ngoại bán ròng gần 1.000 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": -0.59,
-   "vuot_t4": -1.35,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "VN-Index mất 20 điểm, khối ngoại bán ròng gần 1.000 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": 2.04,
-   "vuot_t4": 4.57,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "VN-Index mất 20 điểm, khối ngoại bán ròng gần 1.000 tỷ",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": 1.31,
-   "vuot_t4": -1.11,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "CPI tháng 11 giảm 1.41% nhờ giá xăng dầu hạ nhiệt",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": 0.98,
-   "vuot_t4": 1.37,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "CPI tháng 11 giảm 1.41% nhờ giá xăng dầu hạ nhiệt",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "MWG",
-   "du_bao": 1,
-   "vuot_t0": 1.78,
-   "vuot_t4": 3.39,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "Nhóm BĐS bị áp đảo: Vinhomes phản pháo tin đồn giãn tiến độ",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": -0.59,
-   "vuot_t4": -1.35,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "Nhóm BĐS bị áp đảo: Vinhomes phản pháo tin đồn giãn tiến độ",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "KDH",
-   "du_bao": -1,
-   "vuot_t0": 4.27,
-   "vuot_t4": -1.73,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "Kinh tế trưởng VinaCapital dự báo lãi suất giảm từ giữa 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": -1.09,
-   "vuot_t4": -0.85,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "Kinh tế trưởng VinaCapital dự báo lãi suất giảm từ giữa 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": 0.08,
-   "vuot_t4": -0.9,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-04",
-   "tab": "web",
-   "chu_de": "Đề xuất áp thuế 35% từ Mỹ rủi ro kéo giảm tăng trưởng GDP",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": -0.59,
-   "vuot_t4": -1.35,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
   {
    "ngay": "2026-12-04",
    "tab": "web",
@@ -5131,6 +4690,448 @@
     "lac_quan": null,
     "than_trong": true,
     "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "NHNN hoán đổi 1 tỷ USD bơm 24.500 tỷ đồng ngắn hạn hỗ trợ Tết",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.13,
+   "vuot_t4": -1.22,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "NHNN hoán đổi 1 tỷ USD bơm 24.500 tỷ đồng ngắn hạn hỗ trợ Tết",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.55,
+   "vuot_t4": -0.42,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Bộ Tài chính đề xuất giới hạn CTCK mua trái phiếu doanh nghiệp dưới 15%",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "ORS",
+   "du_bao": -1,
+   "vuot_t0": -0.18,
+   "vuot_t4": -2.6,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Bộ Tài chính đề xuất giới hạn CTCK mua trái phiếu doanh nghiệp dưới 15%",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -0.27,
+   "vuot_t4": -0.65,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Đồng USD lên đỉnh 21 tháng do kỳ vọng Fed giữ lãi suất cao",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "MSN",
+   "du_bao": -1,
+   "vuot_t0": -0.21,
+   "vuot_t4": -1.98,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Đồng USD lên đỉnh 21 tháng do kỳ vọng Fed giữ lãi suất cao",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "PVT",
+   "du_bao": -1,
+   "vuot_t0": 1.37,
+   "vuot_t4": 4.8,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Đồng USD lên đỉnh 21 tháng do kỳ vọng Fed giữ lãi suất cao",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "PAN",
+   "du_bao": 1,
+   "vuot_t0": -0.63,
+   "vuot_t4": -0.38,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Thanh khoản HOSE sụt giảm còn 12.300 tỷ, khối ngoại tiếp tục bán ròng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VCB",
+   "du_bao": -1,
+   "vuot_t0": -0.31,
+   "vuot_t4": -1.62,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Thanh khoản HOSE sụt giảm còn 12.300 tỷ, khối ngoại tiếp tục bán ròng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": 0.54,
+   "vuot_t4": 2.3,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Thanh khoản HOSE sụt giảm còn 12.300 tỷ, khối ngoại tiếp tục bán ròng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.13,
+   "vuot_t4": -1.22,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "NCB chào bán cổ phiếu riêng lẻ 33.000 tỷ đồng tăng vốn điều lệ",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NVB",
+   "du_bao": 1,
+   "vuot_t0": 9.36,
+   "vuot_t4": -3.33,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "BIDV hoàn tất trả cổ tức cổ phiếu, nâng vốn lên 91.754 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BID",
+   "du_bao": -1,
+   "vuot_t0": -0.07,
+   "vuot_t4": -2.56,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Danh mục cơ cấu ETF quý IV: NVL được mua mạnh, SHB và VCI bị xả",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "SHB",
+   "du_bao": -1,
+   "vuot_t0": 0.06,
+   "vuot_t4": 4.11,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Danh mục cơ cấu ETF quý IV: NVL được mua mạnh, SHB và VCI bị xả",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "ORS",
+   "du_bao": -1,
+   "vuot_t0": -0.18,
+   "vuot_t4": -2.6,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Đồng Nai cấp phép 2 dự án siêu đô thị tổng vốn 18,3 tỷ USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "SJS",
+   "du_bao": 1,
+   "vuot_t0": 1.01,
+   "vuot_t4": 3.92,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Đồng Nai cấp phép 2 dự án siêu đô thị tổng vốn 18,3 tỷ USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "IDC",
+   "du_bao": 1,
+   "vuot_t0": 0.26,
+   "vuot_t4": -1.36,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Bán lẻ năm 2027 chờ sóng mở rộng chuỗi của MWG và FRT",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "MWG",
+   "du_bao": 1,
+   "vuot_t0": -0.6,
+   "vuot_t4": -0.98,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Bán lẻ năm 2027 chờ sóng mở rộng chuỗi của MWG và FRT",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "PAN",
+   "du_bao": 1,
+   "vuot_t0": -0.63,
+   "vuot_t4": -0.38,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Bán lẻ năm 2027 chờ sóng mở rộng chuỗi của MWG và FRT",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "MSN",
+   "du_bao": 1,
+   "vuot_t0": -0.21,
+   "vuot_t4": -1.98,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Chính phủ quyết định giảm 30% thuế TNCN và TNDN cho hộ, DN nhỏ",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "TLG",
+   "du_bao": 1,
+   "vuot_t0": 0.36,
+   "vuot_t4": 0.61,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Chính phủ quyết định giảm 30% thuế TNCN và TNDN cho hộ, DN nhỏ",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "PAN",
+   "du_bao": 1,
+   "vuot_t0": -0.63,
+   "vuot_t4": -0.38,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Cổ phiếu ngành chứng khoán giảm 20% năm 2026, mở ra định giá rẻ",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "ORS",
+   "du_bao": -1,
+   "vuot_t0": -0.18,
+   "vuot_t4": -2.6,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "LG Innotek rót thêm hơn 900 triệu USD đầu tư vào Hải Phòng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 0.64,
+   "vuot_t4": -3.01,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Cổ phiếu DCL giảm sàn 20 phiên liên tiếp, giải trình lần thứ 3",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DCL",
+   "du_bao": -1,
+   "vuot_t0": -6.38,
+   "vuot_t4": -4.73,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Cổ phiếu DCL giảm sàn 20 phiên liên tiếp, giải trình lần thứ 3",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "GEE",
+   "du_bao": 1,
+   "vuot_t0": 1.17,
+   "vuot_t4": 1.41,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-17",
+   "tab": "web",
+   "chu_de": "Hòa Phát đóng tàu hàng 65.000 DWT phục vụ vận tải nguyên liệu",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": 0.54,
+   "vuot_t4": -1.89,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
    }
   }
  ],

@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-25T21:35+07:00",
+ "cap_nhat": "2026-12-26T07:09+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1199,
-   "ty_le_dung": 42.3
+   "n": 1220,
+   "ty_le_dung": 42.4
   },
   "phe_than_trong": {
-   "n": 812,
-   "ty_le_dung": 57.9
+   "n": 827,
+   "ty_le_dung": 58.3
   },
   "phe_vi_mo": {
-   "n": 1035,
-   "ty_le_dung": 49.2
+   "n": 1052,
+   "ty_le_dung": 49.5
   },
   "tab_web": {
-   "n": 1535,
-   "ty_le_dung": 48.1
+   "n": 1564,
+   "ty_le_dung": 48.3
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1610,
-   "ty_le_dung": 48.2
+   "n": 1639,
+   "ty_le_dung": 48.4
   },
   "xac_minh_da_xac_minh": {
-   "n": 1571,
-   "ty_le_dung": 48.2
+   "n": 1600,
+   "ty_le_dung": 48.4
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,499 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-12-05",
-   "tab": "web",
-   "chu_de": "Dự báo lợi nhuận Quý 4 ngành Dệt may giảm 11,4%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "MSH",
-   "du_bao": -1,
-   "vuot_t0": -0.6,
-   "vuot_t4": 1.55,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-05",
-   "tab": "web",
-   "chu_de": "Dự báo lợi nhuận Quý 4 ngành Dệt may giảm 11,4%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "TNG",
-   "du_bao": -1,
-   "vuot_t0": -1.15,
-   "vuot_t4": 0.6,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-05",
-   "tab": "web",
-   "chu_de": "Dự báo lợi nhuận Quý 4 ngành Dệt may giảm 11,4%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "VGT",
-   "du_bao": -1,
-   "vuot_t0": -1.76,
-   "vuot_t4": -1.9,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-05",
-   "tab": "web",
-   "chu_de": "Giá vàng vượt 3.700 USD/oz, SJC dao động mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": 0.96,
-   "vuot_t4": 1.67,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-05",
-   "tab": "web",
-   "chu_de": "Hà Nội và TP.HCM đẩy mạnh huy động vốn đầu tư Metro",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": -0.23,
-   "vuot_t4": 1.87,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-05",
-   "tab": "web",
-   "chu_de": "Hà Nội và TP.HCM đẩy mạnh huy động vốn đầu tư Metro",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": 0.61,
-   "vuot_t4": -1.03,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-05",
-   "tab": "web",
-   "chu_de": "Hà Nội và TP.HCM đẩy mạnh huy động vốn đầu tư Metro",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": -3.71,
-   "vuot_t4": -0.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Vietcombank chào bán riêng lẻ cổ phiếu thu gần 18.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VCB",
-   "du_bao": 1,
-   "vuot_t0": -0.2,
-   "vuot_t4": -3.65,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Vietcombank chào bán riêng lẻ cổ phiếu thu gần 18.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": 0.27,
-   "vuot_t4": -2.36,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Vietcombank chào bán riêng lẻ cổ phiếu thu gần 18.000 tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BID",
-   "du_bao": 1,
-   "vuot_t0": -1.73,
-   "vuot_t4": -3.37,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng kỷ lục hơn 133 ngàn tỷ trong 11 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HDB",
-   "du_bao": -1,
-   "vuot_t0": -1.08,
-   "vuot_t4": -1.45,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng kỷ lục hơn 133 ngàn tỷ trong 11 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VIC",
-   "du_bao": -1,
-   "vuot_t0": 0.74,
-   "vuot_t4": 4.84,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Khối ngoại bán ròng kỷ lục hơn 133 ngàn tỷ trong 11 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "TCB",
-   "du_bao": 1,
-   "vuot_t0": -1.3,
-   "vuot_t4": -1.9,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Vinhomes huy động thành công 3.000 tỷ đồng trái phiếu lãi 12.5%/năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": -3.71,
-   "vuot_t4": -0.21,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Vinhomes huy động thành công 3.000 tỷ đồng trái phiếu lãi 12.5%/năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "DPG",
-   "du_bao": -1,
-   "vuot_t0": -0.4,
-   "vuot_t4": -1.73,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Vinhomes huy động thành công 3.000 tỷ đồng trái phiếu lãi 12.5%/năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "SJS",
-   "du_bao": -1,
-   "vuot_t0": -1.43,
-   "vuot_t4": 1.04,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Lãnh đạo Dragon Capital chỉ ra hai nguồn vốn nội 100 tỷ USD hỗ trợ thị trường",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "MBS",
-   "du_bao": -1,
-   "vuot_t0": -0.57,
-   "vuot_t4": -2.05,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Số liệu việc làm Mỹ yếu làm tăng kỳ vọng Fed giảm lãi suất, vàng tăng",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": 0.61,
-   "vuot_t4": -1.03,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Số liệu việc làm Mỹ yếu làm tăng kỳ vọng Fed giảm lãi suất, vàng tăng",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "NKG",
-   "du_bao": 1,
-   "vuot_t0": 0.11,
-   "vuot_t4": -5.34,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Số liệu việc làm Mỹ yếu làm tăng kỳ vọng Fed giảm lãi suất, vàng tăng",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "MBS",
-   "du_bao": 1,
-   "vuot_t0": -0.57,
-   "vuot_t4": -2.05,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Thị trường tiền mã hóa sụp đổ tháo chạy khỏi ETF, Bitcoin giảm 67-70% từ đỉnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "MBS",
-   "du_bao": -1,
-   "vuot_t0": -0.57,
-   "vuot_t4": -2.05,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Thị trường Mỹ giảm điểm do bán tháo cổ phiếu AI và chip Nvidia",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": -0.96,
-   "vuot_t4": -3.49,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Xuất nhập khẩu 11 tháng vượt 1.137 tỷ USD, IIP tăng 13%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "DCM",
-   "du_bao": 1,
-   "vuot_t0": -1.23,
-   "vuot_t4": -4.37,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Ngân hàng Việt Nam gia tăng vay 6 tỷ USD vốn quốc tế",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "SHB",
-   "du_bao": 1,
-   "vuot_t0": 0.11,
-   "vuot_t4": -0.03,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Ngân hàng Việt Nam gia tăng vay 6 tỷ USD vốn quốc tế",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.16,
-   "vuot_t4": -1.93,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Vingroup đẩy nhanh thi công loạt dự án trọng điểm quy mô lớn",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": -3.71,
-   "vuot_t4": -0.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Cổ phiếu KienlongBank tăng đột biến 52% sau 2 tuần giao dịch",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "KLB",
-   "du_bao": -1,
-   "vuot_t0": 6.9,
-   "vuot_t4": 22.94,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "NAV quỹ PYN Elite sụt giảm tháng thứ 3 liên tiếp",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "STB",
-   "du_bao": -1,
-   "vuot_t0": 1.66,
-   "vuot_t4": -1.45,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "NAV quỹ PYN Elite sụt giảm tháng thứ 3 liên tiếp",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HPG",
-   "du_bao": -1,
-   "vuot_t0": 0.61,
-   "vuot_t4": -1.03,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
   {
    "ngay": "2026-12-06",
    "tab": "web",
@@ -5131,6 +4638,498 @@
    "phe": {
     "lac_quan": false,
     "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Tỷ giá trung tâm lập đỉnh mới, USD ngân hàng biến động trái chiều",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "PVT",
+   "du_bao": 1,
+   "vuot_t0": 0.48,
+   "vuot_t4": -5.73,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Tỷ giá trung tâm lập đỉnh mới, USD ngân hàng biến động trái chiều",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -2.11,
+   "vuot_t4": -4.57,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Khối ngoại đảo chiều mua ròng nhẹ trong phiên VN-Index giảm điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "ACB",
+   "du_bao": 1,
+   "vuot_t0": -1.28,
+   "vuot_t4": -2.04,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Khối ngoại đảo chiều mua ròng nhẹ trong phiên VN-Index giảm điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VHM",
+   "du_bao": 1,
+   "vuot_t0": -2.11,
+   "vuot_t4": -4.57,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Khối ngoại đảo chiều mua ròng nhẹ trong phiên VN-Index giảm điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIC",
+   "du_bao": -1,
+   "vuot_t0": 1.71,
+   "vuot_t4": 1.72,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Tự doanh gom mạnh STB và MCH trong phiên cơ cấu quỹ",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "STB",
+   "du_bao": 1,
+   "vuot_t0": -0.96,
+   "vuot_t4": 2.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Tự doanh gom mạnh STB và MCH trong phiên cơ cấu quỹ",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MCH",
+   "du_bao": 1,
+   "vuot_t0": 2.21,
+   "vuot_t4": 8.33,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Tự doanh gom mạnh STB và MCH trong phiên cơ cấu quỹ",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "FRT",
+   "du_bao": -1,
+   "vuot_t0": -1.98,
+   "vuot_t4": -1.05,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Ngân hàng Trung ương Nhật Bản nâng lãi suất lên 1,5%",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VNINDEX",
+   "du_bao": -1,
+   "vuot_t4": -4.27,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Đề xuất lùi thời gian khai thác sân bay Long Thành sang 10/2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "ACV",
+   "du_bao": -1,
+   "vuot_t0": -1.35,
+   "vuot_t4": -0.86,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Đề xuất lùi thời gian khai thác sân bay Long Thành sang 10/2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HHV",
+   "du_bao": -1,
+   "vuot_t0": -0.97,
+   "vuot_t4": -5.73,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Đề xuất lùi thời gian khai thác sân bay Long Thành sang 10/2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "SJS",
+   "du_bao": -1,
+   "vuot_t0": 0.26,
+   "vuot_t4": 3.03,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Dự kiến triển khai cơ chế CCP trên thị trường cơ sở từ 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": -1.52,
+   "vuot_t4": -3.17,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Dự kiến triển khai cơ chế CCP trên thị trường cơ sở từ 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.87,
+   "vuot_t4": 0.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "BSR kiến nghị giữ lại lợi nhuận để đầu tư hạ tầng lọc hóa dầu",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BSR",
+   "du_bao": -1,
+   "vuot_t0": -1.68,
+   "vuot_t4": -9.82,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Pomina nhận thông báo thụ lý đơn yêu cầu mở thủ tục phá sản",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "POM",
+   "du_bao": -1,
+   "vuot_t0": 1.5,
+   "vuot_t4": -9.37,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Pomina nhận thông báo thụ lý đơn yêu cầu mở thủ tục phá sản",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.77,
+   "vuot_t4": -3.05,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Pomina nhận thông báo thụ lý đơn yêu cầu mở thủ tục phá sản",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NKG",
+   "du_bao": 1,
+   "vuot_t0": 1.5,
+   "vuot_t4": 5.25,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Chứng khoán Mỹ bật tăng mạnh nhờ đà phục hồi nhóm công nghệ",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "PVT",
+   "du_bao": 1,
+   "vuot_t0": 0.48,
+   "vuot_t4": -5.73,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Chứng khoán Mỹ bật tăng mạnh nhờ đà phục hồi nhóm công nghệ",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 1.5,
+   "vuot_t4": 4.38,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Tasco hoàn tất thâu tóm 100% vốn tại Cốc Cốc và VTII",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HUT",
+   "du_bao": 1,
+   "vuot_t0": 1.5,
+   "vuot_t4": 4.27,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Đề xuất nâng trần cho vay tiêu dùng tài chính lên 400 triệu đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VPB",
+   "du_bao": 1,
+   "vuot_t0": -2.8,
+   "vuot_t4": -4.59,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Đề xuất nâng trần cho vay tiêu dùng tài chính lên 400 triệu đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.75,
+   "vuot_t4": 1.45,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Giải ngân đầu tư công khối bộ ngành đạt 76%, thấp hơn địa phương",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HHV",
+   "du_bao": -1,
+   "vuot_t0": -0.97,
+   "vuot_t4": -5.73,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Giải ngân đầu tư công khối bộ ngành đạt 76%, thấp hơn địa phương",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "HPG",
+   "du_bao": -1,
+   "vuot_t0": -0.77,
+   "vuot_t4": -3.05,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Cổ phiếu Dược Cửu Long được bắt đáy sau 21 phiên giảm sàn",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DCL",
+   "du_bao": -1,
+   "vuot_t0": 8.17,
+   "vuot_t4": -15.63,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Sumitomo đề xuất xây nhà máy điện khí LNG 1.600 MW tại Hải Phòng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PVT",
+   "du_bao": 1,
+   "vuot_t0": 0.48,
+   "vuot_t4": -5.73,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Sumitomo đề xuất xây nhà máy điện khí LNG 1.600 MW tại Hải Phòng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "GAS",
+   "du_bao": 1,
+   "vuot_t0": 0.22,
+   "vuot_t4": -0.27,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-19",
+   "tab": "web",
+   "chu_de": "Sumitomo đề xuất xây nhà máy điện khí LNG 1.600 MW tại Hải Phòng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": -1.59,
+   "vuot_t4": 0.02,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
     "vi_mo": true
    }
   }

@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-26T08:16+07:00",
+ "cap_nhat": "2026-12-27T07:10+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1220,
-   "ty_le_dung": 42.4
+   "n": 1240,
+   "ty_le_dung": 42.5
   },
   "phe_than_trong": {
-   "n": 827,
-   "ty_le_dung": 58.3
+   "n": 838,
+   "ty_le_dung": 58.1
   },
   "phe_vi_mo": {
-   "n": 1052,
+   "n": 1067,
    "ty_le_dung": 49.5
   },
   "tab_web": {
-   "n": 1564,
-   "ty_le_dung": 48.3
+   "n": 1589,
+   "ty_le_dung": 48.5
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1639,
-   "ty_le_dung": 48.4
+   "n": 1664,
+   "ty_le_dung": 48.6
   },
   "xac_minh_da_xac_minh": {
-   "n": 1600,
-   "ty_le_dung": 48.4
+   "n": 1625,
+   "ty_le_dung": 48.6
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,431 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Cà Mau kiểm điểm 17 đơn vị do giải ngân đầu tư công dưới 75%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": -0.23,
-   "vuot_t4": 1.87,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Cà Mau kiểm điểm 17 đơn vị do giải ngân đầu tư công dưới 75%",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "DPG",
-   "du_bao": 1,
-   "vuot_t0": -0.4,
-   "vuot_t4": -1.73,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Khởi công nhà máy linh kiện vệ tinh thứ 4 tại Việt Nam",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "IDC",
-   "du_bao": 1,
-   "vuot_t0": 4.15,
-   "vuot_t4": 5.17,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-06",
-   "tab": "web",
-   "chu_de": "Khởi công nhà máy linh kiện vệ tinh thứ 4 tại Việt Nam",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": 1.34,
-   "vuot_t4": -0.96,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Tín dụng bám sát huy động, lãi suất khó giảm sâu năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCB",
-   "du_bao": 1,
-   "vuot_t0": -0.2,
-   "vuot_t4": -3.65,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Tín dụng bám sát huy động, lãi suất khó giảm sâu năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MSB",
-   "du_bao": -1,
-   "vuot_t0": -0.52,
-   "vuot_t4": 6.29,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "VN-Index giằng co quanh 1.670-1.700 điểm, thanh khoản suy giảm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HPG",
-   "du_bao": -1,
-   "vuot_t0": 0.61,
-   "vuot_t4": -1.03,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "VN-Index giằng co quanh 1.670-1.700 điểm, thanh khoản suy giảm",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "MCH",
-   "du_bao": 1,
-   "vuot_t0": 5.59,
-   "vuot_t4": -8.3,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Khối ngoại quay lại mua ròng HOSE, FPT được gom mạnh nhất",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": 1.07,
-   "vuot_t4": 1.68,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Khối ngoại quay lại mua ròng HOSE, FPT được gom mạnh nhất",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HDB",
-   "du_bao": -1,
-   "vuot_t0": -1.08,
-   "vuot_t4": -1.45,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Chuyên gia và PYN Elite dự báo triển vọng TTCK năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": 0.61,
-   "vuot_t4": -1.03,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Chuyên gia và PYN Elite dự báo triển vọng TTCK năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.16,
-   "vuot_t4": -1.93,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Triển vọng nâng hạng và kỳ vọng từ Trung tâm tài chính VIFC",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MBS",
-   "du_bao": 1,
-   "vuot_t0": -0.57,
-   "vuot_t4": -2.05,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Triển vọng nâng hạng và kỳ vọng từ Trung tâm tài chính VIFC",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": 0.27,
-   "vuot_t4": -2.36,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Việt Nam xuất siêu 11 tháng dù áp lực nhập khẩu tăng mạnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "GMD",
-   "du_bao": 1,
-   "vuot_t0": 1.34,
-   "vuot_t4": -0.96,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Fed đối mặt rủi ro trước kỳ họp; chứng khoán Mỹ thử nghiệm 23h",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "MBS",
-   "du_bao": -1,
-   "vuot_t0": -0.57,
-   "vuot_t4": -2.05,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Cổ phiếu BĐS giảm sâu: Maybank gợi ý nhóm phục hồi năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "VHM",
-   "du_bao": 1,
-   "vuot_t0": -3.71,
-   "vuot_t4": -0.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Cổ phiếu BĐS giảm sâu: Maybank gợi ý nhóm phục hồi năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "SJS",
-   "du_bao": 1,
-   "vuot_t0": -1.43,
-   "vuot_t4": 1.04,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Cổ phiếu BĐS giảm sâu: Maybank gợi ý nhóm phục hồi năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "DXS",
-   "du_bao": -1,
-   "vuot_t0": -1.28,
-   "vuot_t4": -5.81,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "PYN Elite chọn MWG làm tiêu điểm, dự báo vượt kế hoạch lợi nhuận",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MWG",
-   "du_bao": 1,
-   "vuot_t0": -0.47,
-   "vuot_t4": 0.26,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "PYN Elite chọn MWG làm tiêu điểm, dự báo vượt kế hoạch lợi nhuận",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MSN",
-   "du_bao": 1,
-   "vuot_t0": -0.19,
-   "vuot_t4": -0.92,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Vinaconex rót thêm 531 tỷ mua cổ phiếu Giầy Thượng Đình",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VCG",
-   "du_bao": -1,
-   "vuot_t0": -1.34,
-   "vuot_t4": -1.48,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Giá vàng phục hồi mạnh, chênh lệch mua - bán ở mức cao",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "PNJ",
-   "du_bao": 1,
-   "vuot_t0": 0.96,
-   "vuot_t4": 1.67,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Nhóm cổ phiếu nhỏ VCR, HSL, DCL giảm sàn nhiều phiên liên tiếp",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VCR",
-   "du_bao": -1,
-   "vuot_t0": 0.11,
-   "vuot_t4": 0.3,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-07",
-   "tab": "web",
-   "chu_de": "Nhóm cổ phiếu nhỏ VCR, HSL, DCL giảm sàn nhiều phiên liên tiếp",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HSL",
-   "du_bao": -1,
-   "vuot_t0": -6.66,
-   "vuot_t4": -7.68,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
   {
    "ngay": "2026-12-07",
    "tab": "web",
@@ -5131,6 +4706,431 @@
     "lac_quan": true,
     "than_trong": null,
     "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "81% cổ phiếu HOSE ở đáy 52 tuần, P/E lùi về đáy đại dịch",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.77,
+   "vuot_t4": -3.05,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "81% cổ phiếu HOSE ở đáy 52 tuần, P/E lùi về đáy đại dịch",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "MWG",
+   "du_bao": 1,
+   "vuot_t0": -1.38,
+   "vuot_t4": -1.93,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng 1.500 tỷ đồng, tập trung nhóm ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HDB",
+   "du_bao": -1,
+   "vuot_t0": 1.25,
+   "vuot_t4": 3.78,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng 1.500 tỷ đồng, tập trung nhóm ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 1.5,
+   "vuot_t4": 4.38,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Lãi suất chứng chỉ tiền gửi tăng vọt lên 8-9%/năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "TCB",
+   "du_bao": -1,
+   "vuot_t0": -2.21,
+   "vuot_t4": -5.13,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Lãi suất chứng chỉ tiền gửi tăng vọt lên 8-9%/năm",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "VPB",
+   "du_bao": -1,
+   "vuot_t0": -2.8,
+   "vuot_t4": -4.59,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Fed giữ thông điệp cứng rắn, lãi suất duy trì mức cao",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 1.5,
+   "vuot_t4": 4.38,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "MB huy động thành công 1,875 tỷ USD vốn quốc tế",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.75,
+   "vuot_t4": 1.45,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Ước tính nợ xấu ngân hàng lập đỉnh trong quý 3",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.87,
+   "vuot_t4": 0.54,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Ước tính nợ xấu ngân hàng lập đỉnh trong quý 3",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": 1.82,
+   "vuot_t4": 3.96,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Ước tính nợ xấu ngân hàng lập đỉnh trong quý 3",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "TPB",
+   "du_bao": -1,
+   "vuot_t0": 0.67,
+   "vuot_t4": 0.14,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Giá vàng giảm tuần thứ hai, SPDR bất ngờ mua 14 tấn",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "PLX",
+   "du_bao": -1,
+   "vuot_t0": -2.58,
+   "vuot_t4": -7.8,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Tòa án thụ lý đơn yêu cầu mở thủ tục phá sản Thép Pomina",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": -0.77,
+   "vuot_t4": -3.05,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Tòa án thụ lý đơn yêu cầu mở thủ tục phá sản Thép Pomina",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -2.11,
+   "vuot_t4": -4.57,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Becamex IDC chốt quyền phát hành 145 triệu cổ phiếu trả cổ tức",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "BCM",
+   "du_bao": 1,
+   "vuot_t0": -3.9,
+   "vuot_t4": -9.38,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Becamex IDC chốt quyền phát hành 145 triệu cổ phiếu trả cổ tức",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "IDC",
+   "du_bao": 1,
+   "vuot_t0": -3.01,
+   "vuot_t4": 0.05,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Vietjet nhận tàu bay mới, tăng cường tải phục vụ Tết",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VJC",
+   "du_bao": 1,
+   "vuot_t0": 5.12,
+   "vuot_t4": 9.62,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Vietjet nhận tàu bay mới, tăng cường tải phục vụ Tết",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "HVN",
+   "du_bao": 1,
+   "vuot_t0": 0.14,
+   "vuot_t4": -2.76,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Cổ phiếu DCL thoát chuỗi 21 phiên giảm sàn liên tiếp",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DCL",
+   "du_bao": -1,
+   "vuot_t0": 8.17,
+   "vuot_t4": -15.63,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Nam Tân Uyên dự báo lợi nhuận 2027 tăng 23%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "NTC",
+   "du_bao": 1,
+   "vuot_t0": 1.58,
+   "vuot_t4": 2.18,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Nam Tân Uyên dự báo lợi nhuận 2027 tăng 23%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PHR",
+   "du_bao": 1,
+   "vuot_t0": -1.34,
+   "vuot_t4": -4.08,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Nam Tân Uyên dự báo lợi nhuận 2027 tăng 23%",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "GVR",
+   "du_bao": 1,
+   "vuot_t0": -1.34,
+   "vuot_t4": -6.56,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Lịch chốt quyền cổ tức tiền mặt tuần từ 21-25/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DHG",
+   "du_bao": 1,
+   "vuot_t0": 1.85,
+   "vuot_t4": 2.78,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Lịch chốt quyền cổ tức tiền mặt tuần từ 21-25/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DVN",
+   "du_bao": 1,
+   "vuot_t0": 0.96,
+   "vuot_t4": 2.68,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-20",
+   "tab": "web",
+   "chu_de": "Lịch chốt quyền cổ tức tiền mặt tuần từ 21-25/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DHC",
+   "du_bao": 1,
+   "vuot_t0": -3.09,
+   "vuot_t4": 5.44,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
    }
   }
  ],

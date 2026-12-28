@@ -56,6 +56,12 @@ jobs:
           DAILY_VIEW: ${{ github.event.inputs.view }}
           DAILY_NGAY: ${{ github.event.inputs.ngay }}
         run: |
+          # 29/12/2026: cron GitHub hay nổ trễ sang rạng sáng hôm sau (28/12 → 00:34 29/12), chạy lúc đó là tốn lượt Gemini
+          # và tạo bản mang ngày mới khi chưa tới giờ. Lượt do cron gọi mà ngoài khung thì thôi; đồng hồ ảo và bấm tay không bị chặn.
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            HM=$(( 10#$(TZ=Asia/Ho_Chi_Minh date +%H%M) ))
+            if [ "$HM" -lt 1520 ] || [ "$HM" -gt 2330 ]; then echo "Cron nổ trễ ($HM giờ VN), ngoài khung 1520–2330: bỏ qua."; exit 0; fi
+          fi
           MODE="$CHE_DO"
           [ -z "$MODE" ] && MODE=gac
           case "$MODE" in

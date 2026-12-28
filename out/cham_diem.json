@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-28T13:15+07:00",
+ "cap_nhat": "2026-12-29T00:44+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1262,
-   "ty_le_dung": 42.6
+   "n": 1268,
+   "ty_le_dung": 42.7
   },
   "phe_than_trong": {
-   "n": 852,
-   "ty_le_dung": 58.3
+   "n": 859,
+   "ty_le_dung": 58.6
   },
   "phe_vi_mo": {
-   "n": 1085,
-   "ty_le_dung": 49.9
+   "n": 1092,
+   "ty_le_dung": 50.1
   },
   "tab_web": {
-   "n": 1616,
-   "ty_le_dung": 48.5
+   "n": 1624,
+   "ty_le_dung": 48.6
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1691,
-   "ty_le_dung": 48.6
+   "n": 1699,
+   "ty_le_dung": 48.7
   },
   "xac_minh_da_xac_minh": {
-   "n": 1652,
-   "ty_le_dung": 48.5
+   "n": 1660,
+   "ty_le_dung": 48.7
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,141 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-12-09",
-   "tab": "web",
-   "chu_de": "Thị trường quốc tế nín thở chờ quyết định lãi suất của Fed",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "VNINDEX",
-   "du_bao": -1,
-   "vuot_t4": 0.99,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-09",
-   "tab": "web",
-   "chu_de": "Tín dụng tăng 14,4%, tiệm cận mục tiêu 15% cả năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -1.26,
-   "vuot_t4": -0.99,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-09",
-   "tab": "web",
-   "chu_de": "Tín dụng tăng 14,4%, tiệm cận mục tiêu 15% cả năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -1.5,
-   "vuot_t4": -1.53,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-09",
-   "tab": "web",
-   "chu_de": "Nhóm ngân hàng đẩy mạnh phát hành trái phiếu và phát hành riêng lẻ",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -1.5,
-   "vuot_t4": -1.53,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-09",
-   "tab": "web",
-   "chu_de": "Nhóm ngân hàng đẩy mạnh phát hành trái phiếu và phát hành riêng lẻ",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "SHB",
-   "du_bao": -1,
-   "vuot_t0": -0.78,
-   "vuot_t4": 0.0,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-09",
-   "tab": "web",
-   "chu_de": "Nhóm ngân hàng đẩy mạnh phát hành trái phiếu và phát hành riêng lẻ",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TPB",
-   "du_bao": -1,
-   "vuot_t0": -0.95,
-   "vuot_t4": -1.81,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-09",
-   "tab": "web",
-   "chu_de": "Dự án khí Cá Voi Xanh 10 tỷ USD tái khởi động từ năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "GAS",
-   "du_bao": 1,
-   "vuot_t0": -4.24,
-   "vuot_t4": -4.14,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-09",
-   "tab": "web",
-   "chu_de": "Dự án khí Cá Voi Xanh 10 tỷ USD tái khởi động từ năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "POW",
-   "du_bao": 1,
-   "vuot_t0": -0.99,
-   "vuot_t4": -2.15,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-12-09",
    "tab": "web",
@@ -5129,6 +4994,142 @@
    "dung": false,
    "phe": {
     "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-22",
+   "tab": "web",
+   "chu_de": "VN-Index giảm gần 25 điểm, kiểm định mốc 1.600",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VCB",
+   "du_bao": -1,
+   "vuot_t0": 0.16,
+   "vuot_t4": -1.6,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-22",
+   "tab": "web",
+   "chu_de": "VN-Index giảm gần 25 điểm, kiểm định mốc 1.600",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCB",
+   "du_bao": -1,
+   "vuot_t0": -0.31,
+   "vuot_t4": -5.7,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-22",
+   "tab": "web",
+   "chu_de": "Lãnh đạo Vietcombank đăng ký mua vào cổ phiếu VCB",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VCB",
+   "du_bao": 1,
+   "vuot_t0": 0.16,
+   "vuot_t4": -1.6,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-22",
+   "tab": "web",
+   "chu_de": "Thượng viện Mỹ thông qua dự luật kiểm soát chip AI",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "FPT",
+   "du_bao": -1,
+   "vuot_t0": 1.54,
+   "vuot_t4": -0.97,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-22",
+   "tab": "web",
+   "chu_de": "Thượng viện Mỹ thông qua dự luật kiểm soát chip AI",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "DGW",
+   "du_bao": -1,
+   "vuot_t0": -0.06,
+   "vuot_t4": -5.13,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-22",
+   "tab": "web",
+   "chu_de": "Kim ngạch xuất nhập khẩu 2026 ước đạt kỷ lục 1.255 tỷ USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": -1.11,
+   "vuot_t4": 1.5,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-22",
+   "tab": "web",
+   "chu_de": "Kim ngạch xuất nhập khẩu 2026 ước đạt kỷ lục 1.255 tỷ USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "PVT",
+   "du_bao": 1,
+   "vuot_t0": -3.68,
+   "vuot_t4": -8.1,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-22",
+   "tab": "web",
+   "chu_de": "Kim ngạch xuất nhập khẩu 2026 ước đạt kỷ lục 1.255 tỷ USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "DGW",
+   "du_bao": -1,
+   "vuot_t0": -0.06,
+   "vuot_t4": -5.13,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
     "than_trong": true,
     "vi_mo": true
    }

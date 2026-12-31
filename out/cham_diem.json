@@ -1,32 +1,32 @@
 {
- "cap_nhat": "2026-12-30T21:56+07:00",
+ "cap_nhat": "2026-12-31T07:17+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1291,
-   "ty_le_dung": 42.7
+   "n": 1311,
+   "ty_le_dung": 42.6
   },
   "phe_than_trong": {
-   "n": 868,
+   "n": 883,
    "ty_le_dung": 58.8
   },
   "phe_vi_mo": {
-   "n": 1108,
-   "ty_le_dung": 50.6
+   "n": 1123,
+   "ty_le_dung": 50.8
   },
   "tab_web": {
-   "n": 1649,
-   "ty_le_dung": 48.8
+   "n": 1677,
+   "ty_le_dung": 48.7
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1724,
+   "n": 1752,
    "ty_le_dung": 48.8
   },
   "xac_minh_da_xac_minh": {
-   "n": 1685,
+   "n": 1713,
    "ty_le_dung": 48.8
   },
   "xac_minh_mot_nguon": {
@@ -39,482 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-12-10",
-   "tab": "web",
-   "chu_de": "Cổ đông Kokuyo muốn chi 1.300 tỷ đồng nâng sở hữu Thiên Long",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "TLG",
-   "du_bao": 1,
-   "vuot_t0": -0.35,
-   "vuot_t4": -2.12,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-10",
-   "tab": "web",
-   "chu_de": "TP HCM chi bổ sung 1.400 tỷ đồng cổ tức vốn cho Becamex",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BCM",
-   "du_bao": 1,
-   "vuot_t0": -0.47,
-   "vuot_t4": 1.49,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-10",
-   "tab": "web",
-   "chu_de": "Hà Nội nâng kế hoạch đầu tư công lên 1,78 triệu tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": 0.56,
-   "vuot_t4": 2.33,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-10",
-   "tab": "web",
-   "chu_de": "Hà Nội nâng kế hoạch đầu tư công lên 1,78 triệu tỷ đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HPG",
-   "du_bao": 1,
-   "vuot_t0": 1.0,
-   "vuot_t4": 0.36,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-10",
-   "tab": "web",
-   "chu_de": "Nhựa Tiền Phong sắp chi trả cổ tức tiền mặt tỷ lệ 50%",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NTP",
-   "du_bao": 1,
-   "vuot_t0": 4.27,
-   "vuot_t4": 3.09,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Fed tăng lãi suất 0,25%, phát tín hiệu tiếp tục thắt chặt năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "CMG",
-   "du_bao": 1,
-   "vuot_t0": 7.68,
-   "vuot_t4": 8.61,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Fed tăng lãi suất 0,25%, phát tín hiệu tiếp tục thắt chặt năm 2027",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "SSI",
-   "du_bao": -1,
-   "vuot_t0": -0.91,
-   "vuot_t4": 0.86,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Biến động tỷ giá USD ngân hàng và điều hành chính sách tiền tệ NHNN",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VHM",
-   "du_bao": -1,
-   "vuot_t0": 0.53,
-   "vuot_t4": 2.67,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Biến động tỷ giá USD ngân hàng và điều hành chính sách tiền tệ NHNN",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VHC",
-   "du_bao": 1,
-   "vuot_t0": 0.71,
-   "vuot_t4": 3.72,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Tập trung 703 cổ phiếu về HOSE và cơ cấu lại bảng giao dịch từ 28/12",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "PVS",
-   "du_bao": 1,
-   "vuot_t0": -3.29,
-   "vuot_t4": -2.24,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Tập trung 703 cổ phiếu về HOSE và cơ cấu lại bảng giao dịch từ 28/12",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "IDC",
-   "du_bao": 1,
-   "vuot_t0": 1.54,
-   "vuot_t4": -0.26,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Thanh khoản thị trường chạm đáy của năm, VN-Index hồi phục muộn",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "CMG",
-   "du_bao": 1,
-   "vuot_t0": 7.68,
-   "vuot_t4": 8.61,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Thanh khoản thị trường chạm đáy của năm, VN-Index hồi phục muộn",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HSG",
-   "du_bao": 1,
-   "vuot_t0": -0.25,
-   "vuot_t4": -2.85,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Khối ngoại quay lại bán ròng nhẹ, tự doanh mua ròng HDB",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": -0.74,
-   "vuot_t4": 0.26,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Khối ngoại quay lại bán ròng nhẹ, tự doanh mua ròng HDB",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HDB",
-   "du_bao": 1,
-   "vuot_t0": 1.44,
-   "vuot_t4": -0.3,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Hoa Sen Group xin ý kiến mua lại tối đa 100 triệu cổ phiếu HSG",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HSG",
-   "du_bao": 1,
-   "vuot_t0": -0.25,
-   "vuot_t4": -2.85,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Hoa Sen Group xin ý kiến mua lại tối đa 100 triệu cổ phiếu HSG",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NKG",
-   "du_bao": 1,
-   "vuot_t0": -0.67,
-   "vuot_t4": -3.21,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "NHNN đưa mục tiêu 100% ngân hàng đạt chuẩn Basel III vào năm 2030",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.38,
-   "vuot_t4": -0.24,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "NHNN đưa mục tiêu 100% ngân hàng đạt chuẩn Basel III vào năm 2030",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -0.3,
-   "vuot_t4": 1.06,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Chính sách ưu tiên đấu thầu thuốc EU-GMP từ năm 2027 tác động ngành dược",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "IMP",
-   "du_bao": 1,
-   "vuot_t0": -1.36,
-   "vuot_t4": -5.67,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Chính sách ưu tiên đấu thầu thuốc EU-GMP từ năm 2027 tác động ngành dược",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "DBD",
-   "du_bao": 1,
-   "vuot_t0": -1.31,
-   "vuot_t4": -0.03,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Giải ngân vốn đầu tư công toàn quốc đạt 85% kế hoạch năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "HHV",
-   "du_bao": 1,
-   "vuot_t0": 2.85,
-   "vuot_t4": 1.85,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Giải ngân vốn đầu tư công toàn quốc đạt 85% kế hoạch năm",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "DPG",
-   "du_bao": 1,
-   "vuot_t0": 0.03,
-   "vuot_t4": 0.37,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "BIDV chào bán 8.000 tỷ đồng trái phiếu ra công chúng đợt 1",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "BID",
-   "du_bao": 1,
-   "vuot_t0": -0.3,
-   "vuot_t4": -0.01,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Nam A Bank phát hành riêng lẻ 100 triệu cổ phiếu giá 13.200 đồng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "NAB",
-   "du_bao": 1,
-   "vuot_t0": -1.31,
-   "vuot_t4": 2.21,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Khởi tố thêm 10 bị can trong vụ án Tập đoàn Hóa chất Đức Giang",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "DGC",
-   "du_bao": -1,
-   "vuot_t0": -0.16,
-   "vuot_t4": 4.02,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "VIB hạ 0,5% lãi suất tiền gửi trực tuyến các kỳ hạn từ 6 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "VIB",
-   "du_bao": 1,
-   "vuot_t0": -0.44,
-   "vuot_t4": 1.79,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "VIB hạ 0,5% lãi suất tiền gửi trực tuyến các kỳ hạn từ 6 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MBB",
-   "du_bao": 1,
-   "vuot_t0": -0.38,
-   "vuot_t4": -0.24,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
   {
    "ngay": "2026-12-11",
    "tab": "web",
@@ -5130,6 +4654,482 @@
    "dung": true,
    "phe": {
     "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "NHNN bơm hơn 24.400 tỷ qua OMO và FX Swap ổn định thanh khoản",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.31,
+   "vuot_t4": -0.69,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "NHNN bơm hơn 24.400 tỷ qua OMO và FX Swap ổn định thanh khoản",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.13,
+   "vuot_t4": -1.47,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Chênh lệch tín dụng và huy động đạt 1 triệu tỷ, tín dụng tăng 15,5%",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": 1.21,
+   "vuot_t4": 1.31,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Chênh lệch tín dụng và huy động đạt 1 triệu tỷ, tín dụng tăng 15,5%",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "TPB",
+   "du_bao": -1,
+   "vuot_t0": 0.06,
+   "vuot_t4": -0.56,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "VN-Index mất 14 điểm, thanh khoản khớp lệnh xuống đáy 6.700 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -1.14,
+   "vuot_t4": -4.06,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "VN-Index mất 14 điểm, thanh khoản khớp lệnh xuống đáy 6.700 tỷ",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "BID",
+   "du_bao": -1,
+   "vuot_t0": 1.72,
+   "vuot_t4": 1.51,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng 245 tỷ đồng, tập trung cổ phiếu ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HDB",
+   "du_bao": -1,
+   "vuot_t0": 2.64,
+   "vuot_t4": 3.68,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Khối ngoại bán ròng 245 tỷ đồng, tập trung cổ phiếu ngân hàng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": -0.13,
+   "vuot_t4": -1.47,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Lạm phát Mỹ cao hơn dự báo củng cố khả năng Fed tiếp tục tăng lãi suất",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -2.35,
+   "vuot_t4": -3.4,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Lạm phát Mỹ cao hơn dự báo củng cố khả năng Fed tiếp tục tăng lãi suất",
+   "xac_minh": "da_xac_minh",
+   "loai": "quoc_te",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -1.14,
+   "vuot_t4": -4.06,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Tự doanh mua ròng phiên thứ tư liên tiếp, dồn vốn vào GMD TCB MWG",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": 2.04,
+   "vuot_t4": 1.62,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Tự doanh mua ròng phiên thứ tư liên tiếp, dồn vốn vào GMD TCB MWG",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "TCB",
+   "du_bao": 1,
+   "vuot_t0": 0.06,
+   "vuot_t4": -3.02,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Tự doanh mua ròng phiên thứ tư liên tiếp, dồn vốn vào GMD TCB MWG",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "MWG",
+   "du_bao": 1,
+   "vuot_t0": -2.74,
+   "vuot_t4": -1.32,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "NHNN niêm yết tỷ giá trung tâm giảm, USD tại NHTM hạ 40-70 đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "POW",
+   "du_bao": -1,
+   "vuot_t0": -2.23,
+   "vuot_t4": 1.54,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "NHNN niêm yết tỷ giá trung tâm giảm, USD tại NHTM hạ 40-70 đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -1.14,
+   "vuot_t4": -4.06,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Vietcombank dự kiến tăng vốn điều lệ lên 107.670 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VCB",
+   "du_bao": 1,
+   "vuot_t0": 0.04,
+   "vuot_t4": 0.49,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Chủ tịch Lương Trí Thìn đăng ký mua 20 triệu cổ phiếu DXG",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DXG",
+   "du_bao": 1,
+   "vuot_t0": -4.79,
+   "vuot_t4": -6.34,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "PNJ giảm sàn đợt ATC phiên 23/12 với hơn 2,1 triệu cổ phiếu",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PNJ",
+   "du_bao": -1,
+   "vuot_t0": -2.17,
+   "vuot_t4": 0.37,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "PNJ giảm sàn đợt ATC phiên 23/12 với hơn 2,1 triệu cổ phiếu",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "MWG",
+   "du_bao": -1,
+   "vuot_t0": -2.74,
+   "vuot_t4": -1.32,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "PNJ giảm sàn đợt ATC phiên 23/12 với hơn 2,1 triệu cổ phiếu",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "DGW",
+   "du_bao": -1,
+   "vuot_t0": -3.41,
+   "vuot_t4": -3.76,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Hơn 434 triệu cổ phiếu SHB phát hành thêm sắp giao dịch ngày 30/12",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "SHB",
+   "du_bao": -1,
+   "vuot_t0": 1.19,
+   "vuot_t4": -3.68,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Doanh nghiệp bán lẻ bứt phá kết quả kinh doanh 11 tháng năm 2026",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "MWG",
+   "du_bao": 1,
+   "vuot_t0": -2.74,
+   "vuot_t4": -1.32,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Doanh nghiệp bán lẻ bứt phá kết quả kinh doanh 11 tháng năm 2026",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "DGW",
+   "du_bao": 1,
+   "vuot_t0": -3.41,
+   "vuot_t4": -3.76,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Chuyên gia dự báo lãi suất năm 2027 khó giảm do nhu cầu vốn cao",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "VHM",
+   "du_bao": -1,
+   "vuot_t0": -1.14,
+   "vuot_t4": -4.06,
+   "dung": true,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Chuyên gia dự báo lãi suất năm 2027 khó giảm do nhu cầu vốn cao",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MSB",
+   "du_bao": -1,
+   "vuot_t0": 1.21,
+   "vuot_t4": 1.31,
+   "dung": false,
+   "phe": {
+    "lac_quan": null,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "299 cổ phiếu niêm yết trên HNX hoàn tất chuyển sang sàn HOSE",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "IDC",
+   "du_bao": 1,
+   "vuot_t0": 2.15,
+   "vuot_t4": 3.12,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Giải ngân gói tín dụng nhà ở xã hội đạt 23.120 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "BID",
+   "du_bao": 1,
+   "vuot_t0": 1.72,
+   "vuot_t4": 1.51,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-24",
+   "tab": "web",
+   "chu_de": "Giải ngân gói tín dụng nhà ở xã hội đạt 23.120 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": -0.31,
+   "vuot_t4": -0.69,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
     "than_trong": null,
     "vi_mo": null
    }

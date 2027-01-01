@@ -1,33 +1,33 @@
 {
- "cap_nhat": "2026-12-31T22:08+07:00",
+ "cap_nhat": "2027-01-01T07:24+07:00",
  "tong_ket": {
   "phe_lac_quan": {
-   "n": 1311,
-   "ty_le_dung": 42.6
+   "n": 1333,
+   "ty_le_dung": 42.5
   },
   "phe_than_trong": {
-   "n": 883,
+   "n": 891,
    "ty_le_dung": 58.8
   },
   "phe_vi_mo": {
-   "n": 1123,
-   "ty_le_dung": 50.8
+   "n": 1135,
+   "ty_le_dung": 50.7
   },
   "tab_web": {
-   "n": 1677,
-   "ty_le_dung": 48.7
+   "n": 1699,
+   "ty_le_dung": 48.6
   },
   "tab_zalo": {
    "n": 75,
    "ty_le_dung": 50.7
   },
   "trong_tai": {
-   "n": 1752,
-   "ty_le_dung": 48.8
+   "n": 1774,
+   "ty_le_dung": 48.6
   },
   "xac_minh_da_xac_minh": {
-   "n": 1713,
-   "ty_le_dung": 48.8
+   "n": 1735,
+   "ty_le_dung": 48.6
   },
   "xac_minh_mot_nguon": {
    "n": 10,
@@ -39,377 +39,6 @@
   }
  },
  "chi_tiet": [
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "VIB hạ 0,5% lãi suất tiền gửi trực tuyến các kỳ hạn từ 6 tháng",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": -0.3,
-   "vuot_t4": 1.06,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-11",
-   "tab": "web",
-   "chu_de": "Biến động giá vàng thế giới và trong nước sau quyết định của Fed",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "PNJ",
-   "du_bao": 1,
-   "vuot_t0": 7.41,
-   "vuot_t4": 33.54,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Khối ngoại và Tự doanh xả hàng kỷ lục, tập trung mã lớn",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": 0.09,
-   "vuot_t4": -0.15,
-   "dung": false,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Khối ngoại và Tự doanh xả hàng kỷ lục, tập trung mã lớn",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "MCH",
-   "du_bao": -1,
-   "vuot_t0": -0.03,
-   "vuot_t4": -6.04,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Khối ngoại và Tự doanh xả hàng kỷ lục, tập trung mã lớn",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "KBC",
-   "du_bao": -1,
-   "vuot_t0": -0.12,
-   "vuot_t4": -1.97,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "SGI Capital cảnh báo hiện tượng căng margin chưa từng có",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "VNINDEX",
-   "du_bao": -1,
-   "vuot_t4": -1.01,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Tỷ giá USD ngân hàng vọt tăng lên sát 26.300 VND",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "VNINDEX",
-   "du_bao": -1,
-   "vuot_t4": -1.01,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Fed thắt chặt tiền tệ khiến chứng khoán thế giới bị bán tháo",
-   "xac_minh": "da_xac_minh",
-   "loai": "quoc_te",
-   "doi_tuong": "VNINDEX",
-   "du_bao": -1,
-   "vuot_t4": -1.01,
-   "dung": true,
-   "phe": {
-    "lac_quan": null,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Trái phiếu doanh nghiệp tháng 11 tăng vọt, ngân hàng chiếm 69%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": 0.05,
-   "vuot_t4": 1.35,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Trái phiếu doanh nghiệp tháng 11 tăng vọt, ngân hàng chiếm 69%",
-   "xac_minh": "da_xac_minh",
-   "loai": "nganh",
-   "doi_tuong": "LPB",
-   "du_bao": 1,
-   "vuot_t0": 1.71,
-   "vuot_t4": 4.96,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Chứng khoán HD chuẩn bị IPO chào bán 121,8 triệu cổ phiếu",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "HCM",
-   "du_bao": -1,
-   "vuot_t0": -0.12,
-   "vuot_t4": 0.12,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Cổ phiếu PNJ tăng trần giữa phiên thị trường điều chỉnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "PNJ",
-   "du_bao": -1,
-   "vuot_t0": 6.58,
-   "vuot_t4": 20.68,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Cổ phiếu PNJ tăng trần giữa phiên thị trường điều chỉnh",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "MWG",
-   "du_bao": -1,
-   "vuot_t0": 1.04,
-   "vuot_t4": 1.01,
-   "dung": false,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Thủ tướng thông báo Việt Nam vào TOP 10 châu Á đổi mới sáng tạo",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "CMG",
-   "du_bao": 1,
-   "vuot_t0": 1.91,
-   "vuot_t4": 2.59,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": null,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Thủ tướng thông báo Việt Nam vào TOP 10 châu Á đổi mới sáng tạo",
-   "xac_minh": "da_xac_minh",
-   "loai": "vi_mo_vn",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": 0.09,
-   "vuot_t4": -0.15,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "MobiFone và FPT đẩy mạnh ứng dụng AI trong doanh nghiệp",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": 0.09,
-   "vuot_t4": -0.15,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": null,
-    "vi_mo": false
-   }
-  },
-  {
-   "ngay": "2026-12-12",
-   "tab": "web",
-   "chu_de": "Cổ phiếu DCL giảm sàn 17 phiên liên tiếp mất 70% giá trị",
-   "xac_minh": "da_xac_minh",
-   "loai": "doanh_nghiep",
-   "doi_tuong": "DCL",
-   "du_bao": -1,
-   "vuot_t0": -7.04,
-   "vuot_t4": -18.22,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-13",
-   "tab": "web",
-   "chu_de": "Khối ngoại và Tự doanh bán ròng gần 1.500 tỷ đồng phiên cuối tuần",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "FPT",
-   "du_bao": 1,
-   "vuot_t0": 0.09,
-   "vuot_t4": -0.15,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-13",
-   "tab": "web",
-   "chu_de": "Khối ngoại và Tự doanh bán ròng gần 1.500 tỷ đồng phiên cuối tuần",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "HSG",
-   "du_bao": -1,
-   "vuot_t0": -2.65,
-   "vuot_t4": -2.4,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-13",
-   "tab": "web",
-   "chu_de": "Khối ngoại và Tự doanh bán ròng gần 1.500 tỷ đồng phiên cuối tuần",
-   "xac_minh": "da_xac_minh",
-   "loai": "thi_truong",
-   "doi_tuong": "DIG",
-   "du_bao": -1,
-   "vuot_t0": -1.21,
-   "vuot_t4": -1.72,
-   "dung": true,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": true
-   }
-  },
-  {
-   "ngay": "2026-12-13",
-   "tab": "web",
-   "chu_de": "Tín dụng tăng nhanh hơn huy động, ngân hàng khó mua thêm trái phiếu Chính phủ",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "VCB",
-   "du_bao": 1,
-   "vuot_t0": -0.53,
-   "vuot_t4": -1.7,
-   "dung": false,
-   "phe": {
-    "lac_quan": false,
-    "than_trong": true,
-    "vi_mo": null
-   }
-  },
-  {
-   "ngay": "2026-12-13",
-   "tab": "web",
-   "chu_de": "Tín dụng tăng nhanh hơn huy động, ngân hàng khó mua thêm trái phiếu Chính phủ",
-   "xac_minh": "da_xac_minh",
-   "loai": "chinh_sach",
-   "doi_tuong": "CTG",
-   "du_bao": 1,
-   "vuot_t0": 0.05,
-   "vuot_t4": 1.35,
-   "dung": true,
-   "phe": {
-    "lac_quan": true,
-    "than_trong": false,
-    "vi_mo": null
-   }
-  },
   {
    "ngay": "2026-12-13",
    "tab": "web",
@@ -5132,6 +4761,380 @@
     "lac_quan": false,
     "than_trong": null,
     "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "VN-Index sập 34 điểm thủng mốc 1.600 điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "DIG",
+   "du_bao": -1,
+   "vuot_t0": 3.06,
+   "vuot_t4": -1.2,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "VN-Index sập 34 điểm thủng mốc 1.600 điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "DXG",
+   "du_bao": -1,
+   "vuot_t0": 2.21,
+   "vuot_t4": -2.68,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "VN-Index sập 34 điểm thủng mốc 1.600 điểm",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIC",
+   "du_bao": -1,
+   "vuot_t0": 0.21,
+   "vuot_t4": 4.01,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Chính phủ chỉ đạo tiền tệ và tín dụng năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": 2.03,
+   "vuot_t4": -0.74,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Chính phủ chỉ đạo tiền tệ và tín dụng năm 2027",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": 0.16,
+   "vuot_t4": -1.73,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Margin lập đỉnh kỷ lục dù thanh khoản sụt giảm mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "SSI",
+   "du_bao": -1,
+   "vuot_t0": -0.72,
+   "vuot_t4": -0.86,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Margin lập đỉnh kỷ lục dù thanh khoản sụt giảm mạnh",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "VIX",
+   "du_bao": -1,
+   "vuot_t0": -1.03,
+   "vuot_t4": -8.25,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": true,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Khối ngoại trở lại mua ròng 190 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "HPG",
+   "du_bao": 1,
+   "vuot_t0": 0.14,
+   "vuot_t4": -1.11,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Khối ngoại trở lại mua ròng 190 tỷ đồng",
+   "xac_minh": "da_xac_minh",
+   "loai": "thi_truong",
+   "doi_tuong": "FPT",
+   "du_bao": 1,
+   "vuot_t0": 3.39,
+   "vuot_t4": -3.75,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Vietcombank, VietinBank và SHB chia 38.000 tỷ cổ tức",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "VCB",
+   "du_bao": 1,
+   "vuot_t0": -0.36,
+   "vuot_t4": 2.16,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": true
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Vietcombank, VietinBank và SHB chia 38.000 tỷ cổ tức",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": 2.03,
+   "vuot_t4": -0.74,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Vietcombank, VietinBank và SHB chia 38.000 tỷ cổ tức",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "SHB",
+   "du_bao": 1,
+   "vuot_t0": -1.1,
+   "vuot_t4": -4.54,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Tự doanh mua ròng 430 tỷ đồng cổ phiếu STB",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "STB",
+   "du_bao": 1,
+   "vuot_t0": 2.9,
+   "vuot_t4": -2.08,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Tự doanh mua ròng 430 tỷ đồng cổ phiếu STB",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "GMD",
+   "du_bao": -1,
+   "vuot_t0": -0.13,
+   "vuot_t4": 2.23,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Siết thanh toán USDT và đóng tài khoản ngân hàng ngủ đông",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "CTG",
+   "du_bao": 1,
+   "vuot_t0": 2.03,
+   "vuot_t4": -0.74,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Siết thanh toán USDT và đóng tài khoản ngân hàng ngủ đông",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "MBB",
+   "du_bao": 1,
+   "vuot_t0": 0.16,
+   "vuot_t4": -1.73,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Bất động sản Phát Đạt mua lại 9.000 tỷ trái phiếu",
+   "xac_minh": "da_xac_minh",
+   "loai": "doanh_nghiep",
+   "doi_tuong": "PDR",
+   "du_bao": -1,
+   "vuot_t0": -1.18,
+   "vuot_t4": -7.93,
+   "dung": true,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": true,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Tổng kim ngạch xuất nhập khẩu Việt Nam vượt 1.200 tỷ USD",
+   "xac_minh": "da_xac_minh",
+   "loai": "vi_mo_vn",
+   "doi_tuong": "GMD",
+   "du_bao": 1,
+   "vuot_t0": -0.13,
+   "vuot_t4": 2.23,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": null,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Dự báo lợi nhuận ngành điện phân hóa quý IV",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "POW",
+   "du_bao": 1,
+   "vuot_t0": 3.2,
+   "vuot_t4": 5.69,
+   "dung": true,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Dự báo lợi nhuận ngành điện phân hóa quý IV",
+   "xac_minh": "da_xac_minh",
+   "loai": "nganh",
+   "doi_tuong": "REE",
+   "du_bao": -1,
+   "vuot_t0": -0.13,
+   "vuot_t4": 0.6,
+   "dung": false,
+   "phe": {
+    "lac_quan": true,
+    "than_trong": false,
+    "vi_mo": null
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Chính phủ phê duyệt 36 công trình lưới điện cấp bách",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "PC1",
+   "du_bao": 1,
+   "vuot_t0": -2.78,
+   "vuot_t4": -7.64,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
+   }
+  },
+  {
+   "ngay": "2026-12-25",
+   "tab": "web",
+   "chu_de": "Chính phủ phê duyệt 36 công trình lưới điện cấp bách",
+   "xac_minh": "da_xac_minh",
+   "loai": "chinh_sach",
+   "doi_tuong": "HHV",
+   "du_bao": 1,
+   "vuot_t0": -0.75,
+   "vuot_t4": -0.31,
+   "dung": false,
+   "phe": {
+    "lac_quan": false,
+    "than_trong": null,
+    "vi_mo": false
    }
   }
  ],
